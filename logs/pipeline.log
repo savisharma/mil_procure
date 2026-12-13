@@ -1,0 +1,419 @@
+2026-12-11 15:21:14,174 | INFO     | src.source_manager | Loaded 8 source definitions from C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\config\sources.json
+2026-12-11 15:21:14,260 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=True, country=None)
+2026-12-11 15:21:14,262 | INFO     | src.pipeline | Saved 4 raw records to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\raw\demo_sample_records.json
+2026-12-11 15:21:14,282 | INFO     | src.data_processor | Processed 4 records (0 duplicates removed).
+2026-12-11 15:21:14,294 | INFO     | src.data_processor | Saved processed dataset (4 rows) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\processed\demo_processed_procurement.csv
+2026-12-11 15:21:14,296 | INFO     | src.validator | Validation complete: 4 total, 4 valid, 4 needing manual verification, 0 duplicates.
+2026-12-11 15:21:14,301 | INFO     | src.validator | Saved validation report to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\demo\validation_report.json
+2026-12-11 15:21:14,308 | INFO     | src.source_manager | Exported source inventory (8 sources) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\demo\source_inventory.csv
+2026-12-11 15:21:14,309 | INFO     | src.pipeline | Pipeline finished successfully: 4 final records exported to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\demo
+2026-12-11 15:21:14,309 | INFO     | __main__ | Execution summary:
+{
+  "demo_mode": true,
+  "raw_records_count": 4,
+  "final_records_count": 4,
+  "validation_report": {
+    "generated_at": "2026-12-11T14:21:14.296945+00:00",
+    "total_records_collected": 4,
+    "valid_records": 4,
+    "records_with_missing_fields": 0,
+    "duplicate_records": 0,
+    "duplicates_removed_during_processing": 0,
+    "duplicates_in_final_dataset": 0,
+    "records_requiring_manual_verification": 4,
+    "issue_breakdown": {
+      "missing_country": 0,
+      "missing_procurement_title": 0,
+      "inconsistent_country_name": 0,
+      "invalid_contract_date": 0,
+      "invalid_announcement_date": 0,
+      "invalid_source_url": 0,
+      "missing_source_reference": 0,
+      "invalid_currency_format": 0,
+      "unverified_contract_value": 2,
+      "duplicate_record": 0
+    },
+    "record_level_issues": [
+      {
+        "record_id": "DEMO-FR-002",
+        "verification_status": "sample_illustrative",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "DEMO-PL-003",
+        "verification_status": "sample_illustrative",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "raw_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\raw\\demo_sample_records.json",
+    "processed_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\processed\\demo_processed_procurement.csv",
+    "export_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\demo\\european_procurement_data.csv",
+    "export_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\demo\\european_procurement_data.json",
+    "validation_report": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\demo\\validation_report.json",
+    "source_inventory": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\demo\\source_inventory.csv"
+  }
+}
+2026-12-11 15:21:53,503 | INFO     | src.source_manager | Loaded 8 source definitions from C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\config\sources.json
+2026-12-11 15:21:53,599 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-11 15:21:53,599 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-11 15:21:57,978 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-11 15:21:57,979 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-11 15:21:59,861 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-11 15:21:59,865 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-11 15:22:02,124 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-11 15:22:02,126 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-11 15:22:06,094 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-11 15:22:06,095 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-11 15:22:31,043 | INFO     | src.scraper | Collected 3 HTML records from bmvg_germany_html
+2026-12-11 15:22:31,044 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-11 15:24:12,302 | INFO     | src.source_manager | Loaded 8 source definitions from C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\config\sources.json
+2026-12-11 15:24:12,436 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-11 15:24:12,436 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-11 15:24:19,282 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-11 15:24:19,285 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-11 15:24:21,153 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-11 15:24:21,153 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-11 15:24:23,561 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-11 15:24:23,562 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-11 15:24:27,402 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-11 15:24:27,403 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-11 15:24:55,319 | INFO     | src.scraper | Collected 3 HTML records from bmvg_germany_html
+2026-12-11 15:24:55,320 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-11 15:30:02,080 | INFO     | src.source_manager | Loaded 8 source definitions from C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\config\sources.json
+2026-12-11 15:30:02,175 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-11 15:30:02,175 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-11 15:30:06,461 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-11 15:30:06,464 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-11 15:30:08,271 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-11 15:30:08,272 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-11 15:30:10,338 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-11 15:30:10,338 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-11 15:30:14,204 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-11 15:30:14,204 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-11 15:30:39,244 | INFO     | src.scraper | Collected 3 HTML records from bmvg_germany_html
+2026-12-11 15:30:39,244 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-11 15:32:24,629 | INFO     | src.pdf_extractor | Downloaded PDF (867807 bytes) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\raw\pdfs\b-07-01-02-download-6-ruestungsbericht-data.pdf
+2026-12-11 15:32:24,882 | INFO     | src.scraper | Collected 3 PDF-extracted records from bmvg_ruestungsbericht_pdf
+2026-12-11 15:32:24,883 | INFO     | src.scraper | Collecting from source: Polish Ministry of National Defence (MON) (html)
+2026-12-11 15:32:34,690 | INFO     | src.scraper | Collected 1 HTML records from mon_poland_html
+2026-12-11 15:32:34,694 | INFO     | src.pipeline | Saved 29 raw records to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\raw\raw_procurement_records.json
+2026-12-11 15:32:34,782 | INFO     | src.data_processor | Processed 29 records (0 duplicates removed).
+2026-12-11 15:32:34,811 | INFO     | src.data_processor | Saved processed dataset (29 rows) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\processed\processed_procurement.csv
+2026-12-11 15:32:34,816 | INFO     | src.validator | Validation complete: 29 total, 29 valid, 10 needing manual verification, 0 duplicates.
+2026-12-11 15:32:34,826 | INFO     | src.validator | Saved validation report to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\validation_report.json
+2026-12-11 15:32:34,831 | INFO     | src.source_manager | Exported source inventory (8 sources) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\source_inventory.csv
+2026-12-11 15:32:34,831 | INFO     | src.pipeline | Pipeline finished successfully: 29 final records exported to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports
+2026-12-11 15:32:34,832 | INFO     | __main__ | Execution summary:
+{
+  "demo_mode": false,
+  "raw_records_count": 29,
+  "final_records_count": 29,
+  "validation_report": {
+    "generated_at": "2026-12-11T14:32:34.816731+00:00",
+    "total_records_collected": 29,
+    "valid_records": 29,
+    "records_with_missing_fields": 21,
+    "duplicate_records": 0,
+    "duplicates_removed_during_processing": 0,
+    "duplicates_in_final_dataset": 0,
+    "records_requiring_manual_verification": 10,
+    "issue_breakdown": {
+      "missing_country": 0,
+      "missing_procurement_title": 0,
+      "inconsistent_country_name": 0,
+      "invalid_contract_date": 0,
+      "invalid_announcement_date": 0,
+      "invalid_source_url": 0,
+      "missing_source_reference": 0,
+      "invalid_currency_format": 0,
+      "unverified_contract_value": 3,
+      "duplicate_record": 0
+    },
+    "record_level_issues": [
+      {
+        "record_id": "TED-FRA-339777-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-326472-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-330053-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "raw_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\raw\\raw_procurement_records.json",
+    "processed_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\processed\\processed_procurement.csv",
+    "export_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\european_procurement_data.csv",
+    "export_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\european_procurement_data.json",
+    "validation_report": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\validation_report.json",
+    "source_inventory": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\source_inventory.csv"
+  }
+}
+2026-12-11 15:34:31,951 | INFO     | src.source_manager | Loaded 8 source definitions from C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\config\sources.json
+2026-12-11 15:34:31,995 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-11 15:34:31,995 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-11 15:34:36,016 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-11 15:34:36,017 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-11 15:34:37,880 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-11 15:34:37,880 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-11 15:34:40,004 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-11 15:34:40,004 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-11 15:34:43,333 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-11 15:34:43,333 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-11 15:34:59,699 | INFO     | src.scraper | Collected 2 HTML records from bmvg_germany_html
+2026-12-11 15:34:59,699 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-11 15:35:06,293 | INFO     | src.pdf_extractor | Using cached PDF at C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\raw\pdfs\b-07-01-02-download-6-ruestungsbericht-data.pdf (867807 bytes)
+2026-12-11 15:35:06,488 | INFO     | src.scraper | Collected 3 PDF-extracted records from bmvg_ruestungsbericht_pdf
+2026-12-11 15:35:06,489 | INFO     | src.scraper | Collecting from source: Polish Ministry of National Defence (MON) (html)
+2026-12-11 15:35:14,630 | INFO     | src.scraper | Collected 1 HTML records from mon_poland_html
+2026-12-11 15:35:14,633 | INFO     | src.pipeline | Saved 28 raw records to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\raw\raw_procurement_records.json
+2026-12-11 15:35:14,647 | INFO     | src.data_processor | Processed 28 records (0 duplicates removed).
+2026-12-11 15:35:14,655 | INFO     | src.data_processor | Saved processed dataset (28 rows) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\processed\processed_procurement.csv
+2026-12-11 15:35:14,661 | INFO     | src.validator | Validation complete: 28 total, 28 valid, 9 needing manual verification, 0 duplicates.
+2026-12-11 15:35:14,667 | INFO     | src.validator | Saved validation report to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\validation_report.json
+2026-12-11 15:35:14,670 | INFO     | src.source_manager | Exported source inventory (8 sources) to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports\source_inventory.csv
+2026-12-11 15:35:14,671 | INFO     | src.pipeline | Pipeline finished successfully: 28 final records exported to C:\Users\SWAYAM\Downloads\Website\european-procurement-pipeline\data\exports
+2026-12-11 15:35:14,671 | INFO     | __main__ | Execution summary:
+{
+  "demo_mode": false,
+  "raw_records_count": 28,
+  "final_records_count": 28,
+  "validation_report": {
+    "generated_at": "2026-12-11T14:35:14.661115+00:00",
+    "total_records_collected": 28,
+    "valid_records": 28,
+    "records_with_missing_fields": 4,
+    "duplicate_records": 0,
+    "duplicates_removed_during_processing": 0,
+    "duplicates_in_final_dataset": 0,
+    "records_requiring_manual_verification": 9,
+    "issue_breakdown": {
+      "missing_country": 0,
+      "missing_procurement_title": 0,
+      "inconsistent_country_name": 0,
+      "invalid_contract_date": 0,
+      "invalid_announcement_date": 0,
+      "invalid_source_url": 0,
+      "missing_source_reference": 0,
+      "invalid_currency_format": 0,
+      "unverified_contract_value": 3,
+      "duplicate_record": 0
+    },
+    "record_level_issues": [
+      {
+        "record_id": "TED-FRA-372533-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-326472-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-330053-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "raw_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\raw\\raw_procurement_records.json",
+    "processed_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\processed\\processed_procurement.csv",
+    "export_csv": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\european_procurement_data.csv",
+    "export_json": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\european_procurement_data.json",
+    "validation_report": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\validation_report.json",
+    "source_inventory": "C:\\Users\\SWAYAM\\Downloads\\Website\\european-procurement-pipeline\\data\\exports\\source_inventory.csv"
+  }
+}
+2026-12-13 17:16:14,687 | INFO     | src.source_manager | Loaded 8 source definitions from /content/my_project/european-procurement-pipeline/config/sources.json
+2026-12-13 17:16:14,752 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-13 17:16:14,752 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-13 17:16:16,311 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-13 17:16:16,312 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-13 17:16:18,352 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-13 17:16:18,352 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-13 17:16:20,342 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-13 17:16:20,343 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-13 17:16:22,386 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-13 17:16:22,386 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-13 17:16:30,219 | INFO     | src.scraper | Collected 3 HTML records from bmvg_germany_html
+2026-12-13 17:16:30,220 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-13 17:16:33,405 | INFO     | src.pdf_extractor | Using cached PDF at /content/my_project/european-procurement-pipeline/data/raw/pdfs/b-07-01-02-download-6-ruestungsbericht-data.pdf (867807 bytes)
+2026-12-13 17:16:33,581 | INFO     | src.scraper | Collected 3 PDF-extracted records from bmvg_ruestungsbericht_pdf
+2026-12-13 17:16:33,582 | INFO     | src.scraper | Collecting from source: Polish Ministry of National Defence (MON) (html)
+2026-12-13 17:16:37,685 | INFO     | src.scraper | Collected 1 HTML records from mon_poland_html
+2026-12-13 17:16:37,687 | INFO     | src.pipeline | Saved 29 raw records to /content/my_project/european-procurement-pipeline/data/raw/raw_procurement_records.json
+2026-12-13 17:16:37,735 | INFO     | src.data_processor | Processed 29 records (0 duplicates removed).
+2026-12-13 17:16:37,749 | INFO     | src.data_processor | Saved processed dataset (29 rows) to /content/my_project/european-procurement-pipeline/data/processed/processed_procurement.csv
+2026-12-13 17:16:37,755 | INFO     | src.validator | Validation complete: 29 total, 29 valid, 10 needing manual verification, 0 duplicates.
+2026-12-13 17:16:37,762 | INFO     | src.validator | Saved validation report to /content/my_project/european-procurement-pipeline/data/exports/validation_report.json
+2026-12-13 17:16:37,766 | INFO     | src.source_manager | Exported source inventory (8 sources) to /content/my_project/european-procurement-pipeline/data/exports/source_inventory.csv
+2026-12-13 17:16:37,766 | INFO     | src.pipeline | Pipeline finished successfully: 29 final records exported to /content/my_project/european-procurement-pipeline/data/exports
+2026-12-13 17:16:37,766 | INFO     | __main__ | Execution summary:
+{
+  "demo_mode": false,
+  "raw_records_count": 29,
+  "final_records_count": 29,
+  "validation_report": {
+    "generated_at": "2026-12-13T17:16:37.755894+00:00",
+    "total_records_collected": 29,
+    "valid_records": 29,
+    "records_with_missing_fields": 4,
+    "duplicate_records": 0,
+    "duplicates_removed_during_processing": 0,
+    "duplicates_in_final_dataset": 0,
+    "records_requiring_manual_verification": 10,
+    "issue_breakdown": {
+      "missing_country": 0,
+      "missing_procurement_title": 0,
+      "inconsistent_country_name": 0,
+      "invalid_contract_date": 0,
+      "invalid_announcement_date": 0,
+      "invalid_source_url": 0,
+      "missing_source_reference": 0,
+      "invalid_currency_format": 0,
+      "unverified_contract_value": 3,
+      "duplicate_record": 0
+    },
+    "record_level_issues": [
+      {
+        "record_id": "TED-FRA-372533-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-326472-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-330053-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "raw_json": "/content/my_project/european-procurement-pipeline/data/raw/raw_procurement_records.json",
+    "processed_csv": "/content/my_project/european-procurement-pipeline/data/processed/processed_procurement.csv",
+    "export_csv": "/content/my_project/european-procurement-pipeline/data/exports/european_procurement_data.csv",
+    "export_json": "/content/my_project/european-procurement-pipeline/data/exports/european_procurement_data.json",
+    "validation_report": "/content/my_project/european-procurement-pipeline/data/exports/validation_report.json",
+    "source_inventory": "/content/my_project/european-procurement-pipeline/data/exports/source_inventory.csv"
+  }
+}
+2026-12-13 17:28:15,933 | INFO     | src.source_manager | Loaded 8 source definitions from /content/my_project/european-procurement-pipeline/config/sources.json
+2026-12-13 17:28:16,013 | INFO     | src.pipeline | Starting procurement pipeline (demo_mode=False, country=None)
+2026-12-13 17:28:16,013 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Germany Defence (api)
+2026-12-13 17:28:17,422 | INFO     | src.scraper | Collected 6 records from ted_eu_deu
+2026-12-13 17:28:17,422 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - France Defence (api)
+2026-12-13 17:28:19,428 | INFO     | src.scraper | Collected 5 records from ted_eu_fra
+2026-12-13 17:28:19,429 | INFO     | src.scraper | Collecting from source: EU TED (Tenders Electronic Daily) - Poland Defence (api)
+2026-12-13 17:28:20,616 | INFO     | src.scraper | Collected 6 records from ted_eu_pol
+2026-12-13 17:28:20,617 | INFO     | src.scraper | Collecting from source: BOAMP France (DILA Open Data) - Ministère des Armées (api)
+2026-12-13 17:28:22,654 | INFO     | src.scraper | Collected 5 records from boamp_france
+2026-12-13 17:28:22,654 | INFO     | src.scraper | Collecting from source: German Federal Ministry of Defence (BMVg) - Armaments Portal (html)
+2026-12-13 17:28:30,325 | INFO     | src.scraper | Collected 3 HTML records from bmvg_germany_html
+2026-12-13 17:28:30,326 | INFO     | src.scraper | Collecting from source: German MoD Armaments Report (Rüstungsbericht) PDF (pdf)
+2026-12-13 17:28:33,505 | INFO     | src.pdf_extractor | Using cached PDF at /content/my_project/european-procurement-pipeline/data/raw/pdfs/b-07-01-02-download-6-ruestungsbericht-data.pdf (867807 bytes)
+2026-12-13 17:28:33,690 | INFO     | src.scraper | Collected 3 PDF-extracted records from bmvg_ruestungsbericht_pdf
+2026-12-13 17:28:33,690 | INFO     | src.scraper | Collecting from source: Polish Ministry of National Defence (MON) (html)
+2026-12-13 17:28:37,777 | INFO     | src.scraper | Collected 1 HTML records from mon_poland_html
+2026-12-13 17:28:37,778 | INFO     | src.pipeline | Saved 29 raw records to /content/my_project/european-procurement-pipeline/data/raw/raw_procurement_records.json
+2026-12-13 17:28:37,799 | INFO     | src.data_processor | Processed 29 records (0 duplicates removed).
+2026-12-13 17:28:37,804 | INFO     | src.data_processor | Saved processed dataset (29 rows) to /content/my_project/european-procurement-pipeline/data/processed/processed_procurement.csv
+2026-12-13 17:28:37,809 | INFO     | src.validator | Validation complete: 29 total, 29 valid, 10 needing manual verification, 0 duplicates.
+2026-12-13 17:28:37,814 | INFO     | src.validator | Saved validation report to /content/my_project/european-procurement-pipeline/data/exports/validation_report.json
+2026-12-13 17:28:37,816 | INFO     | src.source_manager | Exported source inventory (8 sources) to /content/my_project/european-procurement-pipeline/data/exports/source_inventory.csv
+2026-12-13 17:28:37,816 | INFO     | src.pipeline | Pipeline finished successfully: 29 final records exported to /content/my_project/european-procurement-pipeline/data/exports
+2026-12-13 17:28:37,817 | INFO     | __main__ | Execution summary:
+{
+  "demo_mode": false,
+  "raw_records_count": 29,
+  "final_records_count": 29,
+  "validation_report": {
+    "generated_at": "2026-12-13T17:28:37.809030+00:00",
+    "total_records_collected": 29,
+    "valid_records": 29,
+    "records_with_missing_fields": 4,
+    "duplicate_records": 0,
+    "duplicates_removed_during_processing": 0,
+    "duplicates_in_final_dataset": 0,
+    "records_requiring_manual_verification": 10,
+    "issue_breakdown": {
+      "missing_country": 0,
+      "missing_procurement_title": 0,
+      "inconsistent_country_name": 0,
+      "invalid_contract_date": 0,
+      "invalid_announcement_date": 0,
+      "invalid_source_url": 0,
+      "missing_source_reference": 0,
+      "invalid_currency_format": 0,
+      "unverified_contract_value": 3,
+      "duplicate_record": 0
+    },
+    "record_level_issues": [
+      {
+        "record_id": "TED-FRA-372533-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-326472-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      },
+      {
+        "record_id": "TED-POL-330053-2024",
+        "verification_status": "needs_manual_verification",
+        "issues": [
+          "unverified_contract_value"
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "raw_json": "/content/my_project/european-procurement-pipeline/data/raw/raw_procurement_records.json",
+    "processed_csv": "/content/my_project/european-procurement-pipeline/data/processed/processed_procurement.csv",
+    "export_csv": "/content/my_project/european-procurement-pipeline/data/exports/european_procurement_data.csv",
+    "export_json": "/content/my_project/european-procurement-pipeline/data/exports/european_procurement_data.json",
+    "validation_report": "/content/my_project/european-procurement-pipeline/data/exports/validation_report.json",
+    "source_inventory": "/content/my_project/european-procurement-pipeline/data/exports/source_inventory.csv"
+  }
+}

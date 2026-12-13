@@ -1,0 +1,2559 @@
+6. Bericht des Bundesministeriums 
+der Verteidigung zu                      
+Rüstungsangelegenheiten 
+ 
+Berlin, Dezember 2017
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+2
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+3 
+ 
+Inhaltsverzeichnis 
+ 
+Vorwort 
+4 
+1. Zahlen, Daten, Fakten 
+7 
+2. Ausgewählte Themen des Rüstungswesens 
+10 
+Vom Bedarf zum Produkt – Bedarfsermittlung und -deckung in der 
+Bundeswehr 
+10 
+Verfahren für die Beschaffung handelsüblicher Informationstechnik 
+24 
+Rüstungskooperation 
+25 
+3. Modernisierung des Rüstungswesens 
+29 
+Verstetigung der Maßnahmen zur Modernisierung des 
+Rüstungsmanagaments 
+30 
+Strategische Grundlagen 
+31 
+Analysephase 
+33 
+Realisierung 
+36 
+Nutzung 
+40 
+Optimierung und Weiterentwicklung KDL 
+46 
+4. Vorausschau 
+52 
+Planung 
+52 
+Organisationsbereich Ausrüstung, Informationstechnik und Nutzung (AIN)
+ 
+54 
+Cyber/Informationstechnik (CIT) 
+56 
+Personal 
+59
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+4 
+ 
+Vorwort 
+Der nun vorliegende sechste Bericht des BMVg zu Rüstungsangelegenhei-
+ten ist Ausdruck der Absicht des BMVg, den Deutschen Bundestag kontinuier-
+lich und transparent zu informieren. 
+In der aktuellen Situation ist es jedoch wichtig zu erwähnen, dass dieser  
+Rüstungsbericht in die Phase der noch nicht abgeschlossenen Regierungs-
+bildung fällt. Während üblicherweise im Herbst die parlamentarischen Bera-
+tungen des Haushalts für das kommende Jahr erfolgen, liegt derzeit lediglich 
+der noch in der letzten Legislaturperiode erarbeitete, aber dem Grundsatz der 
+Diskontinuität unterliegende Haushaltsentwurf für das Jahr 2018 vor, der im 
+Zuge des im Jahr 2018 anstehenden neu aufzusetzenden Haushaltsaufstel-
+lungsverfahrens 2018 noch Änderungen erfahren könnte. Somit können für die 
+Rüstungsprojekte notwendige Richtungsentscheidungen mit zukünftigen fi-
+nanziellen Auswirkungen derzeit nicht getroffen werden, diese Finanzzahlen 
+sind jedoch essentieller Bestandteil der Projektübersichten und -bewertungen. 
+Insbesondere der Rüstungsbericht im Herbst erscheint deshalb mit diesen spe-
+zifischen Informationen zu den dort behandelten Projekten. Aus den vorgenann-
+ten Gründen erfolgt daher ausnahmsweise keine Darstellung zu den einzelnen 
+Rüstungsprojekten. Der Bericht fokussiert auf ausgewählte Themen des Rüs-
+tungswesens sowie auf Modernisierungsmaßnahmen. 
+Ein weiterer zu berücksichtigender Aspekt ist der Umstand, dass der Rüstungs-
+bericht normalerweise im unmittelbaren Anschluss an ein Rüstungsboard 
+erscheint, das der Unterrichtung der Bundesministerin der Verteidigung zu den 
+wesentlichen Rüstungsprojekten der Bundeswehr dient und in dem wichtige 
+Richtungsentscheidungen zu diesen Projekten getroffen werden. Mit Blick auf 
+die derzeitige spezielle Situation, dem Fehlen von validen Finanzzahlen und 
+aus Respekt vor dem Prozess der Regierungsbildung, wurde das Rüstungs-
+board ausgesetzt. Es ist derzeit für das erste Quartal 2018 geplant. Das fort-
+dauernde Risikomanagement der Rüstungsprojekte läuft jedoch in den kon-
+tinuierlich stattfindenden Vorbereitungskreisen für das Rüstungsboard unter 
+Vorsitz der Rüstungsstaatssekretärin weiter. 
+Die vergangene 18. Legislaturperiode des Deutschen Bundestages war von 
+neuen sicherheitspolitischen Herausforderungen geprägt, denen sich 
+Deutschland im Bündnis mit unseren Partnern stellt: Die Bundeswehr nimmt 
+derzeit an 18 Einsätzen und einsatzgleichen Verpflichtungen rund um die Welt 
+teil. Das Rüstungsmanagement muss dabei das benötigte Material in der ent-
+sprechenden Stückzahl, Zeit und Qualität zur Verfügung stellen, um bestmög-
+lich auszubilden und in den sehr unterschiedlichen und herausfordernden  
+Einsätzen bestehen zu können.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+5 
+ 
+Die initiierte Agenda Rüstung hat inzwischen nicht „nur“ Existenzbeweise gelie-
+fert, sondern auch verdeutlicht, dass substantielle und nachhaltige Verände-
+rungen in der Umsetzung möglich sind. Der zu Beginn der Legislaturperiode 
+existierende Entscheidungsstau bei Rüstungsprojekten konnte weitgehend 
+überwunden werden. Kennzeichnend hierfür sind die 78 vom Parlament be-
+schlossenen 25 Mio. Euro-Vorlagen mit einem Volumen von mehr als 30 Mrd. 
+Euro. Erstes Material ist bereits zugelaufen und wird eingesetzt  
+(siehe Kapitel 1). 
+Um das zu erreichen und die Leistungsfähigkeit in Planung und Rüstung zu er-
+höhen, wurden in den letzten drei Jahren die strategischen Grundlagen ge-
+schaffen. Durch Umsetzung einer strikten Bedarfssicht wurde die aufgaben- 
+und strukturgerechte Ausstattung der Bundeswehr ermittelt und in die Trend-
+wenden Personal, Material und Finanzen eingebracht. Ziel ist es, die existie-
+renden hohlen Strukturen systematisch zu füllen sowie notwendige Moderni-
+sierungen einzuleiten. 
+Hinzu kommt eine klare rüstungspolitische Ausrichtung mit der Festlegung von 
+nationalen Schlüsseltechnologien, um - mit Blick auf begrenzte Ressourcen - 
+festzulegen, welche Technologien und Industriezweige bzw. Unternehmen für 
+Deutschland aus Souveränitätserwägungen kritisch sind.  
+Neben einer klaren Strategie stand die Stabilisierung und systematische Opti-
+mierung der Planungs- und Beschaffungsprozesse im Fokus (Kapitel 3 und 
+4). Kernelemente sind die Verstetigung und Fortentwicklung der mit der Agen-
+da Rüstung eingeführten Modernisierungen und Verbesserungen. Dazu zählen 
+der weitere Roll-Out eines durchgängigen Risikomanagements in Rüstungs-
+projekten (Kapitel 3), die Modernisierung der wichtigen Beschaffungsregeln 
+(Kapitel 2) sowie die Weiterentwicklungen bei Komplexen Dienstleistungen 
+(Kapitel 3). Darüber hinaus konnten auch methodische Weiterentwicklungen 
+(Portfolio- und Vertragsmanagement) und Fortschritte im Projektmanagement 
+erreicht werden. Begleitet wurden alle diese Maßnahmen durch erfolgreiche 
+strukturelle Nachsteuerungen, wie die Aufstellung der Abteilung CIT und des 
+Kommandos CIR sowie die moderate Nachjustierung im BAAINBw.  
+In Summe ist dieser Rüstungsbericht ein Teil der durch das BMVg angestrebten 
+Transparenz und verdeutlicht wesentliche Ziele der Agenda Rüstung, die in der 
+18. Legislaturperiode erreicht worden sind: Die Agenda Rüstung wirkt, etliche 
+Projekte konnten stabilisiert und Fortschritte erreicht werden, wenngleich – vor 
+allem bei langjährigen Projekten – bereits unterlaufene Fehler, insbesondere im 
+Projektaufsatz, nicht mehr geheilt werden können.   
+Künftige Absicht des BMVg ist es daher, die mit der Agenda Rüstung  
+eingeleiteten Veränderungsprozesse konsequent fortzusetzen und die  
+effiziente und effektive Bedarfsdeckung der Bundeswehr weiterhin als 
+Zielmarke zu nehmen. Die begonnenen Trendwenden sind zu verstetigen, um
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+6 
+ 
+unsere Aufgaben im Rahmen von Landes- und Bündnisverteidigung und 
+im Krisenmanagement erfüllen zu können.  
+Mit dem Blick nach vorne liegen weitere Schwerpunkte im Rüstungsbereich auf 
+der neu aufgesetzten Agenda Nutzung, als komplementärem Element zur 
+Agenda Rüstung, der Digitalisierung & Cyber sowie der perspektivischen Wei-
+terentwicklung zu einer Europäischen Verteidigungsunion mit einer starken 
+Sicherheits- und Verteidigungsindustrie. 
+Ziele der Agenda Nutzung sind die Einführung einer Steuerungslogik und die 
+Einbindung des Nutzungsmanagements in die strategisch- und operative 
+Planung, um die Einsatzbereitschaft weiter zu erhöhen. Dazu gehört auch die 
+Verbesserung der Situation im Einkauf, um die nachhaltige Ersatzteilver-
+sorgung der Bundeswehr sicherzustellen. 
+Der gestiegenen Bedeutung des Themas Cyber- und Informationstechnik 
+wird mit der Weiterentwicklung der Digitalisierung der Bundeswehr, des In-
+formations- und Kommunikationsverbundes sowie des Organisationsbe-
+reichs CIR (Kapitel 4) und der Anpassung ihrer IT-Beschaffungsverfahren 
+(Kapitel 2) Rechnung getragen. Hierzu sind unter anderem die Einführung der 
+Methode Architektur und neue Ansätze bei Forschung und Innovation im Be-
+reich Cyber geplant. 
+Auf dem Weg zu einer Europäischen Verteidigungsunion ist die zukunftweisen-
+de Entscheidung der Mehrheit der EU-Staaten über eine ständige strukturierte 
+Zusammenarbeit in der gemeinsamen Sicherheits- und Verteidigungspolitik 
+(PESCO) der erste Schritt für die Bundeswehr. Dabei müssen die einzelnen 
+europäischen Streitkräfte gemeinsam schneller entscheiden, effektiver 
+werden und kooperieren. Dies gilt insbesondere bei Forschung & Entwick-
+lung, bei Beschaffung, in der Nutzung und bei der Ausbildung. Mit dem Auf-
+setzen des European Defence Action Plan und des European Defence Fund 
+soll die europäische Kooperation gefördert werden und gleichzeitig als Kataly-
+sator zur Beseitigung der Defragmentierung wirken. Ziel ist eine Modernisierung 
+und Verbesserung der militärischen Fähigkeiten durch eine leistungs- und wett-
+bewerbsfähige europäische Sicherheits- und Verteidigungsindustrie (Kapitel 2).
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+7 
+ 
+1. Zahlen, Daten, Fakten 
+Das Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundes-
+wehr (BAAINBw) und seine Dienststellen sind marktrelevante öffentliche Auf-
+traggeber und gestalten große Teile des Investivanteils des deutschen Verteidi-
+gungshaushalts insbesondere im Ausgabenbereich Militärische Beschaffungen. 
+Nachfolgende Angaben illustrieren den Umfang des Rüstungswesens1. 
+ 
+Überblick BAAINBw (1. Januar - 31. Oktober 2017) 
+Anzahl Dienstposten im 
+BAAINBw und seinen  
+Dienststellen  
+11.026 
+Anzahl der bisher durch das 
+BAAINBw geschlossenen  
+Beschaffungsverträge2 
+6.572 
+Umsetzung von 25 Mio. Euro-
+Vorlagen 29 
+Anzahl Projekte  
+(inkl. Nutzungsphase)  1.254 
+Anzahl F&T3-Vorhaben 798 
+ 
+Ergebnisse des Jahres 2017 (1. Januar - 31. Oktober 2017) sowie Auswir-
+kungen in der Truppe 
+ 
+Volumen der 25 Mio. Euro-Vorlagen 
+14 Mrd. € Der Haushaltsausschuss des Deutschen 
+Bundestages hat 34 von 35 der ihm vorge-
+legten 25 Mio. Euro-Vorlagen zugestimmt. 
+ 
+ 
+ 
+                                            
+1 Stichtag: 31. Oktober 2017. 
+2 Beschaffungsverträge sind Direktverträge (In- und Ausland), die Lieferungen und Leistungen für die Bundeswehr 
+betreffen und Zahlungsverpflichtungen begründen. Grundlage dieser Darstellung ist die statistische Erfassung der 
+Daten durch das BAAINBw (SinN, EMIR, SASPF), ohne Güteprüfstellen. 
+3 Forschung & Technologie.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+8 
+ 
+Auswahlentscheidungen4 
+56 Anzahl der gezeichneten Auswahlentschei-
+dungen (AWE) 
+Beispiele:  
+ System Sturmgewehr Bundeswehr 
+ Joint Fire Support Team, schwer (zur Koor-
+dinierung und Leitung von Feuerunterstüt-
+zung auf Plattform BOXER) 
+ Vordringliches Marine Unmanned Aircraft 
+System für Korvetten der Klasse 130 
+ Mehrrollenfähiges Tankflugzeug (Multirole 
+Transport Tanker Aircraft/MRTT) 
+ 
+Projekte, die vollständig in den Streitkräften zugelaufen sind (Auswahl) 
+6 aktive Aufklärungsausstattungen auf EAGLE 
+IV (System zur Aufklärung zellularer Netze) 
+14 Ausbildungsausstattung Simulator Flugsiche-
+rung Platzkontrolle II (ASFP II) 
+14 (von nun insgesamt 45) elektronischen 
+Schutzausstattungen (CG-13) gegen fernge-
+steuerte Auslösung von Sprengvorrichtungen 
+(RCIED5) zur Integration in Fahrzeuge des 
+Typs DINGO  
+115 elektronische Basisschutzausstattungen 
+(CG-12+) gegen ferngesteuerte Auslösung 
+von Sprengvorrichtungen (RCIED) für unter-
+schiedliche Fahrzeuge 
+115 Scharfschützengewehr mittlere Reichweite 
+(G29) 
+1.700 schultergestützte Abschussgeräte 
+ 
+ 
+                                            
+4 Die Auswahlentscheidung (AWE) ist ein Instrument aus dem CPM (nov.) und bezeichnet die abschließende Entschei-
+dung über die Realisierung eines konkreten Lösungsvorschlages, um eine Fähigkeitslücke zu schließen. 
+5 RCIED: Remote Controlled Improvised Explosive Device.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+9 
+ 
+Projekte, die noch nicht vollständig in den Streitkräften zugelaufen sind 
+(Auswahl) 
+16 von 133 geschützten Transportfahrzeugen 
+mit einer Zuladung bis zu 15 Tonnen 
+25 von 60 schweren Maschinengewehren M2 
+(quick change barrel) für den Boxer 2. Los 
+40 von 157 Fusionsbrillen für das Kommando 
+Spezialkräfte 
+ 
+Zulauf bei Kat. A-Projekten6 (Auswahl) 
+5  Unterstützungshubschrauber TIGER 
+6 NATO-Hubschrauber NH 90 
+6  Transportflugzeuge A400M 
+54 Schützenpanzer PUMA 
+ 
+ 
+ 
+ 
+                                            
+6 Projekte, die der Kategorie A (Kat. A-Projekte) zugeordnet werden, stehen wegen ihrer besonderen Bedeutung im 
+Fokus der Leitung des BMVg.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+10 
+ 
+2. Ausgewählte Themen des Rüstungswesens  
+Vom Bedarf zum Produkt – Bedarfsermittlung und -deckung in der Bun-
+deswehr  
+Das durch die Bundeswehr zu beschaffende Wehrmaterial ist sehr heterogen – 
+es reicht vom Verbandmaterial über Funkgeräte bis hin zu hochkomplexen Waf-
+fensystemen wie Schiffen, Luftfahrzeugen und Panzern. Auch die Anforderun-
+gen an das Material selbst sind hoch, denn es geht um die Sicherheit der Sol-
+datinnen und Soldaten. Um geeignete Ausstattung bereitzustellen und das Risi-
+ko von Fehlbeschaffungen zu minimieren, erfolgt die Entwicklung und Beschaf-
+fung von Wehrmaterial entlang des novellierten Customer Product Ma-
+nagement (CPM (nov.)). Dieser ist die ressortinterne Rahmenweisung zur fä-
+higkeitsorientierten Bedarfsermittlung, zur zeitgerechten und wirtschaftlichen 
+Bedarfsdeckung mit einsatzreifen Produkten und Dienstleistungen sowie zu 
+deren effizienten Nutzung. Die Verfahrensbestimmungen berücksichtigen auch 
+die externen rechtlichen Vorgaben, wie beispielsweise das Vergabe- und das 
+Haushaltsrecht. 
+Der CPM (nov.) wird seit gut viereinhalb Jahren in der Bundeswehr angewen-
+det. Durch die Projektarbeit und durch gezielte Analysen, z.B. im Rahmen der 
+Agenda Rüstung, konnten in diesem Zeitraum vielfältige Erfahrungen gesam-
+melt und Verbesserungspotenziale identifiziert werden.  
+Diese wurden teilweise bereits durch Einzelregelungen umgesetzt. Hierzu ge-
+hören unter anderem das Vereinfachte Verfahren zur Realisierung von Bedar-
+fen bis 500.000 Euro7, ein für die Bedarfsdeckung im Bereich handelsüblicher 
+Informationstechnik angepasstes Verfahren sowie Änderungen bei der Deckung 
+unvorhergesehener einsatzdringlicher Bedarfe. Damit stehen nunmehr ver-
+schiedene passgenaue Verfahren zur Verfügung, die den Anforderungen unter-
+schiedlicher Projekte besser gerecht werden. Um diese neuen Verfahren auch 
+in der Verfahrensvorschrift zu verankern und damit den Prozessanwendern 
+mehr Handlungssicherheit zu geben, wurde eine Überarbeitung des CPM (nov.) 
+eingeleitet. Über die Ergebnisse der Überarbeitung wird im nächsten Rüs-
+tungsbericht informiert. 
+Ziel des vorliegenden Beitrages ist es, Einblick in die notwendigen Vorgänge, 
+Prozesse sowie die jeweiligen Zusammenhänge im Rahmen eines Beschaf-
+fungsverfahrens zu geben.  
+Im Folgenden wird der Ablauf einer Beschaffung von der Bedarfsermitt-
+lung bis zur Bedarfsdeckung gemäß CPM8 entlang eines fiktiven Beispiels 
+(kursiv) beschrieben.   
+                                            
+7 Siehe Bericht des BMVg zu Rüstungsangelegenheiten (Rüstungsbericht) April 2017. 
+8 Nachfolgend wird der Einfachheit halber in diesem Beitrag die Abkürzung „CPM“ gebraucht. Zudem soll dieser Begriff 
+nach Abschluss der Überarbeitung des CPM (nov.) für diesen zukünftig als Abkürzung dienen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+11 
+ 
+Ausgangsüberlegung ist, dass Patrouillen im Einsatz durch Sanitätskräfte mit 
+hochmobilen und geschützten Sanitätsfahrzeugen begleitet werden. Mit dem 
+voraussichtlichen Ende der Nutzung der bisherigen Fahrzeuge würde diese Fä-
+higkeit entfallen und eine sogenannte Fähigkeitslücke entstehen. 
+Die Identifikation von Fähigkeitslücken erfolgt auf zwei Wegen: Unter Feder-
+führung des BMVg wird in Zusammenarbeit mit dem Planungsamt der Bundes-
+wehr (PlgABw) im sogenannten „TOP-DOWN“-Ansatz fortlaufend ein übergrei-
+fender Abgleich zwischen den im Fähigkeitsprofil der Bundeswehr geforderten 
+(SOLL) und den vorhandenen (IST) Fähigkeiten der Bundeswehr durchgeführt. 
+Komplementär hierzu können die Organisationsbereiche der Bundeswehr im 
+sogenannten „BOTTOM-UP“-Ansatz auf eine Fähigkeitslücke bzw. ein Fähig-
+keitsdelta hinweisen. Im vorliegenden Fall könnte dieser Hinweis durch das 
+Kommando Sanitätsdienst der Bundeswehr erfolgen. 
+Damit die absehbare Fähigkeitslücke vermieden werden kann, ist zunächst zu 
+beschreiben9, welche Fähigkeit benötigt wird. Neben den wesentlichen Fähig-
+keitsforderungen ist auch der veranschlagte Zeit- und Kostenrahmen zu doku-
+mentieren. 
+Erkenntnisse aus der Fähigkeitsanalyse bzw. vorgenannten Dokumenten  
+werden bundeswehrgemeinsam durch das PlgABw bewertet. Das BMVg über-
+prüft zudem diese Bewertungen unter gesamtplanerischen Gesichtspunkten. 
+Sofern die Fähigkeitslücke anerkannt wird, beginnt, unter Berücksichtigung 
+des zuvor festgelegten Zeit- und Kostenrahmens, die Umsetzung in den ent-
+sprechenden Bedarfsdeckungs- bzw. Beschaffungsprozessen.  
+Der Beschaffungsprozess nach CPM gliedert sich in drei Phasen:  
+Analysephase, Realisierungsphase und Nutzungsphase. 
+ 
+ 
+Ablauf des Basisverfahrens gemäß CPM 
+ 
+ 
+ 
+                                            
+9 Dies geschieht u.a. mittels Grobabschätzung/Vorhabenskizze bzw. Initiative. 
+LV
+AWE
+GeNu
+Realisierung
+Nutzung
+Vor-
+Analyse
+Analyse
+FFF
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+12 
+ 
+Analysephase 
+Der Analysephase kommt eine bedeutende Rolle im Gesamtprozess zu. Bereits 
+zu diesem frühen Zeitpunkt werden die wesentlichen Weichen für den gesam-
+ten Lebensweg des Produktes bzw. der Dienstleistung gestellt. Je sorgfältiger 
+hier die Grundlagen gelegt werden, umso planbarer lässt sich das Projekt um-
+setzten. Die Forderungslage (notwendige Fähigkeiten des erforderlichen 
+Wehrmaterials) und der Lösungsweg für die Realisierung werden abschlie-
+ßend festgelegt. Spätere Änderungen können den Projektverlauf im Hinblick 
+auf Leistung, Zeit und Kosten maßgeblich beeinträchtigen. 
+Im ersten Teil der Analysephase geht es darum, die tatsächlichen Anforde-
+rungen an die Funktionalität des zu beschaffenden Materials so genau wie 
+möglich zu erfassen („Was wird benötigt?“). Dadurch wird sichergestellt, dass 
+nur die funktionalen Forderungen (Fähigkeiten) weiter betrachtet werden, die 
+zwingend erforderlich sind. 
+Hierzu richtet das PlgABw ein Integriertes Projektteam (IPT) ein, das das 
+CPM-Dokument „Fähigkeitslücke und Funktionale Forderung“ (FFF) erar-
+beitet. Im IPT wird die Fachexpertise  
+- des Bedarfsträgers (PlgABw10),  
+- des Bedarfsdeckers (BAAINBw),  
+- des künftigen Nutzers/Betreibers (OrgBer) und  
+- der Industrie (soweit erforderlich und vergaberechtlich zulässig)  
+gebündelt. Das IPT besteht über den gesamten Lebensweg des Projekts. Er-
+fahrungen und Projektwissen bleiben so über den gesamten Lebenszyklus er-
+halten.  
+Wesentlicher Bestandteil der FFF sind die Forderungen, die an das benötigte 
+Wehrmaterial gestellt werden. Die Forderungen sind grundsätzlich funktional 
+sowie lösungswegneutral zu formulieren und zu gewichten. Durch die lösungs-
+wegneutrale Formulierung ist gewährleistet, dass im zweiten Teil der Analyse-
+phase auch neue, innovative Lösungsansätze einer technisch-wirtschaftlichen 
+Betrachtung unterzogen werden können. Die Gewichtung der Forderungen ist 
+Voraussetzung für die Bewertung des Erfüllungsgrades der Forderungen durch 
+unterschiedliche Lösungsvorschläge.  
+Die FFF enthält ebenfalls eine fortgeschriebene Prognose des Zeit- und 
+Kostenrahmens (siehe nachfolgende Hintergrundinformation zur Belastbarkeit 
+von Finanzbedarfen zwischen erster grober Planung und Realisierung) für den 
+gesamten Lebensweg der möglichen Lösung. Die FFF wird durch den General-
+inspekteur der Bundeswehr (GenInsp) gebilligt11. 
+                                            
+10 Bei Projekten mit überwiegendem IT-Bezug das Kommando Cyber- und Informationsraum (KdoCIR). 
+11 Bei Projekten, die auf Ämterebene bearbeitet werden, zeichnet der Amtschef des Planungsamts der Bundes-
+wehr/Inspekteur CIR die FFF.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+13 
+ 
+Im vorliegenden Beispiel des Sanitätsfahrzeugs könnten Forderungen zum 
+Schutz und zur Mobilität (z.B. in Anlehnung an die zu begleitenden Patrouillen-
+fahrzeuge) formuliert werden. Hinzu kämen etwa auch Forderungen zur Anzahl 
+der zu Transportierenden und zur Qualität der Verwundetenversorgung. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Finanzbedarfe von künftigen Rüstungsprojekten werden bis zum Vorliegen 
+von Angeboten der Industrie geschätzt. Diese Schätzungen werden für die 
+interne Rüstungsinvestitionsplanung benötigt. Die Genauigkeit dieser Schät-
+zungen nimmt, entsprechend der fortschreitenden Festlegung von Rahmen-
+bedingungen, beginnend mit der Voranalyse- über die Analysephase bis zur 
+Realisierung stetig zu. Ein Vergleich dieser Schätzungen mit den tatsächlich 
+im Vergabeverfahren erzielten Beschaffungspreisen ist jedoch nicht möglich.  
+In der Voranalyse werden durch das Planungsamt der Bundeswehr u.a. die 
+voraussichtlichen Finanzbedarfe für Realisierung und Betrieb ermittelt 
+bzw. geschätzt. Grundlage sind Abfragen beim BAAINBw (Kostenkompe-
+tenzcenter und zuständigen Fachabteilungen) ergänzt um Erfahrungswerte 
+und Informationen aus offenen Quellen.  
+Potentielle Auftragnehmer werden nicht an diesen Schätzungen beteiligt, 
+um mögliche Auswirkungen auf ein späteres Vergabeverfahren zu vermei-
+den.  
+ 
+Auf dem Weg zur Billigung einer Maßnahme über die Schritte Planungsport-
+folio, der Erarbeitung des Dokuments „Fähigkeitslücke und Funktionale For-
+derung“ (FFF) sowie der Lösungsvorschläge (LV) konkretisieren sich diese 
+Schätzungen zwar, es bleiben aber Prognosen, die der bundeswehrinter-
+nen Rüstungsinvestitionsplanung dienen. 
+LV
+AWE
+GeNu
+Realisierung
+Nutzung
+Vor-
+Analyse
+Analyse
+FFF
+Bw-interne Kommunikation 
+Koordination Planung und CPM (nov.)
+Externe Kommunikation
+Für Vergleiche geeignet
+Finanzbedarf
+1. 
+Angebots-
+eingang
+Hintergrundinformation zur Belastbarkeit von Finanzbedarfen zwischen 
+erster grober Planung und Realisierung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+14 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Nachdem im ersten Teil der Analysephase umfassend beschrieben wurde, wel-
+che Funktionalitäten bzw. Fähigkeiten benötigt werden, ist das Ziel des zweiten 
+Teils der Analysephase, verschiedene Wege aufzuzeigen, um die geforderten 
+Funktionalitäten bereitzustellen („Wie können die Forderungen umgesetzt wer-
+den?“). 
+Im zweiten Teil der Analysephase „übersetzt“ das IPT - nunmehr unter Lei-
+tung des BAAINBw - die funktionalen Forderungen in technisch funktionale 
+Leistungswerte bzw. -parameter und analysiert auf dieser Grundlage unter-
+schiedliche Lösungswege, die jeweils in sogenannten Lösungsvorschlägen 
+(LV) beschrieben werden. Sie unterscheiden sich z.B. durch einen unterschied-
+lichen Erfüllungsgrad der Forderungen sowie unterschiedliche Kosten und Rea-
+lisierungszeiten. Im Rahmen der Erstellung der Lösungsvorschläge muss sich 
+jedoch mindestens ein Lösungsvorschlag innerhalb des Kostenrahmens befin-
+den. 
+Die Entscheidung, welcher Lösungsvorschlag umgesetzt werden soll, trifft der 
+GenInsp im Rahmen seiner Gesamtverantwortung für die Planung der Bundes-
+wehr, die Einsatzfähigkeit und Einsatzbereitschaft der Streitkräfte sowie deren 
+Einsatz. Diese Entscheidung, die sogenannte Auswahlentscheidung (AWE)12, 
+ist das haushaltsbegründende Dokument für die Realisierung und beschließt 
+die Analysephase. 
+Beim gewählten Beispiel könnte im zweiten Teil der Analysephase untersucht 
+werden, inwieweit Produktverbesserungen an einem bereits eingeführten Sani-
+tätsfahrzeug die Forderungen z.B. durch eine Erhöhung des Schutzes oder eine 
+Verbesserung der Mobilität erfüllen könnten. Als weiterer denkbarer Lösungs-
+weg käme die Beschaffung am Markt verfügbarer Produkte, z.B. Sanitätsfahr-
+zeuge anderer Nationen, die auch die wesentlichen Forderungen der Bundes-
+wehr erfüllen, in Frage. Als dritte Option könnte die Entwicklung eines neuen 
+Sanitätsfahrzeugs betrachtet werden, bei der die (funktionalen) Vorgaben der 
+FFF zugrunde gelegt werden. 
+Im Weiteren soll davon ausgegangen werden, dass sich der GenInsp für eine 
+marktgängige Lösung entscheidet, da mit dieser mehr Forderungen erfüllt wer-
+den können als bei der Produktverbesserung. Darüber hinaus fallen die Kosten 
+                                            
+12 Bei Projekten, die auf Ämterebene bearbeitet werden, trifft der Amtschef des Planungsamts der Bundes-
+wehr/Inspekteur CIR die Auswahlentscheidung. 
+Erst mit Beginn des Vergabeverfahrens erfolgt durch das BAAINBw mit der 
+Angebotsaufforderung die konkrete Beteiligung der Industrie. Mit der Aus-
+wertung der Industrieangebote ergeben sich erste belastbare Finanzbe-
+darfskalkulationen, die ebenso wie die späteren vertraglich vereinbarten 
+Preise und mögliche Entwicklungen in der Vertragsumsetzung Grundlage für 
+die transparente Darstellung der Kostenentwicklung von Rüstungsprojek-
+ten gegenüber Parlament und Öffentlichkeit sind.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+15 
+ 
+und die Realisierungsdauer deutlich geringer aus als bei der dritten Option, ei-
+ner Neuentwicklung. 
+ 
+Realisierungsphase 
+In der vorhergehenden Analysephase wurde ermittelt, welche Fähigkeiten be-
+nötigt werden und festgelegt, wie die Fähigkeiten bereitgestellt werden sollen. 
+In der Realisierungsphase geht es darum, den ausgewählten Lösungsweg um-
+zusetzen und dem Nutzer/Betreiber damit geeignete Produkte und Dienst-
+leistungen zeitgerecht und einsatzreif zur Verfügung zu stellen. 
+Der Projektleiter (PL) im BAAINBw ergreift geeignete Maßnahmen, um das 
+Projekt im vorgesehenen Leistungs-, Zeit- und Kostenrahmen zu realisieren 
+und richtet sein Handeln an den Grundsätzen der Wirtschaftlichkeit und 
+Sparsamkeit aus. Zudem berücksichtigt er alle relevanten Anteile des Projek-
+tes, von technisch-wirtschaftlichen Aspekten über Sicherheitsfragen, Infrastruk-
+tur, Ausbildung und Logistik bis hin zu Ergonomie und Umweltschutz. Dabei 
+kann er sich auf die Expertise der Fachbereiche des BAAINBw abstützen. Risi-
+ken im Projektverlauf begegnet er durch ein begleitendes Risikomanage-
+ment. 
+Zunächst erarbeitet der PL mit seinem IPT auf Grundlage der AWE die Leis-
+tungsbeschreibung. Auf dieser Grundlage führt das BAAINBw das Vergabe-
+verfahren (Ausschreibung, Angebotsauswertung, Zuschlagserteilung) durch.  
+Dabei sind unter anderem - abhängig von der Art des Auftrags und des Auf-
+tragswertes - die Vorgaben des Gesetzes gegen Wettbewerbsbeschränkung 
+(GWB), der Vergabeverordnung (VgV) oder der Vergabeverordnung für die Be-
+reiche Verteidigung und Sicherheit (VSVgV) oder der gerade neu erlassenen 
+Unterschwellenvergabeordnung (UVgO13) zu berücksichtigen (siehe nachfol-
+gende Hintergrundinformation zum Vergaberecht).  
+ 
+ 
+                                            
+13 Ehemals VOL/A, bezogen auf Vergaben, die unterhalb eines bestimmten Vertragswertes liegen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+16 
+ 
+ 
+ 
+Anhand des geschätzten Auftragswertes und des Leistungsgegenstandes ist 
+zunächst das einschlägige nationale Vergabeverfahrensrecht (sog. "weiße 
+Beschaffung“, dann VgV oder verteidigungs- und sicherheitsrelevanter Auf-
+trag, dann VSVgV bzw. im Unterschwellenbereich in beiden Fällen UVgO) 
+und nachfolgend die konkrete Vergabeart festzulegen.  
+Ausgehend von dem hier aufgezeigten Beispielsfall (Beschaffung eines 
+marktgängigen geschützten und hochmobilen Sanitätsfahrzeugs für den Pat-
+rouilleneinsatz) läge eine Lieferung von Militärausrüstung und damit ein ver-
+teidigungs- oder sicherheitsspezifischer Auftrag vor, der sich nach der 
+VSVgV bemisst.  
+Als regelmäßige Verfahrensarten sieht die VSVgV das nicht offene Verfah-
+ren oder das Verhandlungsverfahren mit Teilnahmewettbewerb vor, wobei 
+der Auftraggeber zwischen diesen frei wählen kann. Trotz ihrer formellen 
+Gleichwertigkeit unterscheiden sich das nicht offene Verfahren und das Ver-
+handlungsverfahren dadurch, dass im Rahmen des nicht offenen Verfahrens 
+keine Verhandlungen über die Angebote zulässig sind.  
+Innerhalb dieser Verfahrensarten und ausgehend vom grundsätzlichen Vor-
+rang der Vergabe im Wettbewerb kann der Auftraggeber prüfen, ob ein 
+Ausnahmetatbestand vorliegt, der eine Einschränkung des Wettbewerbs 
+rechtfertigen könnte. Ein solcher kann beispielsweise zu einem Verhand-
+lungsverfahren ohne vorgeschalteten Teilnahmewettbewerb führen. Diese 
+Verfahrensart kommt unter anderem bei technischen Alleinstellungsmerkma-
+len, dem Schutz von Ausschließlichkeitsrechten wie Patent- oder Urheber-
+rechten, oder in Einzelfällen auch aufgrund besonderer Dringlichkeit in Be-
+tracht.  
+Allerdings werden dabei Dringlichkeitsaspekte im Zusammenhang mit Eins-
+ätzen der Bundeswehr und speziell dem unmittelbar aus den Einsätzen re-
+sultierenden Erfordernis des Schutzes der deutschen Soldatinnen und Solda-
+ten bisher nicht explizit in der Vorschrift erwähnt. 
+ 
+[Exkurs zu Ausnahmen vom Vergaberecht:  
+Das Gesetz gegen Wettbewerbsbeschränkungen (GWB) benennt Ausnah-
+men, bei deren Vorliegen der Auftraggeber weder die VgV noch die VSVgV 
+anzuwenden hat. Wie in anderen Rechtsgebieten auch bedürfen diese einer 
+fundierten Begründung. Ausgenommen vom Vergaberecht sind nach dem 
+GWB u.a. Aufträge, die dem Anwendungsbereich des Art. 346 Abs. 1 b.) 
+AEUV unterliegen. Dies betrifft auch Aufträge zu verteidigungsindustriellen 
+Schlüsseltechnologien, deren Verfügbarkeit aus nationalem Sicherheitsinte-
+resse zu gewährleisten ist. Jedoch wird dieser Fall im GWB nicht ausdrück-
+lich aufgeführt.]  
+Hintergrundinformation zum Vergaberecht
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+17 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bei einem Verhandlungsverfahren mit Teilnahmewettbewerb fordert der öf-
+fentliche Auftraggeber dann eine unbeschränkte Anzahl von Unternehmen 
+öffentlich zur Abgabe von Teilnahmeanträgen auf. Beim Verhandlungsver-
+fahren ohne Teilnahmewettbewerb erfolgt keine öffentliche Aufforderung zur 
+Abgabe von Teilnahmeanträgen, sondern unmittelbar eine Aufforderung zur 
+Abgabe von Erstangeboten an die vom Auftraggeber ausgewählten potenti-
+ellen Auftragnehmer 
+Als rechtlich formalisiertes Verfahren gibt es innerhalb des Vergaberechts 
+feste und „variable“ Fristen. Besonders die Teilnahmefristen (für die o.g. 
+Teilnahmeanträge) sind normativ festgelegt, aber auch bei den Angebots-
+fristen gibt es gesetzlich normierte (Mindest-)Fristen bis zur Abgabe der An-
+gebote. Gerade bei der Angebotserstellung gilt ferner der Grundsatz, dass 
+der Auftraggeber die Pflicht hat, eine angemessene Angebotsfrist einzuräu-
+men, die der Komplexität sowie der Ausarbeitungszeit der Angebote ange-
+messen ist, um auf diese Weise einen funktionierenden Wettbewerb sicher-
+zustellen. 
+Die Angebotsfristen werden daher maßgeblich durch die besonderen sachli-
+chen Gegebenheiten des jeweiligen Beschaffungsverfahrens beeinflusst. Je 
+komplexer hier der Beschaffungsgegenstand ist, desto mehr Zeit muss dem 
+Bieter eingeräumt werden, um ein adäquates Angebot zu erarbeiten. 
+Mit diesem zeitlichen Ansatz korrespondiert auf Auftraggeberseite ein ent-
+sprechender Zeitraum, um die für das Beschaffungsverfahren erforderliche 
+Leistungsbeschreibung im Vorfeld zu erarbeiten. Beide Bestandteile des 
+Verfahrens, sowohl die aussagekräftige Leistungsbeschreibung des Auf-
+traggebers als auch das darauf aufbauende Angebot des potentiellen Auf-
+tragnehmers sind aufgrund ihrer sachlichen Notwendigkeit für ein funktionie-
+rendes Wettbewerbsverfahren unabhängig von jeglichen vergaberecht-
+lich (zeitlichen) Vorgaben für einen ordnungsgemäßen Prozessablauf ge-
+mäß CPM angemessen auszuplanen. 
+Nach Prüfung und Bewertung der eingegangenen Angebote wird der Zu-
+schlag auf das wirtschaftlichste Angebot erteilt, was nicht zwingend gleich-
+bedeutend mit dem günstigsten Angebot im Sinne des niedrigsten Preises 
+ist. 
+Es bleibt festzuhalten, dass die Anwendung des öffentlichen Vergaberechts 
+weiterhin wesentliche Rahmenbedingungen für nationale Rüstungsbeschaf-
+fungen setzt und damit auch teilweise ursächlich für langwierige Projektlauf-
+zeiten ist.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+18 
+ 
+Im Falle des hier gewählten Beispiels wäre die Durchführung eines Verhand-
+lungsverfahrens mit Teilnahmewettbewerb denkbar, um geeignete Bieter zu 
+identifizieren. Diese erhalten dann in einem zweiten Schritt die vollständigen 
+Ausschreibungsunterlagen (einschließlich der Angebotsbewertungsmatrix, so-
+fern nicht alleine der Preis zur Angebotsbewertung herangezogen werden soll) 
+und werden aufgefordert, bis zu einem bestimmten Stichtag ein Angebot abzu-
+geben. Das nach Auswertung ggf. anhand der Angebotsbewertungsmatrix wirt-
+schaftlichste Angebot erhält dabei den Zuschlag.  
+Neben der Festlegung der Leistung liegt ein weiterer Schwerpunkt der Ver-
+tragsverhandlung mit dem potentiellen Auftragnehmer in der Festlegung eines 
+angemessenen Preises für diese Leistung (siehe gesonderte Information zum 
+Preisrecht). 14 
+ 
+ 
+ 
+                                            
+14 „Verordnung PR Nr. 30/53 über die Preise bei öffentlichen Aufträgen“ (VO PR Nr. 30/53) sowie „Leitsätze für die 
+Preisermittlung auf Grund von Selbstkosten“ (LSP). 
+Für den öffentlichen Auftraggeber Bundeswehr gibt das Preisrecht14 die Re-
+geln der Preisbildung vor. 
+Dem Grundsatz einer marktwirtschaftlichen Preisbildung entsprechend, ist 
+der Vereinbarung von Marktpreisen grundsätzlich der Vorzug zu geben (sog. 
+„Marktpreisvorrang“). Wenn z.B. durch mangelnden Wettbewerb eine 
+Marktpreisvereinbarung nicht möglich ist, gibt das Preisrecht ein ausreichen-
+des Regelwerk für die Preisbildung auf Selbstkostenbasis vor: Der Preis 
+wird auf Grundlage der für die Leistungserstellung erforderlichen Güter und 
+Dienste (u. a. Fertigung, Verwaltung, Vertrieb) in Form von Einzelkosten und 
+Gemeinkosten ermittelt. Auf diese Bestandteile wird ein kalkulatorischer Ge-
+winn aufgeschlagen. 
+Werden Selbstkostenpreise vereinbart, so ist bei der Prüfung deren preis-
+rechtlicher Zulässigkeit auf die angemessenen Kosten des Auftragnehmers 
+abzustellen, die im Rahmen einer wirtschaftlichen Betriebsführung entstehen. 
+Die Angemessenheit der Kosten muss stets im Einzelfall überprüft werden. 
+Kann der Preisverhandler des BAAINBw mit den ihm im Rahmen des Ange-
+bots und der Auftragsverhandlungen vorliegenden Unterlagen die Angemes-
+senheit der Kosten nicht bestätigen, so wird in der Regel auf das Instrument 
+der Preisprüfung zurückgegriffen. 
+Hintergrundinformation zum Preisrecht bei der Vertragsverhandlung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+19 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Unabhängig vom Vergabeverfahren ist zu berücksichtigen, dass u.a. bei Be-
+schaffungen von Rüstungsgütern mit einem Vertragswert ab 25 Mio. Euro der 
+Vertrag vor Vertragsunterzeichnung dem Deutschen Bundestag, hier dem 
+Haushalts- und dem Verteidigungsausschuss, zur Zustimmung vorzulegen ist. 
+ 
+ 
+ 
+Aufgrund eines zu Anfang der 1980er-Jahre gefassten Beschlusses des 
+Haushaltsausschusses des Deutschen Bundestages sind diesem u.a. sol-
+che Beschaffungsverträge, die vom BMVg und dessen nachgeordnetem Be-
+reich im Namen der Bundesrepublik Deutschland geschlossen werden und 
+Verpflichtungen ab 25 Mio. Euro (damals 50 Mio. DM) enthalten, zuvor zur 
+Zustimmung vorzulegen. 
+Diese Wertgrenze wurde in dem Zeitraum von nunmehr 36 Jahren nicht ange-
+passt. Allein unter Zugrundelegung des Verbraucherpreisindexes würden 50 
+Mio. DM heute einem Wert von rund 50 Mio. Euro entsprechen.  
+Es ist auch zu berücksichtigen, dass Rüstungsgüter in den letzten Jahrzehn-
+ten immer teurer geworden sind. Dies ist auf die zunehmende Komplexität von 
+Rüstungsgütern aufgrund des technischen Fortschritts und geänderter Be-
+darfsforderungen sowie der überwiegend kleineren Seriengrößen zurückzufüh-
+ren. 
+Dazu erfolgen üblicherweise Betriebsbesichtigungen beim Auftragnehmer, 
+bei denen technische und betriebswirtschaftliche Unterlagen (z. B. Zeich-
+nungssätze, Rechnungen, Lieferscheine) eingesehen sowie Produktionsab-
+läufe und Ressourcenverbräuche untersucht werden. Ziel ist der Nachweis, 
+dass der kalkulierte Preis nach den Vorschriften des Preisrechts zustande 
+gekommen und zulässig ist. Dafür werden ggf. erforderliche Korrekturen an 
+der Kalkulation vorgenommen. Je nach Überschaubarkeit der Leistung er-
+folgt dies vor, während oder nach Abschluss der Leistungserstellung. 
+Die Preisprüfung ist eine hoheitliche Aufgabe der Preisüberwachungsstellen 
+der Bundesländer. Das BAAINBw kann auf Basis einer zwischen BMVg und 
+BMWi (als Federführer für das Preisrecht) bestehenden Ressortvereinbarung 
+bestimmte Prüfungen selbst durchführen. Angesichts der Personalausstat-
+tung der Preisüberwachungsstellen wäre - zusammen mit dem BMWi - eine 
+Ausdehnung der Befugnisse für die Preisprüfer der Bundeswehr im Rahmen 
+der Ressortvereinbarung vorstellbar. 
+Hintergrundinformation zum Verfahren einer sogenannten „25 Mio. Euro-
+Vorlage“
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+20 
+ 
+ 
+ 
+Beispielsweise erfolgte die erste Beschaffung des Kampfpanzers 
+LEOPARD 2 im Jahr 1979 zu einem Gerätesystempreis in Höhe 
+von rund 1,38 Mio. Euro. Die Neubeschaffung eines LEOPARD 2 
+auf den derzeit erreichbaren Konfigurationsstand 
+(LEOPARD 2A7+) würde nach aktuellen Schätzungen zwischen 13 
+und 15 Mio. Euro (Gerätesystempreis) erfordern.   
+Der Gerätesystempreis für die Beschaffung eines Schützenpan-
+zers MARDER betrug im Jahr 1971 0,54 Mio. Euro. Dagegen be-
+trägt der Gerätesystempreis des Schützenpanzers PUMA 
+13,48 Mio. Euro (Preisstand 12/2017). Die Preissteigerung beläuft 
+sich insoweit auf rund 2.500 %.  
+Beide Beispiele vereinen jedoch auch die Tatsache, dass sich das 
+Fähigkeitsprofil der Systeme über die Zeit deutlich verändert hat. 
+Folglich wurde über diesen Zeitraum die parlamentarische Kontrolle im 
+Haushaltsvollzug des BMVg allein aufgrund dieser Entwicklung tatsächlich 
+sukzessive ausgeweitet und hat sich die Anzahl der notwendigen Vorlagen 
+damit deutlich erhöht. Darüber hinaus müssen auch querschnittliche Projek-
+te zur parlamentarischen Billigung vorgelegt werden (z.B. Bekleidung oder 
+die Anpassung des Leistungsumfangs der BWI GmbH im Rahmen der Be-
+schaffung handelsüblicher administrativer IT für den Grundbetrieb der Streit-
+kräfte). 
+Zur Erstellung der 25 Mio. Euro-Vorlage werden die schlussverhandelten 
+Regierungsvereinbarungen und Verträge nebst einem erläuternden und die 
+wesentlichen Aspekte zusammenfassenden Beitrag an das innerhalb der 
+Bundesregierung für Angelegenheiten des Haushaltsausschusses des 
+Deutschen Bundestages federführende Bundesministerium der Finanzen 
+übermittelt.  
+Die Anfertigung und Prüfung der Unterlagen für die 25 Mio. Euro-Vorlage 
+des Bundesministeriums der Finanzen ist teilweise mit einem erheblichen 
+Verwaltungsaufwand im BAAINBw und auf allen Ebenen des BMVg verbun-
+den.  
+Das Bundesministerium der Finanzen prüft diese Unterlagen im Rahmen 
+seiner Zuständigkeit und legt sie sodann dem Haushaltsausschuss des 
+Deutschen Bundestages als sogenannte 25 Mio. Euro-Vorlage mit der Bitte 
+um Zustimmung vor. Vom Haushaltsausschuss des Deutschen Bundesta-
+ges werden diese Vorlagen unter Wahrung einer Zuleitungsfrist von mindes-
+tens 13 Tagen behandelt.  
+Die 25 Mio. Euro-Vorlage wird vom BMVg an den Verteidigungsausschuss 
+des Deutschen Bundestages zur Kenntnisnahme übermittelt.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+21 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Nach der Zuschlagserteilung und dem Vertragsschluss begleitet der PL mit sei-
+nem IPT die Umsetzung des Vertrags und greift bei Abweichungen ein.  
+Die Abnahme (siehe nachfolgende Hintergrundinformation) der durch die ge-
+werbliche Wirtschaft bereitgestellten Produkte erfolgt durch die Bundeswehr 
+nach der erfolgreichen sogenannten integrierten Nachweisführung. Diese 
+setzt sich einerseits aus den Leistungsnachweisen des Auftragnehmers 
+(vertragskonforme Leistungserbringung, einschließlich der Erfüllung rechtlicher 
+Auflagen und der technischen Sicherheit des Produkts) und andererseits aus 
+Untersuchungen und der Einsatzprüfung sowie den Betriebstests des Auf-
+traggebers zusammen.  
+ 
+ 
+ 
+ 
+ 
+ 
+Der Haushaltsausschuss des Deutschen Bundestages erwartet grundsätz-
+lich zunächst die Zustimmung des Verteidigungsausschusses des Deut-
+schen Bundestages als zuständigem Fachausschuss.  
+In der Regel dauert das Verfahren vom Beginn der Erstellung des Beitrags 
+des BMVg für die 25 Mio. Euro-Vorlage nach Abschluss der Vertragsver-
+handlungen bis hin zur Zustimmung des Haushaltsausschusses des Deut-
+schen Bundestages und dem erst dann möglichen Vertragsschluss mehrere 
+Monate. Erst im Anschluss kann mit der eigentlichen Realisierung der Rüs-
+tungsprojekte begonnen werden. 
+In der 18. Legislaturperiode wurden dem Verteidigungs- sowie dem Haus-
+haltsausschuss des Deutschen Bundestages 78 sogenannte 25 Mio. Euro-
+Vorlagen vorgelegt, davon alleine 35 im ersten Halbjahr 2017, darunter u.a. 
+die Stückzahlerhöhung und Modernisierung von Kampfpanzern, die Fortfüh-
+rung der Betreibermodelle mit angepasstem Leistungsspektrum, die Be-
+schaffung von Tankflugzeugen im multinationalen Rahmen oder die Stück-
+zahlerhöhung geschützter Führungs- und Transportfahrzeuge.  
+Auf der Basis einer im Rahmen der festgelegten Finanzplanung bedarfsge-
+recht fortzuentwickelnden Finanzlinie ist mit einem Anstieg der Anzahl der 
+25 Mio. Euro-Vorlagen in der kommenden Legislaturperiode zu rechnen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+22 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Der (werkvertraglichen) Abnahme kommt also eine besondere Bedeutung zu.  
+Hier muss im Einzelnen durch die Projektleitung geprüft werden, ob das durch 
+den Auftragnehmer bereitgestellte Produkt den vertraglich vereinbarten An-
+forderungen des Auftraggebers (dokumentiert in der Leistungsbeschreibung 
+bzw. dem technischen Angebot als Anlage zum Vertrag) entspricht. Hierbei 
+bedient sich der Projektleiter unter anderem der vielfältigen - teilweise einzigar-
+tigen - Erprobungsmöglichkeiten und des technischen Sachverstandes der 
+Wehrtechnischen Dienststellen des Rüstungsbereiches. Zur Berücksichtigung 
+juristischer Aspekte bindet der Projektleiter das zuständige Vertragsreferat bzw. 
+für operationelle Aspekte den künftigen Nutzer ein.  
+Für die Abnahme des Sanitätsfahrzeuges aus dem fiktiven Beispiel wären Er-
+probungen an der Wehrtechnischen Dienststelle für landgebundene Fahrzeug-
+systeme, Pionier- und Truppentechnik (WTD 41) in Trier auf verschiedenen Er-
+probungsbahnen zur Geländegängigkeit des Fahrzeugs und Bremskraftunter-
+suchung sowie Tests zur Motorleistung auf dem Motorenprüfstand denkbar. Die 
+Einhaltung bzw. Erfüllung der Schutzanforderungen (ballistischer Schutz gegen 
+Geschosse und Sprengladungen) würde hingegen an der Wehrtechnischen 
+Dienststelle für Waffen und Munition (WTD 91) in Meppen sowie der Wehrtech-
+Dabei unterscheidet sich der hier verwendete Begriff der Abnahme graduell 
+von der juristischen Definition dieser Institution. Sowohl das Kaufrecht (§ 433 
+Abs. 2 Bürgerliches Gesetzbuch (BGB)) als auch der Werkvertrag (§ 640 
+BGB) kennen eine Abnahmepflicht des Käufers, respektive des Bestellers.  
+Die Abnahme stellt dabei für das Kaufrecht einen tatsächlichen Vorgang dar, 
+durch den der Käufer oder eine andere berechtigte Person den tatsächlichen 
+Besitz an der gekauften, bereitgestellten und mangelfreien Sache vom Ver-
+käufer übernimmt. Mit der Abnahme der Ware ist der Kaufvertrag üblicher-
+weise erfüllt. 
+Die werkvertragliche Abnahme geht über diese rein körperliche Entgegen-
+nahme des Werks hinaus, da mit ihr gleichzeitig die Erklärung des Auftragge-
+bers verbunden wird, dass das übernommene Werk in der Hauptsache ver-
+tragsgemäß ist und damit den Werkvertrag erfüllt. 
+Die integrierte Nachweisführung geht daher im Kaufrecht über die juristisch 
+notwendigen Abnahmeanforderungen hinaus, im Werkvertragsrecht schafft 
+sie dagegen die Voraussetzung für die notwendige Abnahmeerklärung. Inso-
+weit wird für beide Vertragsparteien die Feststellung der Vertragsgemäßheit 
+formalisiert und in ihrem Ergebnis objektiviert, so dass nachträgliche Diffe-
+renzen sich an Hand der festgestellten Daten und Fakten leicht beurteilen 
+und entscheiden lassen. 
+Hintergrundinformation zur Abnahme
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+23 
+ 
+nischen Dienststelle für Schutz- und Sondertechnik (WTD 52) in Oberjettenberg 
+überprüft. Die Dienststellen arbeiten dabei Hand in Hand. 
+Ziel der Einsatzprüfung ist der Nachweis einsatzwichtiger und logistischer 
+Funktionen unter Berücksichtigung der im Soll-Nutzungsprofil vorgegebenen 
+einsatznahen Bedingungen durch den künftigen Nutzer bzw. Betreiber. Der 
+künftige Nutzer erklärt die Bereitschaft zur Übernahme, wenn die Einsatzprü-
+fung, gemessen an den Vorgaben der AWE, erfolgreich durchgeführt wurde. 
+Erst durch die Kombination aller Anteile der Nachweisführung kann die Eignung 
+der Produkte festgestellt werden. Auf Grundlage der Ergebnisse und sonstiger 
+Erkenntnisse erteilt das BAAINBw die Genehmigung zur Nutzung (GeNu). 
+Hiermit wird im Wesentlichen dokumentiert, dass eine sichere Inbetriebnahme 
+des Gerätes entsprechend der rechtlichen Vorgaben erfolgen kann und dass 
+das Gerät die Anforderungen gemäß der Auswahlentscheidung erfüllt. 
+Mit der Übergabe des ersten Exemplars vom BAAINBw an den künftigen Nut-
+zer bzw. Betreiber beginnt die Nutzungsphase. 
+Die Realisierungsphase endet jedoch erst mit der Übergabe des letzten 
+Exemplars an den Nutzer.  
+ 
+Nutzungsphase 
+Die Nutzungsphase ist aufgrund der teilweise sehr langen Nutzungsdauer des 
+eingeführten Materials, der hohen Belastungen und der ständigen Weiterent-
+wicklungen der Technik in der Regel die zeit- und kostenintensivste Phase. 
+In dieser Phase geht es darum, das Material einsatzreif zu halten (Erfüllung ge-
+setzlicher Anforderungen, Sicherstellung der Versorgbarkeit) und die Einsatzbe-
+reitschaft zu gewährleisten (regelmäßige Wartung, Instandhaltung).  
+Während der Präsident des BAAINBw die Materialverantwortung für die Ein-
+satzreife trägt, übernehmen die Inspekteure bzw. Leiter der zivilen Organisati-
+onsbereiche die Betriebs- und Versorgungsverantwortung (Erhalt der Ein-
+satzfähigkeit und Einsatzbereitschaft) für das in ihrem Organisationsbereich 
+genutzte Material.  
+Die Materialverantwortung für die Einsatzreife umfasst alle Maßnahmen der 
+technisch-logistischen Betreuung, die eine sichere und bestimmungsgemäße 
+Verwendbarkeit eines Produkts im Sinne des in den CPM-Dokumenten doku-
+mentierten Verwendungszwecks ermöglichen. Weiterhin werden alle produkt-
+bezogenen Kosten erfasst, geplant und deren Anfall im Sinne eines Life-Cycle-
+Cost-Managements (LCCM)15 überwacht und gesteuert. 
+                                            
+15 Siehe hierzu Seite 35.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+24 
+ 
+Die Betriebs- und Versorgungsverantwortung umfasst hingegen alle Maßnah-
+men, die erforderlich sind, um die Einsatzbereitschaft des Materials in den Ein-
+heiten und Dienststellen sicherzustellen.  
+Am fiktiven Beispiel des Sanitätsfahrzeugs lässt sich diese Rollenverteilung mit 
+den Aufgaben eines Fahrzeugherstellers für Sanitätsfahrzeuge und eines Ret-
+tungsdienstes vergleichen.  
+Der Materialverantwortliche für die Einsatzreife übernimmt gemeinsam mit der 
+Industrie (als eigentlichem Hersteller) die Rolle des Fahrzeugherstellers, der 
+alle Fahrzeuge einer Serie im Blick hat und dafür Sorge trägt, dass die Fahr-
+zeuge u.a. rechtliche Anforderungen erfüllen und bei Bedarf nachgerüstet wer-
+den (z.B. Einrüstung einer neuen Signalanlage). Zusätzlich gewährleistet er die 
+Ersatzteilversorgung und ausreichende Instandhaltungskapazitäten.  
+Der Betriebs- und Versorgungsverantwortliche entspricht dem Rettungsdienst, 
+welcher z.B. gewährleistet, dass die Fahrzeuge regelmäßig gewartet und bei 
+Bedarf instandgesetzt werden und dass die Besatzung für das Fahrzeug aus-
+gebildet ist. 
+Die in der Nutzungsphase gewonnenen Erkenntnisse werden dokumentiert und 
+fließen in den Integrierten Planungsprozess16 sowie den Beschaffungsprozess 
+ein. Sie dienen als Grundlage für die Weiterentwicklung der vorhandenen Sys-
+teme bzw. die Beschaffung von Nachfolgesystemen. Darüber hinaus haben wir 
+die Agenda Nutzung gestartet, um durch zielgerichtete Maßnahmen und An-
+passungen des Nutzungsprozesses die Einsatzbereitschaft zu verbessern17.  
+ 
+Verfahren für die Beschaffung handelsüblicher Informationstechnik  
+Handelsübliche bzw. marktgängige Produkte können in vielen Fällen bei einem 
+vergleichbaren Einsatzprofil auch durch die Bundeswehr genutzt werden. Daher 
+soll bei der Realisierung entsprechender Projekte - soweit möglich - auf han-
+delsübliche Lösungen und Produkte zurückgegriffen werden.   
+Der Bereich der Informationstechnik weist eine hohe Innovationsgeschwin-
+digkeit auf. Ziel ist daher eine beschleunigte Beschaffung von IT-Produkten. 
+Das Verfahren für die Beschaffung handelsüblicher IT unterscheidet sich vom 
+Basisverfahren im Wesentlichen in der Analysephase. Aufgrund der Verfügbar-
+keit handelsüblicher IT-Systeme steht der Lösungsweg zum Schließen der Fä-
+higkeitslücke bereits weitestgehend fest, so dass sich die Formulierung der 
+Forderungen an den marktverfügbaren Lösungen orientieren soll. In der Konse-
+quenz werden die Dokumente FFF und LV zum CPM-Dokument „Fähigkeitslü-
+                                            
+16 Im Integrierten Planungsprozess werden alle Fachplanungen zusammengeführt und koordiniert. Dabei wertet der 
+Prozess das gesamte Leistung- und Handlungsvermögen der Bundeswehr fähigkeitsbezogen planerisch aus. Fähigkei-
+ten werden unter Berücksichtigung aller Planungskategorien (Personal, Rüstung, Organisation, Infrastruktur und Be-
+trieb) auf Ausgabenbereiche für die Haushaltsanmeldung abgebildet. 
+17 Siehe hierzu Seite 44f.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+25 
+ 
+cke und Funktionale Forderung mit Lösungsvorschlag“ (FFFmLV) zusammen-
+gefasst. 
+Realisierung und Nutzung folgen verfahrensseitig den Vorgaben des Basisver-
+fahrens. Die Anwendung spezifischer, für die Beschaffung handelsüblicher IT 
+besonders geeigneter Instrumente und Verträge ist in diesem Rahmen möglich 
+und gewollt.  
+Ein Beispiel für die Anwendung des Verfahrens für die Beschaffung handelsüb-
+licher IT bietet das Programm SASPF (Standard-Anwendungs-Software-
+Produkt-Familien). Durch die strategische Entscheidung der Bundeswehr für die 
+Nutzung einer integrierten Standardsoftwareumgebung für administrative Pro-
+zesse ist die Bereitstellung weiterer, kompatibler Produkte bereits vorgegeben.  
+ 
+Rüstungskooperation  
+Das BMVg hat sich im Weißbuch 2016 zum Ziel gesetzt, stärker als bisher die 
+bi- und multinationalen Kooperationen aktiv auszugestalten sowie die stra-
+tegische Planung und Steuerung der jeweiligen Maßnahmen zu verbessern. 
+Ziel der Kooperationen ist eine verstärkte Zusammenarbeit auf allen Ebenen, 
+um ein Mehr an Fähigkeiten für die Streitkräfte sowie eine verbesserte Interope-
+rabilität zu erreichen. Zur Ausgestaltung von Kooperationen stehen Deutsch-
+land grundsätzlich drei Optionen zur Verfügung: Diese können im Rahmen der 
+NATO, der EU oder außerhalb dieser Organisationen umgesetzt werden. 
+In der NATO und EU findet rüstungsbezogene Koordination und Abstimmung 
+im Rahmen der Gremienarbeit statt. Diese bildet die wesentliche Grundlage für 
+die zukunftsorientierte und harmonisierte Entwicklung, Beschaffung und Nut-
+zung von Wehrmaterial im Bündnis. Dieses Wirken dient u.a. dem Ziel, eine 
+verbesserte Interoperabilität im Einsatz zu erlangen und überdies die wirtschaft-
+lichsten Verfahren für die Beschaffung und den Betrieb von Wehrmaterial ge-
+meinsam anzuwenden. 
+Eine aktive Teilnahme bzw. breite personelle Beschickung der entsprechenden 
+internationalen Gremien in der NATO und EU bieten somit umfassende Mög-
+lichkeiten für die Einbringung deutscher Interessen, sowohl bei der Entwicklung 
+und Festlegung von neuen, als auch bei der Anpassung und Umsetzung bereits 
+bestehender Rüstungsprojekte. 
+Die Bedeutung der deutschen Gremienarbeit wird nachfolgend anhand der EU-
+Gesetzesinitiative Single European Sky (SES) und der dazugehörigen techni-
+schen Umsetzungskomponente Single European Sky Air Traffic Management 
+Research Programm (SESAR) veranschaulicht:
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+26 
+ 
+Durch SES bzw. SESAR ist ein Prozess in der Europäischen Luftfahrt eingelei-
+tet worden, der im Ergebnis eine optimierte gemeinsame Nutzung des Luft-
+raums durch zivil-kommerzielle und militärisch-operative Luftfahrzeuge ermögli-
+chen und zu einer vergleichbaren technischen Ausstattung aller Luftfahrzeuge 
+führen soll. „Zwei Systemwelten“ sollen technisch besser interagieren können. 
+Ohne eine auf die Interessen des militärischen Flugbetriebes ausgerichtete Po-
+sitionierung in der Gremienarbeit würde in der Folge mit operationellen Ein-
+schränkungen des militärischen Flugbetriebs zu rechnen sein. Um kosteninten-
+sive Nachrüstungen militärischer Luftfahrzeuge zu minimieren, wird die Ausge-
+staltung des SES-Projekts von militärischer Seite aktiv begleitet. Das BMVg 
+unterstützt daher die SESAR-Projektarbeit der European Defence Agency 
+(EDA) und stellt dauerhaft Personal für die Gremienarbeit der EDA ab. 
+Die Europäische Kommission nutzt die EDA als Ansprechpartner. Die EDA fun-
+giert als Sprachrohr für die Belange der Militärluftfahrt aller teilnehmenden Mit-
+gliedstaaten der EU und weiterer Nationen mit einem EDA-
+Verwaltungsabkommen (Norwegen, Schweiz, Serbien, Ukraine). Die EDA agiert 
+im Rahmen ihrer „Drei-Rollen-Funktion“, welche ihr durch die teilnehmenden 
+Mitgliedstaaten zugewiesen wurden:  
+1. “military interface”: Die EDA bildet das Bindeglied zwischen EU-Institutionen 
+und Agenturen und nationalen militärischen Akteuren. 
+2. “military facilitator”: Die EDA harmonisiert die nationalen Interessen der teil-
+nehmenden Mitgliedstaaten. 
+3. “military coordinator”: Die EDA koordiniert die nationalen Positionen der be-
+teiligten Mitgliedstaaten. 
+Gemäß ihrer Rolle als „military interface“ betreibt die EDA auch den Austausch 
+mit der NATO. Durch diesen Wissenstransfer werden Synergien genutzt und 
+Doppelstrukturen sowie Doppelarbeit vermieden. Es werden Vorgaben der EU-
+Initiative „SES“ mit den transatlantischen Vorgaben von „Next Generation Air 
+Transportation System (NEXTGEN)“ der Vereinigten Staaten von Amerika auf-
+einander abgestimmt bzw. harmonisiert mit dem Ziel, diese zu vereinheitlichen. 
+Neben der Zusammenarbeit in den Organisationen NATO und EU bilden die bi- 
+und multinationalen Kooperationen einen wichtigen Eckpfeiler deutscher Si-
+cherheits- und Verteidigungspolitik. Erklärtes Ziel ist es, zukünftig besser als 
+bisher bilaterale Partnerschaftsbeziehungen im Bereich der Rüstung anhand 
+transparenter Kriterien zu bewerten, zu priorisieren sowie langfristig ausgerich-
+tete Kooperationen gezielt auf- bzw. auszubauen.  
+Bereits in der Implementierung befindlich sind umfassende sicherheits- und 
+rüstungspolitische Analysen und länderbezogene Kooperationsbewertungen 
+auf Basis politischer, technischer und wirtschaftlicher Rationale, welche umfas-
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+27 
+ 
+send und systematisch die Chancen und Risiken der Zusammenarbeit beleuch-
+ten.  
+Darüber hinaus ist der Prozess des gezielten Meinungs- und Informationsaus-
+tauschs zu rüstungskooperationsbezogenen Fragen, der die Grundlage der 
+BMVg-seitigen Entscheidungsfindung bildet, nicht auf die jeweiligen Fachabtei-
+lungen des Hauses beschränkt, sondern schließt vielmehr aktiv auch andere 
+Ressorts, die Industrieseite sowie perspektivisch auch Think Tanks und Nicht-
+regierungsorganisationen mit ein. Der Prozess der Entscheidungsfindung wird 
+somit auf eine breite Basis abgestützt und ist auch als ein aktiver Beitrag zu 
+größerer Transparenz anzusehen. 
+Multinationale Rüstungs- und Beschaffungsvorhaben bergen das Risiko von 
+Kostensteigerungen und/oder zeitlichen Verzögerungen. Um diese Risiken 
+frühzeitig zu minimieren, sind heute für Deutschland vier Prinzipien für das 
+Zustandekommen von Kooperationen im internationalen Rahmen/in der interna-
+tionalen Gremienarbeit handlungsleitend: 
+• die Gewährleistung standardisierten Materials und eines möglichst ein-
+heitlichen Designs zur wirksamen Reduzierung von Lebenszykluskosten 
+sowie zur Steigerung der Interoperabilität,  
+• ein Lead-Nation-Ansatz, der sicherstellt, dass die Prozessierung und 
+Realisierung eines Vorhabens nicht zwischen den nationalen Partikula-
+rinteressen aufgerieben wird, 
+• ein arbeitsteiliger Ansatz zwischen den Nationen, welcher sich nicht an 
+sachfremden Erwägungen, sondern ausschließlich an der industriellen 
+und technologischen Erfahrung und Fähigkeiten der jeweiligen Partner 
+orientiert sowie 
+• eine umfassende Betrachtung des bi- und multilateralen Kooperations-
+umfelds, welche auch Felder der Zusammenarbeit jenseits des eigentli-
+chen Rüstungsvorhabens in Betracht zieht. 
+In jeder Hinsicht beispielhaft für die Implementierung dieser vier Prinzipien ist 
+die vereinbarte Kooperation Deutschlands und Norwegens im Bereich U-
+Boote und Flugkörper: 
+Das erste Prinzip wird durch die beabsichtigte Beschaffung identischer U-Boote 
+und Seeziel-/Landziellenkflugkörper in den entsprechenden Projekten eingehal-
+ten. Zersplitterungseffekte werden so ausgeschlossen. Der Lead-Nation-Ansatz 
+und auch die Arbeitsteilung beziehen sich bei den beiden Projekten wesentlich 
+auf die industrielle Generalunternehmerfunktion (U-Boot Deutschland, Lenk-
+flugkörper Norwegen). Dabei werden die jeweiligen Schlüsseltechnologien zu-
+grunde gelegt und damit gegenseitig gestärkt. Neben der für die Nutzungspha-
+se selbstverständlichen Zusammenarbeit der beiden Nationen bei Ausbildung, 
+Operation, Instandhaltung und Logistik in den beiden genannten Projekten wird
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+28 
+ 
+mit weiteren interessierten Nationen die Erweiterung des U-Bootprogramms 
+untersucht. Überdies werden mit Norwegen in den Bereichen Forschung und 
+Technologie sowie Zusammenarbeit der Marinen die Bande noch enger als zu-
+vor geknüpft. Weitere Kooperationsmöglichkeiten in allen Feldern, auch bei 
+Heer und Luftwaffe sowie industriell, werden untersucht.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+29 
+ 
+3. Modernisierung des Rüstungswesens 
+Dieses Kapitel ist gemäß den Phasen eines Beschaffungsverfahrens aufge-
+baut, welches bereits im Kapitel 2 in Teilen dargestellt wurde. 
+Ziel dieses Vorgehens ist es, den Leserinnen und Lesern die entsprechende 
+Einordnung der nachfolgend dargestellten Maßnahmen zur Modernisierung 
+des Rüstungswesens zu erleichtern, die sich maßgeblich aus der Agenda 
+Rüstung ergeben, zum größten Teil bereits implementiert sind und so weiterhin 
+fortgeführt oder weiterentwickelt werden.  
+Vorab werden zunächst die Maßnahmen zur Verstetigung sowie die strategi-
+schen Grundlagen der Entwicklung des Rüstungsbereichs dargestellt.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+30 
+ 
+ 
+ 
+Verstetigung der Maßnahmen der Agenda Rüstung 
+Durch die Modernisierung des Rüstungswesens, insbesondere durch die Agen-
+da Rüstung18 ist es insgesamt im Rüstungsbereich zu substanziellen Verbesse-
+rungen gekommen. Der Entscheidungsstau bei den Rüstungsvorhaben wurde 
+überwunden. Die Klarheit hinsichtlich des Bedarfs der Bundeswehr ist deut-
+lich verbessert worden.  
+Mit dem Weißbuch 2016 hat die Bundesregierung Abholpunkte und Vorgaben 
+für die Zukunft der Bundeswehr gesetzt. Die neue Konzeption der Bundes-
+wehr und das Fähigkeitsprofil werden konkrete Vorgaben formulieren, die 
+weitere Anpassungsschritte des Rüstungsmanagements erfordern werden. 
+Schon heute steht fest, dass Prozesse besser ausdifferenziert werden müssen, 
+um die Komplexität von Projekten von Anfang an besser zu erfassen, Risiken 
+besser abschätzen zu können und Projekte damit zu beschleunigen. 
+Seit Ende 2016 sind alle Aktivitäten des Projektes Rüstungsmanagement in die 
+zuständigen Linienorganisationen überführt19. Veränderungsnotwendigkeiten 
+sollen kontinuierlich grundsätzlich dort identifiziert und angegangen werden, wo 
+die größte Sachnähe und Betroffenheit besteht. Hierzu ist es notwendig, dass 
+die neuen Strukturen stabilisiert und dauerhaft personell ausreichend alimentiert 
+werden, um die angestrebten Verbesserungen langfristig realisieren zu können.  
+Veränderungsmanagement 
+Die Optimierungen im Rüstungsmanagement bedürfen der Förderung des kul-
+turellen Wandels. Kern dieses Wandels ist die Einführung des „Zielbildes 
+Rüstungsmanagement“20 im Jahr 2015. Zur Erhöhung der Verbindlichkeit des 
+Umgangs mit den Ergebnissen der Mitarbeiterbefragung wurde im Jahr 2017 
+erstmalig eine Workshopkaskade durchgeführt („bottom up“ und „top down“), 
+die sicherstellen soll, dass jede/r Vorgesetzte sich mit seinen Mitarbeiterinnen 
+und Mitarbeitern über die Ergebnisse der Mitarbeiterbefragung austauscht und 
+konkrete eigene Folgemaßnahmen zur Verbesserung festgestellter Defizite 
+festlegt. 
+Das Rüstungsmanagement ist durch die konsequente Identifizierung von ggf. 
+notwendigen Folgemaßnahmen sukzessiv weiterzuentwickeln. Grundlage hier-
+für ist die regelmäßige Verpflichtung zur Berichterstattung zum Stand der 
+Entwicklung durch die den ehemaligen Teilprojekten nachfolgenden Stellen.  
+ 
+ 
+                                            
+18 Siehe hierzu Rüstungsbericht Frühjahr 2017, S. 66f. 
+19 Siehe a.a.O. 
+20 Siehe hierzu den Rüstungsbericht Herbst 2016 (Seite 78f). 
+Verstetigung der Maßnahmen zur Modernisierung des Rüstungsmanagaments
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+31 
+ 
+ 
+Durch die Festlegung nationaler Schlüsseltechnologien und der Neuordnung 
+der Beziehungen zur Industrie sind die Entscheidungen der Bundeswehr trans-
+parent und können sicher und zügiger getroffen werden. 
+Sicherheits- und Verteidigungsindustrie 
+Nationale Schlüsseltechnologien bieten einen maßgeblichen Orientierungs-
+punkt bei der Wahrung nationaler Interessen im Rahmen der Erhaltung von 
+sicherheitspolitisch national relevanten Kernkompetenzen oder der Priorisierung 
+bei Beschaffung, Forschung und Entwicklung für die Bundeswehr. 
+Ferner gelten die Schlüsseltechnologien auch als Bewertungsmaßstab für die 
+Konsolidierung der europäischen Verteidigungsindustrie (z.B. beim Zusammen-
+schluss von Rüstungsunternehmen) und bei Investitionsprüfungsverfahren. Hier 
+ist beispielhaft der Verkauf sensibler Geschäftsbereiche eines deutschen Un-
+ternehmens an einen Finanzinvestor im Jahr 2016 zu nennen, wodurch nationa-
+le Schlüsseltechnologien im Sinne des Strategiepapiers der Bundesregierung 
+betroffen waren:  
+Die Bundesregierung hatte im Rahmen des hierzu durchgeführten Investitions-
+prüfungsverfahrens (gemäß Außenwirtschaftsgesetz) zur Wahrung wesentlicher 
+Sicherheitsinteressen mit dem Finanzinvestor eine Sicherheitsvereinbarung 
+verhandelt, die eine Reihe von Konsultationsrechten, Vorbehaltsangelegenhei-
+ten und Vorkaufsrechte für den Bund beinhaltet und somit ein hohes Schutzni-
+veau gewährleistet. Das Parlament wurde über das Ergebnis unterrichtet21. 
+Insgesamt ist mit einer Zunahme von Investitionsprüfungsverfahren zu rechnen, 
+bei denen eine Sicherheitsvereinbarung zur Wahrung wesentlicher Sicherheits-
+interessen Deutschlands notwendig erscheint. 
+Nicht nur das Strategiepapier der Bundesregierung zur Stärkung der Ver-
+teidigungsindustrie in Deutschland vom 8. Juli 2015, sondern auch das 
+hieran anknüpfende und mittlerweile umgesetzte Mittelstandskonzept des 
+BMVg mit dem Ziel des verbesserten Zugangs des Mittelstandes zu Aufträgen 
+des öffentlichen Auftraggebers Bundeswehr trägt zu einer innovativen, 
+leistungs- und wettbewerbsfähigen Industrie bei. 
+ 
+ 
+                                            
+21 Haushaltsausschussdrucksache 18/3299. 
+Strategische Grundlagen
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+32 
+ 
+Rüstungskooperation  
+Ein weiterer zentraler Baustein für die Sicherheits- und Verteidigungsindustrie 
+ist darüber hinaus die Intensivierung der bi- und multilateralen 
+Rüstungskooperationen (siehe Kapitel 2). Durch den intensivierten 
+ressortübergreifenden Austausch einerseits, sowie die stetige Verbesserung 
+der Konsultationsbeziehungen zwischen Amtsseite und Industrie andererseits, 
+wird zudem zusätzliche Transparenz geschaffen. 
+ 
+Dialog BDSV-BMVg 
+Im Frühjahrsbericht 2017 wurde bereits das Konzept zum neuen strategischen 
+Industriedialog vorgestellt, der den im Rahmen der Agenda Rüstung geschaffe-
+nen Dialog zwischen BMVg und dem Bundesverband der deutschen Sicher-
+heits- und Verteidigungsindustrie (BDSV) zu einem breiten strategischen In-
+dustriedialog weiterentwickelt.  
+Im Rahmen des gemeinsam mit dem BDSV entwickelten Konzepts fand am  
+12. Juni 2017 ein erstes Gespräch auf Leitungsebene zwischen dem BMVg und 
+der Industrie statt. In diesem wurde das neue Konzept des strategischen Indust-
+riedialoges noch einmal vorgestellt sowie neben dem Steuerungskreis die zu-
+künftigen (sechs) Gesprächskreise, die jeweils durch einen Vertreter des BMVg 
+und der Industrie geleitet werden. Alle Gesprächskreise haben bereits ihre Ar-
+beit aufgenommen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+33 
+ 
+ 
+Portfoliomanagement 
+Das Portfoliomanagement Bundeswehr basiert auf dem ebenenübergreifenden 
+Zusammenwirken von Planung und Bedarfsdeckung im Geschäftsbereich 
+BMVg. Die Analyse-, Beratungs- und Entscheidungsfähigkeit wird hierbei mit 
+dem übergreifenden Ziel der optimierten Fähigkeitsentwicklung der Bundeswehr 
+kontinuierlich weiterentwickelt. 
+Das Portfoliomanagement Bundeswehr (PFM Bw) wurde im Rahmen der 
+Agenda Rüstung etabliert: Die Steuerung der vielfältigen 
+Systemzusammenhänge und Wechselwirkungen mit anderen Projekten und 
+Produkten in Nutzung stellt hinsichtlich des Managements komplexer 
+Rüstungsprojekte eine zentrale Herausforderung dar. Diese 
+Wechselwirkungen umfassen neben rüstungstechnischen auch 
+rüstungspolitische, finanzielle, infrastrukturelle, logistische und nicht zuletzt 
+personelle Aspekte. 
+Ziel des PFM Bw ist daher die gesamtplanerisch übergreifende Steuerung 
+der Fähigkeitsentwicklung der Bundeswehr, um die umfassende Analyse- 
+und Bewertungsfähigkeit und damit die profunde Beratung der 
+Entscheidungsträger zu gewährleisten. Die Beratung erfolgt 
+ebenenübergreifend von der Projektebene im Rahmen der ämterseitigen 
+Erarbeitung der bedarfs- und haushaltsbegründenden Dokumente bis zur 
+Leitung BMVg im Rahmen der strategischen Steuerung. Dies wiederum 
+ermöglicht die Einleitung zielgerichteter Maßnahmen aus ganzheitlicher 
+Perspektive mit der Absicht, die Aufgabenerfüllung der Bundeswehr jetzt und 
+zukünftig sicherzustellen. 
+Die Beratungsleistung wurde durch die bereits im letzten Jahr etablierte 
+Gremienarbeit im PFM Bw auf ein solides Fundament gestellt. Die 
+übergreifende Betrachtung der Fähigkeitsentwicklung steht im Mittelpunkt der 
+Analysen und Bewertungen der Planungsorganisation. Die Bereiche der 
+Bedarfsdeckung22 fokussieren dabei auf die Maßnahmen zur Realisierung der 
+geforderten Fähigkeiten, also auf die Projekte, Produkte und Dienstleistungen 
+bzw. Services für den Bereich der Cyber- und Informationstechnik.  
+Für die bereichsübergreifende Koordination wurden sogenannte 
+„Zentralelemente PFM“ (ZE) auf ministerieller Ebene in den Abteilungen 
+Planung, Ausrüstung und Cyber/Informationstechnik benannt. 
+Unterstützt werden diese ministeriellen ZE durch „Spiegelelemente“ auf 
+Ämterebene, d.h. im Planungsamt der Bundeswehr (PlgABw) und im BAAINBw. 
+Mit dem Aufwachsen des Kommandos Cyber- und Informationsraum wird 
+                                            
+22 Dies sind die Ressourcenbereiche Ausrüstung (A), Cyber und Informationstechnik (CIT) sowie Personal (P) und 
+Infrastruktur, Umweltschutz und Dienstleistungen (IUD). 
+Analysephase
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+34 
+ 
+beginnend ab dem vierten Quartal 2017 dort ebenfalls ein Zentralelement 
+ausgebracht. 
+Um das erforderliche Fähigkeitsprofil zu erreichen, bedarf es einer 
+umfassenden Betrachtung aller Zusammenhänge und Wechselwirkungen 
+bereits auf Projektebene. Dies erfordert die fortgesetzte Stärkung der Analyse- 
+und damit der Beratungsfähigkeit des PFM Bw. Hierzu müssen zukünftig 
+verstärkt die weiteren Planungskategorien23 in die Analysen, Bewertungen und 
+letztlich die Beratungsleistung einbezogen werden. 
+Dieser Ansatz folgt der verstärkten Ausrichtung der Planungs- und 
+Bedarfsdeckungsprozesse hin zur konsequenten Top-Down-Steuerung der 
+Fähigkeitsentwicklung der Bundeswehr entlang der für sie geltenden 
+strategischen Vorgaben. Hiermit wird eine wesentliche Voraussetzung 
+geschaffen, damit die Bundeswehr ihre aktuellen und zukünftigen Aufgaben 
+erfüllen kann.  
+ 
+ 
+Zusammenarbeitsbeziehungen im PFM Bw  
+ 
+                                            
+23 Neben der Planungskategorie Rüstung sind dies die Planungskategorien Personal, Infrastruktur, Organisation und 
+Betrieb.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+35 
+ 
+Ganzheitliches Zielsystem für das Lebenswegkostenmanagement 
+Mit vollständiger Umsetzung des Life-Cycle-Cost (LCC) -Management 
+(LCCM) über alle Phasen des CPM erreicht die Bundeswehr Ausgabentrans-
+parenz über den gesamten Lebensweg ihrer Projekte. 
+Erfahrungen in der Implementierung haben gezeigt, dass in den verschiedenen 
+externen (u.a. Deutscher Bundestag, Bundesrechnungshof) und internen An-
+spruchsgruppen (u.a. Projektleiter, Leitung BAAINBw, Leitung BMVg) weitere 
+Zielsetzungen mit einem LCCM verbunden werden. In Zusammenarbeit mit der 
+Universität der Bundeswehr München, Lehrstuhl für Materialwirtschaft und Dis-
+tribution fand nun die systematische Entwicklung eines LCCM-Zielsystems 
+in einer Projektstudie statt. 
+Die interne Erhebung im Rahmen dieser Studie erfolgte entlang der Hierarchie, 
+für die externen Anspruchsgruppen wurden Erhebungen auf parlamentarischer 
+Ebene, der Ebene der externen Finanzkontrolle, bei Lieferanten sowie mehre-
+ren ressortübergreifenden Referenzorganisationen durchgeführt. 
+Übergreifend konnte als Erwartungshaltung ermittelt werden, dass eine feste 
+Verankerung des LCCM bereits in den frühen Phasen einer Projektierung obli-
+gatorisch sein sollte und erste Abschätzungen über die Bindung zukünftiger 
+Ressourcen über den Gesamtnutzungszeitraum hinweg bereits deutlich die 
+Entscheidungsfindung unterstützen können. 
+Insbesondere durch die externen Anspruchsgruppen wird auch der weitere, 
+nachhaltige Ausbau der LCCM-Fähigkeiten zur projektübergreifenden Steue-
+rung erwartet, um so eine wirtschaftliche Verwendung der zur Verfügung ste-
+henden Haushaltsmittel ganzheitlich unterstützen zu können.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+36 
+ 
+ 
+Vertragsmanagement  
+Die Fokussierung auf die Einhaltung von Qualitätsstandards und ein aus-
+gewogenes Risikomanagement bei Vorbereitung, Abschluss und Abwick-
+lung von Rüstungsverträgen, insbesondere bei Großvorhaben der Bundes-
+wehr, ist Voraussetzung für eine effektive Rüstungsbeschaffung zur bestmögli-
+chen Ausstattung und zum Schutz unserer Soldatinnen und Soldaten sowie zur 
+Steigerung der materiellen Einsatzfähigkeit und -bereitschaft der Bundeswehr. 
+Es gilt, die bereits erzielten positiven Ergebnisse und Entwicklungen - den an-
+spruchsvolleren Vorgaben der Agenda Rüstung folgend - weiter konsequent zu 
+verstetigen. Zur Erreichung dieses Ziels wird das Vertragsmanagement 
+kontinuierlich optimiert. 
+Diese Optimierung umfasst insbesondere das Vertragsmanagement-
+Handbuch, welches inhaltlich und redaktionell überarbeitet bis voraussichtlich 
+Ende 2017 in der nunmehr sechsten Auflage erscheinen wird.  
+Die zum Vertragsmanagement eingeführten Maßnahmen werden auch in 
+Zukunft durch Schulungsmaßnahmen flankiert und gefestigt, mit dem Ziel, 
+einen maximalen Wissenstransfer in die Beschaffungspraxis sicherzustellen. 
+Hierzu werden z.B. die bisher mit Erfolg durchgeführten Inhouse-Schulungen 
+voraussichtlich ab dem vierten Quartal 2017 fortgeführt. Darüber hinaus wird 
+das Fort- und Weiterbildungsangebot zur weiteren Qualifizierung der Mitar-
+beiterinnen und Mitarbeiter ausgebaut. Seit Anfang 2017 bietet beispielsweise 
+die Führungsakademie der Bundeswehr in Hamburg unter Mitwirkung des 
+BAAINBw einen einwöchigen Lehrgang zum Thema „Verhandlungsführung“ 
+an. Im Juli 2017 fand erstmals ein entsprechender Lehrgang am Bildungszent-
+rum der Bundeswehr in Mannheim statt. Die Lehrgänge werden an beiden Bil-
+dungseinrichtungen fortgesetzt. Zur zielgerichteten Weiterentwicklung von 
+Kompetenz im Rüstungsmanagement wurde ab 2017 an der Helmut-Schmidt-
+Universität/Universität der Bundeswehr Hamburg begonnen, die Studiengänge 
+in den Bereichen Logistik, Vergabe- und Vertragsrecht auch mit internati-
+onaler Ausrichtung, wehrtechnische Schlüsseltechnologien und Rüs-
+tungsmanagement zu erweitern und mit der wehrtechnischen Forschung der 
+Bundeswehr zu verknüpfen. 
+ 
+ 
+Realisierung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+37 
+ 
+Externe Unterstützungsleistungen für das Projektmanagement 
+Aktuell sind im BAAINBw (ohne nachgeordneten Bereich) etwa 1.300 Dienst-
+posten nicht besetzt. Das sind rund 20% aller Stellen in diesem für die Projek-
+tarbeit wichtigen Bereich. Betroffen sind hauptsächlich hochwertige Stellen, die 
+nur mit geeigneten Absolventen technischer Studiengänge nachbesetzt werden 
+können sowie militärisch zu besetzende Dienstposten, für die die erforderliche 
+Fachexpertise nicht in ausreichendem Umfang für den Einsatz im BAAINBw zur 
+Verfügung steht. 
+Der Mangel an qualifiziertem Personal ist ein Faktor, der einerseits einen an-
+forderungsgerechten Projektaufsatz gefährdet und andererseits die Durchfüh-
+rung komplexer Projekte wesentlich beeinträchtigt. Aus diesem Grund ist mit 
+der Agenda Rüstung auch der Wille der Leitung des BMVg verbunden, die 
+Rahmenbedingungen für das Projektmanagement  nachhaltig zu verbessern. 
+Neben der Trendwende Personal zur mittel- bis langfristigen Lösung wurde 
+durch Abschluss verschiedener Rahmenvereinbarungen die Möglichkeit eröff-
+net, dass Projektleiter und projektunterstützende Bereiche zusätzliche Perso-
+naldienstleistungen Externer für die Projektarbeit in der Übergangsphase ab-
+rufen können. 
+Damit kann kurzfristig auf den Sachverhalt knapper Ressourcen und limitieren-
+der Rahmenbedingungen im Personalwesen bis zum Wirkbetrieb der Trend-
+wende Personal reagiert werden, um einem modernen Rüstungsmanagement 
+mit neuen Methoden und dem Zusammenspiel verschiedener Disziplinen 
+schnellstmöglich gerecht zu werden und die an den Rüstungsbereich gestellten 
+Aufgaben erfüllen zu können. 
+Im Gegensatz zu Individualvereinbarungen mit den notwendigen, aber langwie-
+rigen europaweiten Ausschreibungen werden Rahmenvereinbarungen einma-
+lig ausgeschrieben, um die im Wettbewerb erzielten Vorteile anschließend für 
+die nächsten Jahre in schnellen und einfachen, aber damit auch transparenten, 
+Abrufverfahren nutzen zu können. Dadurch konnte der Aufwand auch bei den 
+Projekten im Vergleich zu den Verhandlungen für die Individualvereinbarungen 
+reduziert werden.  
+Der Haushaltsausschuss des Deutschen Bundestages hat am 8. März 2017 
+dem Abschluss der "Rahmenvereinbarung über Unterstützungsleistungen für 
+das Projektmanagement im Bundesamt für Ausrüstung, Informationstechnik 
+und Nutzung der Bundeswehr (RV PMU)" unter Auflagen zugestimmt. Bis zum 
+28. Februar 2018 dürfen insgesamt aus der Rahmenvereinbarung Einzelaufträ-
+ge erteilt werden, die bis 31. März 2018 zu kassenwirksamen Ausgaben in Hö-
+he von 40 Mio. Euro inkl. 19% USt. führen. Vor der Erteilung weiterer Aufträge, 
+die zu kassenwirksamen Ausgaben über die Wertgrenze hinaus führen, oder 
+Auftragserteilungen ab dem 1. März 2018 ist eine erneute Zustimmung des 
+Haushaltsausschusses erforderlich.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+38 
+ 
+Die RV PMU ermöglicht es den Projektleitern, nach Feststellung eines Bedarfs 
+innerhalb weniger Wochen zusätzliches Know-how und externe Leistungen für 
+die zielgerichtete Unterstützung im Projekt in Anspruch zu nehmen, um die 
+Projekte möglichst wirkungsvoll und effizient umsetzen zu können. Typische 
+Arbeiten sind z.B. die Unterstützung bei der Erstellung von Leistungsbeschrei-
+bungen, bei der Planung technischer Prüfungen und der Vorbereitung von Ver-
+trägen. Die Inanspruchnahme externer Unterstützungsleistungen ist dabei nicht 
+als Beginn einer Dauerlösung zu verstehen, sondern als ein effizientes Werk-
+zeug zur Überbrückung des Zeitraums bis die Trendwende Personal ihre volle 
+Wirkung entfaltet.  
+Exkurs: Das Projektvolumen, das derzeit jährlich im BAAINBw umgesetzt wird, 
+beläuft sich zurzeit auf mehr als 8,5 Mrd. Euro (Rüstungsinvestitionen, Materi-
+alerhaltung und Komplexe Dienstleistungen). Weniger als 0,5% des Jahresum-
+satzes werden mit den Abrufen aus der RV PMU in externe Unterstützung in-
+vestiert, ohne die ein Projektaufsatz aus Kapazitätsgründen ggf. gar nicht erst 
+möglich gewesen wäre.  
+Der Stab Operative Steuerung im BAAINBw und dort das Kompetenzzentrum 
+Projekte/Produkte/Dienstleistungen steuert und überwacht die Abrufe aus den 
+Rahmenvereinbarungen und berät die Projektleiter. Bis Ende November 2017 
+wurden 29 Einzelaufträge mit den drei Auftragnehmern der RV PMU (KPMG, 
+Ernst & Young und P3 group/ESG) geschlossen. Die externen Unterstützer 
+kommen aufgrund des vereinfachten Abrufprozesses neben Großprojekten wie 
+dem EUROFIGHTER, PATRIOT oder dem „Infanteristen der Zukunft“ insbe-
+sondere auch den kleinen und mittleren Projekten zugute. Beispielhaft konnte 
+durch die Inanspruchnahme von externem Know-how und Unterstützung in den 
+Bereichen Integrations-, Risiko und Qualitätsmanagement die Integration eines 
+komplexen Führungswaffeneinsatzsystems und moderner Minenabwehrtechno-
+logie auf den letzten drei umzurüstenden Minenjagdbooten der FRANKENTHAL 
+Klasse (MJ 332) projektiert werden. Nach dem erfolgreichen Projektaufsatz ste-
+hen in den nächsten eineinhalb Jahren die Begleitung der Einrüstung und Ab-
+nahmen an. Insbesondere die projektelementübergreifende Koordination sowie 
+die vorausschauende toolbasierte Auftragssteuerung und die Terminnachhal-
+tung durch externe Unterstützer haben das Projektrisiko im Bereich der Ma-
+nagementorganisation beim öffentlichen Auftraggeber schon jetzt deutlich redu-
+ziert. Die durch die projektübergreifenden Abstimmungen zwischen diversen 
+Fachabteilungen entstehenden Reibungsverluste können hiermit erkennbar 
+vermindert werden. 
+Mit der Inanspruchnahme von externen Unterstützungsleistungen werden keine 
+Kernaufgaben des BAAINBw in die Industrie verlagert; insbesondere nicht 
+die Aufgaben und Verantwortlichkeiten der jeweiligen Projektleitung. Die 
+Rahmenvereinbarungen bieten jedoch eine flexible und wirtschaftliche Möglich-
+keit, Projekte effizient und wirkungsvoll umsetzen zu können und Projektrisiken 
+zu minimieren. Die sich erst mittel- bis langfristig entspannende
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+39 
+ 
+Personalsituation im Bereich der Beschaffung der Bundeswehr macht es erfor-
+derlich, im Interesse der Sicherstellung der Einsatzfähigkeit der Bundeswehr, 
+alle Möglichkeiten zu nutzen, um aktuell bestehende personelle Engpässe aus-
+zugleichen. Zu den weiteren ergriffenen Maßnahmen zählen dabei auch die 
+Überprüfung nicht vollständig zu befriedigender Anforderungsprofile unbesetz-
+ter Dienstposten, ebenso wie auch die Anpassung von Dotierungshöhen, um 
+entsprechende Nachbesetzungen realisieren zu können. 
+Integriertes Projektmanagement 
+Im Rahmen des Projektes Rüstungsmanagement wurde ein integriertes Pro-
+jektmanagement (PM) initial erarbeitet und wird derzeit punktuell weiterentwi-
+ckelt. Zudem wurde ein webbasiertes Projektmanagementhandbuch erstellt 
+(PM-Wiki).  
+Seit Frühjahr 2017 ist der Stab Operative Steuerung im BAAINBw dafür verant-
+wortlich, die Inhalte des PM weiterzuentwickeln und die Funktionsträgerinnen 
+und Funktionsträger24 des BAAINBw in der Anwendung beratend zu unterstüt-
+zen. 
+In der PM-Komponente „Anforderungsmanagement“ wurde in Zusammenar-
+beit mit dem Zentrum Cybersicherheit der Bundeswehr eine Initiative zur „Ein-
+führung einer flächendeckenden Requirements-Engineering25und –
+Management- Unterstützungsumgebung (REMU) im Geschäftsbereich des 
+BMVg und der nachgeordneten Bereiche“ gestartet und im Frühjahr 2017 in den 
+Integrierten Planungsprozess (IPP) eingebracht.  
+Ziel der Initiative ist die Einführung eines phasenübergreifenden IT-
+Werkzeuges, mit dem Anforderungen - beispielsweise an die Fähigkeiten eines 
+Produktes - über verschiedene Schritte im Projektmanagement durchgängig 
+und strukturiert erfasst werden können. Auf dieser Grundlage sollen diese An-
+forderungen zukünftig konsolidiert, fortentwickelt und analysiert werden.  
+Zudem sollen beispielsweise Auswirkungen von technischen (die grundsätzli-
+che Funktionsfähigkeit prüfenden) und operativen Tests (Fähigkeitsprüfung un-
+ter verschiedenen Bedingungen/Szenarien) auf die Fähigkeitslage der Bundes-
+wehr künftig mittels REMU ressourcenschonender erfasst und gespiegelt wer-
+den.  
+ 
+ 
+ 
+ 
+                                            
+24 Beispielsweise Projektleiter/innen oder Projektmanager/innen. 
+25 Anforderungsmanagement.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+40 
+ 
+ 
+Steuergruppe Nutzung Fliegende Waffensysteme 
+Zum April 2017 ist die Verantwortung für die Task Force Starrflügler auf die Ab-
+teilung Ausrüstung im BMVg übergegangen. Neben der Task Force Drehflügler 
+wurde auch die Task Force Starrflügler zum 1. September 2017 in die neu ein-
+gerichtete Steuergruppe "Nutzung fliegende Waffensysteme" überführt. 
+Deren Aufgabe ist es weiterhin, die materielle Einsatzbereitschaft für Hub-
+schrauber sowie Strahl- (EUROFIGHTER, TORNADO) und Flächenflugzeuge 
+(u.a. P3C-Orion, C160, A 400M) nachhaltig zu erhöhen. Die Maßnahmen 
+werden mittel- bis langfristig wirken. Maßnahmen zu einer engeren Zusammen-
+arbeit mit der Industrie sind erarbeitet und werden im Rahmen einer zentralen 
+Planung und Steuerung von Waffensystemen umgesetzt. 
+Digitalisierung des Meldewesens materielle Einsatzbereitschaft 
+Das Meldewesen materielle Einsatzbereitschaft (MME) umfasst  
+56 Haupt(waffen)systeme aus allen militärischen Organisationsbereichen.  
+Die Inspekteure legen dem Generalinspekteur der Bundeswehr monatlich für 
+die ihnen federführend zugeordneten Systeme die Kennzahlen „verfügbarer 
+Bestand“ und „materielle Einsatzbereitschaft“, die Steckbriefe mit Erläuterungen 
+zur aktuellen Lage, Prognose, Handlungsempfehlungen sowie die Gesamtbe-
+wertung zur Auftragserfüllung vor. Präsident BAAINBw ergänzt die Meldungen 
+um Rüstungsaspekte.  
+Damit liegt der Leitung des BMVg eine Sicht sowohl des Nutzers als auch 
+des Bedarfsdeckers über die materielle Einsatzbereitschaft vor, aus der 
+gezielte Maßnahmen zu deren Erhöhung und Stabilisierung abgeleitet werden 
+können.  
+Die Digitalisierung Meldewesen materielle Einsatzbereitschaft (DMME) er-
+möglicht die organisationsübergreifende einheitliche und transparente Er-
+stellung dieses Berichts. Gleichzeitig ist die DMME auf allen Ebenen verfügbar 
+und wird die alleinige Datenquelle für den Abruf der materiellen Einsatzbereit-
+schaft.  
+Seit dem Berichtsmonat März 2017 wird neben dem bisherigen Meldewesen 
+materielle Einsatzbereitschaft die DMME als Pilot angewandt. Derzeit stehen 
+die Herstellung der Betriebs- und Meldesicherheit inklusive einer Historienbe-
+trachtung, die Zu- und Ablaufplanung von Haupt(waffen)systemen und die 
+Prognosefähigkeit im Fokus. 
+Mit der Stabilisierung des digitalen Verfahrens ist es beabsichtigt, ab 2018 das 
+MME vollständig durch die DMME zu ersetzen und zunehmend um andere 
+Waffensysteme und Funktionalitäten zu erweitern. 
+ 
+Nutzung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+41 
+ 
+Risikomanagement 
+Die Anzahl der in das standardisierte Risikomanagement überführten Projekte 
+konnte weiterhin erhöht werden. Seit dem ersten Quartal dieses Jahres hat sich 
+die Anzahl der Projekte der Kategorie A, B und C im Risikomanagement von 
+66 auf 14526 Projekte erhöht.  
+ 
+Entwicklung der Gesamtzahl der im standardisierten Risikomanagement betrachteten Projekte27  
+Die Überführung von derzeit 57 Projekten der Kategorie B in die Verantwor-
+tungsbereiche des Abteilungsleiters Ausrüstung sowie des Abteilungsleiters 
+Cyber/Informationstechnik konnte abgeschlossen werden28.  
+Bis Ende des Jahres 2018 ist zudem die Überführung von knapp 90 Projekten 
+der Kategorie C im Verantwortungsbereich des Präsidenten BAAINBw in das 
+standardisierte Risikomanagement beabsichtigt. Es wurden bisher 41 Projekte 
+überführt und in drei Vorbereitungskreisen auf Ebene des Präsidenten 
+BAAINBw erörtert. Die Erfahrungen zeigen, dass sich die Methodik des stan-
+dardisierten Risikomanagements auch auf Ebene der Kategorie C-Projekte be-
+währt.  
+Das gemeinsame Risikomanagement mit der Industrie wurde um das Waf-
+fensystem P-3C ORION erweitert. Damit konnten in diesem bereits bewährten 
+Format konkrete Risiken – insbesondere mit Blick auf den zukünftigen Verfü-
+gungsbestand des Waffensystems in der Truppe – mit einem der Hauptauftrag-
+nehmer auf der Ebene Staatssekretärin Dr. Suder erörtert sowie Lösungsmög-
+lichkeiten konstruktiv diskutiert werden. 
+Entsprechend der wachsenden Anzahl an Projekten im Risikomanagement wird 
+auch die Ausbildung kontinuierlich fortgeführt. Es wurden bisher 251 Lehr-
+gangsteilnehmerinnen und Lehrgangteilnehmer ausgebildet inklusive eines ers-
+                                            
+26 Stand: November 2017; 144 Projektkennungen im System VOCON sowie zwei komplexe Dienstleistungen. 
+27 Stand: Oktober 2017; Basis für die Gesamtzahl bilden 1.254 Projekte im BAAINBw (siehe Seite 7). 
+28 Stand: November 2017. 
+3
+15
+19
+20
+40
+66
+145
+4. Quart.
+2014
+1. Quart.
+2015
+3. Quart.
+2015
+1. Quart.
+2016
+3. Quart.
+2016
+1. Quart.
+2017
+4. Quart.
+2017
+1,2%
+1,5%
+1,6%
+3,3%
+5,2%
+11,6%
+Projekte im Risikomanagement und prozentualer 
+Anteil an der Gesamtzahl der Projekte BAAINBw 
+inkl. Produkte in Nutzung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+42 
+ 
+ten Lehrganges für das Planungsamt der Bundeswehr29. Damit wird die Grund-
+lage für eine bruchfreie Überführung der Risikobetrachtung im Rahmen des Be-
+schaffungsprozesses (siehe Kapitel 2) künftiger Projekte vom PlgABw in das 
+BAAINBw gewährleistet. 
+Die Auswahl der in den jeweiligen Kategorien im Risikomanagement zu be-
+trachtenden Projekte richtet sich nach der Risikosituation der Projekte und 
+Programme im Kontext mit der jeweiligen Komplexität und dem finanziellen 
+Gesamtumfang. Diese Auswahl findet jeweils im Anschluss an den Rüstungs-
+bericht im Frühjahr statt: Aufgrund der aktuellen Risikosituation konnten die 
+Projekte „Neues Sturmgewehr“ (SysStGBw) und CH-53 in die Projektkategorie 
+B auf der Behandlungsebene des Abteilungsleiters Ausrüstung neu eingestuft 
+werden. 
+Erstmalig wurden zudem zwei IT-Programme, „Mobile taktische Kommunikati-
+on“ (MoTaKo) sowie „Harmonisierung der Führungsinformationssysteme“ 
+(HaFIS) mit den dazugehörigen Projekten in das Risikomanagement der Kate-
+gorie A übernommen. Als weitere neue Projekte ebenfalls hinzugekommen sind 
+u.a. der „Schwere Transporthubschrauber“ (STH) und die „Korvette Klasse 130 
+2. Los“. 
+Ziel zum Beispiel des Programms MoTaKo ist es, einen IP-fähigen, auch mul-
+tinational interoperablen Kommunikationsverbund mit Zugang zum jeweiligen 
+Kernnetz für mobile Elemente bereitzustellen. Basis für die hard- und software-
+seitige Realisierung eines solch hochkomplexen Systems ist die Erstellung von 
+Architekturen. Deren Qualität ist im Rahmen von IT-Projekten der Schlüssel zur 
+Minimierung von technisch-wirtschaftlichen Risiken. Eine operationelle Ar-
+chitektur, die bis zu einem gewissen Detaillierungsgrad beschrieben ist und 
+über das Programm hinaus ein klares übergreifendes Lagebild schafft, muss als 
+Basis generiert werden. Ist der benötigte Grad nicht erreicht, entstehen Risiken, 
+die das Programm auf der Zeitachse schieben. Dies gilt ebenso für die weiteren 
+zu erstellenden Architekturen (Referenzarchitektur, Systemarchitektur), in de-
+nen auch technische Schnittstellen zu anderen Projekten/Programmen Berück-
+sichtigung finden müssen. Diese Schnittstellen in einem solch komplexen Um-
+feld zu identifizieren und zu beschreiben ist ein schwieriges Unterfangen.  
+Generell birgt die Definition technischer Grundlagendokumente oder Applikatio-
+nen in komplexen Hard- und Softwareprojekten hohe Risiken, die es laufend zu 
+begleiten und zu minimieren gilt. 
+Beschaffungen von Luftfahrtgerät hingegen bedingen einen umfangreichen Zu-
+lassungsprozess, um – trotz aller operationellen Erfordernisse – das größtmög-
+liche Maß an Sicherheit im Flugbetrieb zu erreichen. Im Projekt STH kann im 
+Risikomanagement auf umfangreiche Erfahrungen zurückgegriffen werden, um 
+das Produkt letztlich zulassungskonform und sicher betreiben zu können. Ein 
+                                            
+29 Stand: September 2017.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+43 
+ 
+besonderer Schwerpunkt im Risikomanagement des Projektes STH liegt daher 
+darin, sicherheitsrelevante Risiken frühestmöglich zu identifizieren. Eine frühzei-
+tige Analyse möglicher einschränkender Faktoren soll in einem besonders zeit-
+kritischen Projekt das Risiko von zeitlichen Verzögerungen mindern. 
+Im Zuge einer nachhaltigen Umsetzung der Projektsteuerung im Rüstungsma-
+nagement werden sukzessive Tools und Techniken weiterentwickelt und im-
+plementiert. In diesem Zusammenhang wird das Risikomanagement um den 
+Anteil "Dialog über qualitative und quantitative Ergebnisse" (D2qE) für Ka-
+tegorie A-Projekte ergänzt. D2qE zielt im Risikomanagement darauf ab, 
+1. die Transparenz über Ziele und Prioritäten über alle Ebenen hinweg wei-
+ter zu verbessern,   
+2. einen stärker vorausschauenden, zukunftsorientierteren Dialog unter 
+stärkerer Berücksichtigung übergeordneter, ministerieller Vorgaben zu 
+etablieren, 
+3. das gemeinsame Verständnis aller Beteiligten im BMVg und BAAINBw 
+über unterjährig zu priorisierende Projektergebnisse zu optimieren sowie  
+4. die Basis für eine verbesserte Ressourcen-Priorisierung zu schaffen, in 
+dem die Ressourcenverantwortlichen in den Dialog mit einbezogen wer-
+den. 
+Das Ergebnis des Dialogs ist eine Vereinbarung zwischen der Staatssekretärin 
+Dr. Suder als Projektsponsorin, dem jeweiligen Projektleiter und dem projekt-
+übergeordneten Abteilungsleiter im BAAINBw als Ressourcenkoordinator. Die 
+Vereinbarung hat eine Dauer von einem Jahr und wird jährlich neu geschlos-
+sen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+44 
+ 
+ 
+ 
+ 
+In der letzten Legislaturperiode standen die Stabilisierung und systematische 
+Optimierung der Planungs- und Beschaffungsprozesse im Fokus. Dies ge-
+lang insbesondere über die Verstetigung und Fortentwicklung der mit der 
+Agenda Rüstung eingeführten Modernisierungen und Verbesserungen im 
+Rüstungsmanagement. 
+Als komplementäres Element der Agenda Rüstung legt das BMVg für diese 
+Legislaturperiode den Schwerpunkt auf die Nutzungsphase. 
+Damit erfolgt rund fünf Jahre nach der Neuausrichtung der Bundeswehr und 
+der Novellierung der Verfahrensbestimmungen mit einer Verlagerung der Ma-
+terialverantwortung für die Einsatzreife auf das BAAINBw ein systematischer 
+und strukturierter Review der Nutzung.  
+Erwartungsgemäß verlief der komplexe Veränderungsprozess des Nut-
+zungsmanagements nicht in jeder Hinsicht völlig reibungslos. Vor allen Din-
+gen der mit der Übernahme der Aufgaben verbundene und zwingend not-
+wendige Wissenstransfer, der idealtypisch auch mit der Versetzung der Wis-
+sensträger einhergeht, ließ sich nicht in allen Bereichen so realisieren, wie es 
+wünschenswert gewesen wäre. 
+Am 16. November 2017 hat Frau Staatssekretärin Dr. Suder daher gemein-
+sam mit dem Generalinspekteur der Bundeswehr und den Abteilungsleitern 
+Ausrüstung, Planung, Führung Streitkräfte und Cyber- und Informationstech-
+nik die Projektorganisation und die Projektinhalte der „Agenda Nutzung“ fest-
+gelegt und zur Umsetzung angewiesen. 
+Ziel der Agenda Nutzung ist die signifikante Erhöhung der Einsatzbereitschaft 
+durch die Einführung einer Steuerungslogik und die Einbindung des Nut-
+zungsmanagements in die strategisch- und operative Planung. Dazu gehört 
+auch die Sicherstellung der Ersatzteilversorgung der Bundeswehr durch die 
+Verbesserung der Situation im Einkauf.  
+Die nachhaltige Verbesserung der materiellen Einsatzbereitschaft der Bun-
+deswehr kann dabei nur unter Einbindung aller relevanten Stakeholder – 
+auch derer außerhalb des BMVg – erreicht werden. Überdies ist eine enge 
+inhaltliche Abstimmung mit anderen bereits laufenden Projekten (z.B. Weiter-
+entwicklung des Logistischen Systems der Bundeswehr) erforderlich. 
+Agenda Nutzung
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+45 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Grundsätze zu den Verantwortungsbereichen und der Aufbauorganisati-
+on in der Nutzung bleiben dabei unverändert, was einzelne systematische 
+und organisatorische Nachsteuerungen jedoch nicht ausschließt. 
+In den bereits identifizierten Handlungsfeldern 
+• 
+Schaffung von Grundlagen (einheitliches Prozessverständnis Nutzung, 
+zukünftige Nutzungsstrategie und Gesamtsteuerung der Nutzung), 
+• 
+dimensionsgerechte Nutzungssteuerung (See, Land, Luft) sowie  
+• 
+querschnittliche Optimierungen der Nutzung (Einkauf, Vertragswesen, 
+Organisation und IT-U) 
+sind Zusammenhänge transparent darzustellen, Defizite zu analysieren, Op-
+timierungspotentiale zu identifizieren und umzusetzen sowie eine optimierte 
+leitungsnahe Steuerungsmöglichkeit zur Verbesserung der materiellen Ein-
+satzbereitschaft der Bundeswehr zu etablieren. 
+Hierzu sollen Probleme und deren Ursachen systematisch identifiziert und 
+eine zielgerichtete und kennzahlenbasierte Aufarbeitung ermöglicht werden. 
+Um hierfür valide Daten mit einem vertretbaren Aufwand zu ermitteln und 
+Wirkbeziehungen zwischen Ergebnissen, Ressourcen und Aufwänden trans-
+parent zu machen, bedarf es der konsequenten Digitalisierung dieses Steue-
+rungsprozesses. 
+Zum Beispiel liegt mit dem Ersatz des manuellen Meldewesens durch das 
+digitale Verfahren DMME, dem BMVg eine Sicht des Nutzers und Bedarfsde-
+ckers über die aktuelle materielle Einsatzbereitschaft vor.  
+Um die Ziele zeitnah zu erreichen, werden ein Lenkungsausschuss „Agenda 
+Nutzung“ bei Frau Staatssekretärin Dr. Suder und ein Steuerungsboard mit 
+Projektverantwortung „Agenda Nutzung“ unter Vorsitz des Unterabteilungslei-
+ters BMVg A IV eingerichtet. 
+Den Steuerungsgremien gehören die Abteilungsleiter- bzw. Unterabteilungs-
+leiterebene der Abteilungen Ausrüstung, Planung, Cyber/Informationstechnik 
+und Führung Streitkräfte des BMVg an. Weitere ständige Mitglieder sind der 
+Präsident BAAINBw und die Inspekteure der militärischen Organisationsbe-
+reiche. Anlassbezogen werden Vertreter anderer Bereiche hinzugezogen.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+46 
+ 
+ 
+Eine zielstrukturelle organisatorische Erweiterung und Anpassung, die insbe-
+sondere ein integriertes Beteiligungsmanagement der Komplexen Dienstleis-
+tungen (KDL)30-Projekte BundeswehrFuhrparkService (BwFPS), Heeresin-
+standsetzungslogistik (HIL) und Bekleidungsmanagement berücksichtigt, dient 
+der Anpassung an die gestiegenen Anforderungen an die unternehmerische 
+Führung der Gesellschaften des Ressorts entlang der Bedarfe der Bundeswehr. 
+In den jeweiligen KDL-Projekten wurden folgende Fortschritte erreicht: 
+HIL 
+Für das KDL-Projekt Heeresinstandsetzungslogistik (HIL) besteht ein Leis-
+tungsvertrag mit der HIL GmbH, einer Inhouse-Gesellschaft des Bundes, wo-
+nach diese grundsätzlich eine 70-prozentige Verfügbarkeit von Landsyste-
+men, insbesondere von gepanzerten Rad- und Kettenfahrzeugen des Heeres, 
+zu gewährleisten hat.  
+Mit Stichtag 30. September 2017 befanden sich ca. 4.650 Landsysteme in der 
+Verantwortung der HIL GmbH. In den Jahren 2014 bis 30. Juni 2017 hat die 
+Gesellschaft ihre vertragliche Pflicht zur Sicherstellung der Verfügbarkeit jähr-
+lich durchschnittlich zu 96,5% erfüllt. Sie leistet einen wesentlichen Beitrag zur 
+Sicherstellung des Ausbildungs- und Übungsbetriebes der Truppe im Grundbe-
+trieb in Deutschland. 
+Der aktuelle Vertrag endet am 31. Dezember 2017. Nachdem der Haushalts-
+ausschuss des Deutschen Bundestages im Juni 2017 dem Vertrag für die 
+Folgelösung zugestimmt hat, wird die Leistungserbringung durch die HIL GmbH 
+ab 1. Januar 2018 fortgeführt.  
+Der Leistungsumfang wird dann sukzessive auf alle eigenbewirtschafteten 
+geschützten und ungeschützten militärischen Landsysteme der Bundes-
+wehr ausgeweitet. Damit erhöht sich die Anzahl der durch die HIL GmbH zu 
+betreuenden Landsysteme auf ca. 16.000. Darüber hinaus wird die Manage-
+mentverantwortung der HIL GmbH auch auf die Einsätze ausgeweitet. 
+Abgabe der HIL-Werke an industrielle Betreiber 
+Nach der seit Gründung der HIL GmbH im Jahr 2005 gültigen strategischen 
+Ausrichtung sind Werksinstandhaltungsleistungen, insbesondere die Instands-
+haltungsstufe (IHS) 431, als Beitrag zum Erhalt der Systemfähigkeit der wehr-
+technischen Industrie grundsätzlich an externe Auftragnehmer des Instandset-
+zungsmarktes zu vergeben.  
+                                            
+30 KDL sind eine Form der Bedarfsdeckung, die nicht vollumfänglich mit eigenen Kräften erfolgen kann oder soll. We-
+sentliches Merkmal ist u.a. die aufgabenteilige Zusammenarbeit mit mindestens einem privaten Partner. 
+31 Instandhaltungsstufe 4: Dabei handelt es sich um die umfassendste und tiefste Form der Instandsetzung, bei der 
+beispielsweise ein Fahrzeug in einem Zeitraum von etwa 10 Monaten in Subsysteme z.T. bis auf Komponentenebene 
+zerlegt und von Grund auf instandgesetzt wird. 
+Optimierung und Weiterentwicklung KDL
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+47 
+ 
+Da im Jahr 2005 der mit der Privatisierung der Leistungen einhergehende 
+Strukturwandel für die Beschäftigten der Bundeswehr sozialverträglich 
+auszugestalten war, wurden sowohl die (damaligen) Systeminstandsetzungs-
+zentren der Bundeswehr in Doberlug-Kirchhain, Sankt Wendel und Darmstadt 
+als auch das dort beschäftigte Bundeswehrpersonal der HIL GmbH beige-
+stellt. Eine über diese Beschäftigungssicherung des beigestellten Bundes-
+wehrpersonals hinausgehende Zielsetzung wurde und wird mit dem Betrieb der 
+HIL-Werke nicht verfolgt. Deshalb ist nicht beabsichtigt, ausscheidendes Bun-
+deswehrpersonal durch Bundeswehr- oder HIL-eigenes Personal zu ersetzen. 
+Unter diesen Rahmenbedingungen ist in Folge des Ausscheidens des beige-
+stellten Bundeswehrpersonals der Weiterbetrieb der drei HIL-Werke nur noch 
+bis etwa Mitte der 2020er Jahre wirtschaftlich. Bis zu diesem Zeitpunkt werden 
+so viele Bundeswehrbeschäftigte altersbedingt ausscheiden, dass die wesentli-
+chen Leistungsprozesse in den HIL-Werken nicht mehr störungsfrei erbracht 
+werden können. Die Werke müssten geschlossen werden; dem dann noch vor-
+handenen beigestellten Bundeswehrpersonal könnte im örtlichen Umfeld der 
+drei Werke voraussichtlich keine adäquate Beschäftigung beim Bund angebo-
+ten werden. 
+Vor diesem Hintergrund prüfte das BMVg, ob zur Erreichung einer nachhaltigen 
+Beschäftigungs- und Standortsicherung eine Abgabe der drei HIL-Werke an 
+industrielle Betreiber wirtschaftlicher wäre als die Fortführung durch die HIL 
+GmbH in Eigenregie. 
+Bei einem mit Blick auf das Ziel der Beschäftigungssicherung zugrunde geleg-
+ten Betrachtungszeitraums von 20 Jahren kommt die Wirtschaftlichkeitsun-
+tersuchung zu dem Ergebnis, dass die Abgabe der HIL-Werke an industrielle 
+Betreiber die wirtschaftlichste Handlungsalternative wäre. Für die Abgabe der 
+HIL-Werke ist folgende Transaktionsstruktur vorgesehen: Die HIL-Werke 
+werden von der HIL GmbH abgespalten und auf neu zu gründende Rechtsträ-
+ger (Werke-GmbH), als Tochtergesellschaften der HIL-GmbH, übergehen. Die 
+Anteile an diesen Werke-GmbHs werden anschließend an die künftigen Betrei-
+ber veräußert. Um eine kontinuierliche Auftragslage und eine konjunkturunab-
+hängige Beschäftigungssicherung in den Werken gewährleisten zu können, ist 
+beabsichtigt, mit den jeweiligen künftigen Betreibern Leistungsverträge mit einer 
+Laufzeit von 20 Jahren und einem festen Auftragsvolumen (jährlich für alle drei 
+Werke zusammen 609.000 Instandhaltungsstunden) zu schließen. Dies ent-
+spricht im Wesentlichen dem heutigen Auftragsvolumen der Werke. Damit die 
+Werke-GmbHs die von ihnen vertraglich geschuldete Leistung erbringen kön-
+nen, überlässt der Bund diesen das in den HIL-Werken tätige Bundeswehrper-
+sonal im Wege einer Beistellung/Zuweisung, während die HIL-eigenen Beschäf-
+tigten im Wege eines Betriebsübergangs gemäß § 613 a BGB auf die Werke-
+GmbHs übergehen. Zudem soll die notwendige Infrastruktur verpachtet oder 
+verkauft werden.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+48 
+ 
+Auf Grundlage der Wirtschaftlichkeitsuntersuchung wird noch im Jahr 2017 ein 
+europaweites Vergabeverfahren zur Abgabe der drei Werke eingeleitet wer-
+den. 
+Sofern im Vergabeverfahren die Wirtschaftlichkeit bestätigt wird (Wirtschaftlich-
+keitsnachweis), ist vorgesehen, vor einer Unterzeichnung der Verträge, den 
+Haushaltsausschuss des Deutschen Bundestages mit einer 25 Mio. Euro-
+Vorlage zu befassen. 
+Die sich daran anschließende sog. Carve Out-Phase, in der die drei Werke von 
+der HIL GmbH abgespalten und in die jeweiligen Werke-GmbHs eingebracht 
+werden, soll im Jahr 2020 abgeschlossen werden. 
+BwFPS 
+Mit der BwFPS GmbH, einer Inhouse-Gesellschaft des Bundes, besteht seit 
+dem 1. Juli 2016 ein unbefristeter Rahmenvertrag. Inhalt des Vertrages ist es, 
+der Bundeswehr und dem BMVg Mobilität im Bereich handelsüblicher Fahr-
+zeuge (einschließlich Chauffeurleistungen) und handelsüblicher Fahrzeuge mit 
+militärischer Sonderausstattung (hümS Fzg) auf Mietbasis bereitzustellen.  
+Mit den beiden im Jahr 2015 vorgenommenen Einzahlungen des Gesellschaf-
+ters Bund in die Kapitalrücklage der BwFPS GmbH konnte diese insgesamt 
+1.810 moderne hümS Fzg beschaffen.  
+Aufgrund von geringeren Beschaffungskosten und dadurch entstandenen Min-
+derausgaben in Höhe von rund 15 Mio. Euro war es darüber hinaus möglich, 
+zusätzliche 88 Containertransport-Lkw der Nutzlastklasse über 10 Tonnen zur 
+Aufstellung der Very High Readiness Joint Task Force (VJTF) 32 2019 zu beauf-
+tragen. Diese Lkw sollen im ersten Halbjahr 2018 der Bundeswehr bereitgestellt 
+werden. 
+Die Gesamtzahl der hümS Fzg konnte mit diesen Maßnahmen auf rund 7.700 
+erhöht werden. Einer Einzahlung in die Kapitalrücklage der BwFPS GmbH im 
+Jahr 2017 zur Beschaffung von weiteren 450 hümS Fzg hat der Haushaltsaus-
+schuss des Deutschen Bundestages im Juni 2017 durch die grundsätzliche 
+Freigabe der hierfür erforderlichen Mehrausgaben zugestimmt. Im Haushalts-
+vollzug 2017 konnten die für eine erneute Kapitalaufstockung erforderlichen 
+Handlungsspielräume erzielt werden. Die Bereitstellung zusätzlicher Haus-
+haltsmittel für die Kapitalrücklage hat sich bewährt und zu einer früheren Bereit-
+stellung der Fahrzeuge geführt. 
+Darüber hinaus stellt die BwFPS GmbH der Bundeswehr aktuell ca. 22.00033 
+handelsübliche Fahrzeuge (u.a. Pkw, Lkw, Transporter) zur Verfügung. Es ist 
+vorgesehen, dass die Bundeswehr, die bereits rund 140 handelsübliche Fahr-
+                                            
+32 Die VJTF ist ein schnell verlegbarer Eingreifverband der NATO im Rahmen der NATO Response Force in Brigade-
+stärke. Die Bundesministerin der Verteidigung hat die Übernahme der Rolle „Rahmennation VJTF 2019" mit Bindungs-
+wirkung 2018 bis 2020 für den landgebundenen Anteil durch Deutschland gebilligt und im Rahmen des NATO-
+Verteidigungsministertreffens am 8. Oktober 2015 in Brüssel verkündet. 
+33 Stand: 31. Oktober 2017.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+49 
+ 
+zeuge mit alternativem Antriebskonzept nutzt (z.B. Elektro- oder Plug-In-Hybrid-
+Fahrzeuge), künftig weitere anmietet. Bis Ende 2018 soll dafür die Ladeinfra-
+struktur für insgesamt 200 Batterie-Elektro- und Plug-In-Hybrid-Fahrzeuge ge-
+schaffen werden. 
+Gemäß dem Mitte 2016 geschlossenen, unbefristeten Rahmenvertrag sollte die 
+BwFPS GmbH beauftragt werden, u.a. ein Daten- und Bereitstellungsma-
+nagement (DBM) für die aktuell durch die Bundeswehr eigenbewirtschafteten 
+teilmilitarisierten Fahrzeuge (tmil Fzg) einzuführen. 
+An der Einführung eines DBM durch die BwFPS GmbH wird jedoch nicht mehr 
+festgehalten. Intensive Untersuchungen zum tatsächlichen Kosten-Nutzen-
+Aufwand waren Grundlage dieser Entscheidung: 
+Aus planerischer Sicht haben sich die Umstände im Vergleich zum Zeitpunkt 
+des Vertragsschlusses Mitte 2016 verändert. Wesentlich ist die Reduzierung 
+des Umfangs der für eine Übernahme in das DBM in Betracht kommenden 
+Fahrzeuge von ehemals 22.000 tmil Fzg auf zurzeit 5.800. 
+Zudem erfolgt die Regeneration der tmil Fzg u.a. durch Kapitalverstärkungen 
+bei der BwFPS GmbH und der damit verbundenen vordringlichen Bereitstellung 
+von rund 1.900 hümS Fzg sowie den weiteren zeitnah geplanten Maßnahmen 
+deutlich zügiger als ursprünglich geplant. Damit sinkt die Anzahl der zu erset-
+zenden tmil Fzg ab 2019 nochmals auf rund 4.000. 
+Darüber hinaus haben die Aufstellung der VJTF 2019 und der damit verbunde-
+ne notwendige Verbleib der tmil Fzg in der Bewirtschaftung der Streitkräfte zur 
+Erkenntnis geführt, dass für alle bei einsatzgleichen Verpflichtungen oder in 
+Einsätzen genutzten tmil Fzg die Eigenbewirtschaftung zwingend ist, also keine 
+Übernahme in ein DBM bei der BwFPS GmbH stattfinden kann. 
+Entsprechend der deutlichen Minderung des für eine Übernahme in Frage 
+kommenden Umfangs an tmil Fzg wäre ein DBM unzweckmäßig. Aus diesem 
+Grund wird auf die Einführung verzichtet.  
+Drittgeschäft: Vertrag der BwFPS GmbH mit der Verwaltung des Deutschen 
+Bundestages 
+Die BwFPS GmbH hat seit dem 1. Juli 2017 die Durchführung der Mandatsfahr-
+ten für die Mitglieder des Deutschen Bundestages im Stadtgebiet von Berlin 
+sowie zum Flughafen Schönefeld bzw. Berlin-Brandenburg unter teils schwieri-
+gen Rahmenbedingungen übernommen. Ein entsprechender Leistungsvertrag 
+mit der Verwaltung des Deutschen Bundestags wurde unbefristet abgeschlos-
+sen.  
+Der Fahrdienst für den Deutschen Bundestag ist personell, wirtschaftlich und 
+organisatorisch von den Leistungen, die die BwFPS GmbH für die Bundeswehr 
+erbringt, getrennt.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+50 
+ 
+Zur Durchführung der Mandatsfahrten wurden bislang 100 Fahrzeuge, davon 
+25 Plug-In-Hybrid-Fahrzeuge sowie fünf Fahrzeuge, die rein batterieelektrisch 
+betrieben sind, eingesetzt. Schwerpunkt wird es sein, die Durchführung der 
+Mandatsfahrten in einen stabilen Wirkbetrieb unter Berücksichtigung der Anfor-
+derungen an einem modernen Arbeitgeber zu überführen. Vor dem Hintergrund 
+der gestiegenen Zahl der Abgeordneten und Fraktionen wird gegenwärtig der 
+Umfang der notwendigen Kapazitäten evaluiert. In diesem Zuge werden ebenso 
+der erforderliche Personalumfang und die digitale Unterstützung für ein stö-
+rungsresistentes und bruchfreies Dispositionssystem überprüft, um ein leis-
+tungs- und kundenorientiertes sowie wirtschaftliches System zur Durchführung 
+von Mandatsfahrten sicherstellen zu können. 
+Bekleidungsmanagement 
+Die Überwindung der wirtschaftlichen Schwierigkeiten der ehemaligen LH Bun-
+deswehr Bekleidungsgesellschaft mbH (LHBw) sowie die Stabilisierung aber 
+auch Weiterentwicklung der Versorgung mit Bekleidung waren die zentralen 
+Herausforderungen in der letzten Legislaturperiode. 
+Die Gesellschaft betreibt nunmehr ausschließlich das bundesbezogene Ge-
+schäft. Hierzu gehören die Versorgung der Soldatinnen und Soldaten und der 
+zivilen Beschäftigten der Bundeswehr mit Bekleidung und persönlicher Ausrüs-
+tung sowie der Betrieb der Kleiderkasse der Bundeswehr. Diesbezüglich wur-
+den im Sommer 2016 neue Leistungsverträge unterzeichnet, die eine Laufzeit 
+bis Ende 2020 vorsehen. Außerhalb des Bekleidungswesens wird durch die 
+Gesellschaft auch die Versorgung mit der persönlichen ABC-Schutzausstattung 
+sichergestellt. 
+Zur Steigerung der Wirtschaftlichkeit wurde ferner entschieden, das Tochterun-
+ternehmen der LHBw, die LHD Group GmbH (LHD), mit der LHBw zu ver-
+schmelzen und das Unternehmen in Bw Bekleidungsmanagement GmbH 
+(BwBM) umzufirmieren. Die Verschmelzung erfolgte zum  
+1. Januar 2017 und wurde mit der Umfirmierung am 19. Mai 2017 nach Eintra-
+gung in das Handelsregister wirksam. 
+Die Ausgestaltung der Folgelösung des Bekleidungsmanagements der Bun-
+deswehr nach 2020 wird z. Zt. erarbeitet und eine Wirtschaftlichkeitsuntersu-
+chung hinsichtlich der Alternativen der Bedarfsdeckung für Bekleidung durchge-
+führt.  
+Schwerpunkt aller Betrachtungen hinsichtlich einer tragfähigen Lösung für das 
+Bekleidungsmanagement bleibt die „Kundenorientierung“. Die Einsatzfähigkeit 
+der Streitkräfte erfordert moderne Ausrüstung und Bekleidung. Es gilt, die Her-
+ausforderungen aufzunehmen und die Bereitstellung nachhaltig sicherzustellen. 
+So wird u.a. die Eigenkapitalausstattung der Gesellschaft erhöht werden, um 
+u.a. die Bestände der Kleiderkasse aufzufüllen und die Bevorratungsreichweite 
+zu erhöhen. Zur Koordination und Steuerung wurde parallel ein Steuerungs-
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+51 
+ 
+board Bekleidung im BMVg eingerichtet, um zeitnah deutliche Verbesserungen 
+in der Versorgung der Soldaten mit Ausrüstung und Bekleidung zu erreichen. 
+BWI GmbH 
+Am 28. Dezember 2016 hat das BMVg - wie vertraglich vereinbart - die Ge-
+schäftsanteile der Gesellschaften des BWI Leistungsverbundes (BWI IT 
+GmbH, BWI Systeme GmbH und BWI Services GmbH) von den privaten Part-
+nern, der Siemens AG und der IBM Deutschland GmbH, erworben. Die BWI 
+Services GmbH wurde am selben Tag auf die BWI Informationstechnik GmbH 
+(BWI IT GmbH) verschmolzen. In einem zweiten Schritt wurde im Juli 2017 die 
+Verschmelzung der BWI Systeme GmbH mit der BWI IT GmbH planmäßig 
+abgeschlossen.  
+Die neue Gesellschaft wurde in BWI GmbH umfirmiert. Somit existiert nur 
+noch eine operativ zu steuernde Gesellschaft. 
+Die im Rahmen des IT-Projektes HERKULES erbrachten Leistungen werden 
+auch weiterhin von der Bundeswehr auf lange Sicht benötigt: Das BMVg führt 
+daher die BWI GmbH als Inhouse-Gesellschaft auf Basis des am 28. Dezem-
+ber 2016 geschlossenen unbefristeten Leistungsvertrags zur Sicherstellung 
+eines unterbrechungsfreien IT-Betriebs im Ressort. Die Aufgabe der gesell-
+schaftsrechtlichen und strategisch inhaltlichen Steuerung wird auch zukünftig im 
+BMVg wahrgenommen werden.  
+Zum Leistungsspektrum der BWI GmbH gehören die Beschaffung, die Bereit-
+stellung, der Betrieb und das Management von IT-Infrastruktur sowie die Reali-
+sierung, Integration und der Betrieb von IT-Anwendungen. Die BWI GmbH wird 
+zudem mittel- und langfristig deutlich mehr Leistungen als bisher für eine zu-
+künftig noch modernere und sicherere IT-Landschaft für die Bundeswehr be-
+reitstellen. Ersten Maßnahmen zur Erweiterung des Leistungsportfolios wurden 
+im Juni 2017 durch den Verteidigungs- und durch den Haushaltsausschuss zu-
+gestimmt und werden beginnend ab 2018 realisiert. In einem zweiten Leis-
+tungspaket soll der sukzessive Aufbau beginnend ab 2019 weiter fortgesetzt 
+werden, um die Voraussetzungen für eine konsolidierte und harmonisierte Ser-
+viceerbringung zu schaffen. Die hierfür erforderliche Änderung des Leistungs-
+vertrags bedarf erneut der Zustimmung durch den Haushalts- und durch den 
+Verteidigungsausschuss des Deutschen Bundestages. 
+Parallel dazu hat die BWI GmbH begonnen, sich zu einem Dienstleistungszent-
+rum des Bundes zu entwickeln, um künftig auch Leistungen im Rahmen der IT-
+Konsolidierung für andere Ressorts anzubieten. 
+Kernauftrag bleibt dennoch weiterhin die Bereitstellung von IT-Services in 
+weltweiten Einsätzen und im Katastrophen-, Spannungs- und Verteidigungsfall  
+für den Geschäftsbereich BMVg.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+52 
+ 
+4. Vorausschau 
+Planung 
+Vor dem Hintergrund der Vorgaben des Weißbuchs 2016, der NATO-
+Planungsziele für Deutschland sowie der bereits angesprochenen Trend-
+wenden wird der Bedarf der Bundeswehr in Qualität und Quantität eindeu-
+tig ermittelt. Als Soll-Vorgabe für die Planung dienen derzeit die vorläufi-
+gen konzeptionellen Vorgaben für das künftige Fähigkeitsprofil (später 
+das Fähigkeitsprofil der Bundeswehr). Dies ermöglicht, belastbar, trans-
+parent und schnell zu entscheiden: Der bisherige Entscheidungsstau bei 
+den Rüstungsprojekten konnte überwunden werden. 
+Im Weißbuch 2016 zur Sicherheitspolitik und zur Zukunft der Bundeswehr 
+wurde u.a. die Re-Fokussierung auf die Landes- und Bündnisverteidigung 
+verankert. In Verbindung mit den von Deutschland akzeptierten NATO-
+Planungszielen ergeben sich teils signifikante Anpassungsbedarfe, um das 
+aus den Aufgaben der Bundeswehr resultierende SOLL-Fähigkeitsprofil über 
+einen Zeitraum von mehr als 15 Jahren zu erreichen.  
+Die in der zurückliegenden Legislaturperiode eingeleiteten Trendwenden34 
+leisten einen wichtigen Beitrag, um die steigenden Ressourcenbedarfe in den 
+jeweiligen Planungskategorien zu decken. Damit die Trendwenden ihre 
+Wirksamkeit entfalten, sind übergreifende Betrachtungen und ein abgestimmtes 
+Vorgehen essentiell. Mit Blick auf Rüstungsinvestitionen bedarf es hierzu der 
+effizienten und effektiven Durchführung der Projekte – unter Betrachtung aller 
+Planungskategorien –, um die erforderliche Haushaltsreife rechtzeitig zu 
+erreichen. „Rechtzeitig“ bedeutet hierbei, dass Material und Ausrüstung 
+entsprechend der konzeptionell vorgebenen Zeitlinien zur Verfügung stehen.  
+So soll die komplexe, umfassende Koordination über alle Planungskategorien 
+ermöglicht werden. 
+Trotz Optimierung bzw. Anpassung des Planungs- sowie der 
+Beschaffungsprozesse wird die erforderliche Fähigkeitsentwicklung in der 
+Regel nicht unmittelbar in der Truppe wirksam. Beispielsweise kann bei 
+komplexen Rüstungsprojekten von der parlamentarischen Billigung bis zur 
+Nutzung in Truppe und Einsatz durchaus bis zu einer Dekade vergehen. 
+Daher wurde im Rahmen der Agenda Rüstung das Portfoliomanagement 
+Bundeswehr (siehe Kapitel 3) als Methode der strategischen Steuerung 
+etabliert. Durch das Zusammenwirken der Planungsorganisation mit allen 
+Ebenen der Bedarfsdeckung, z.B. mit dem Rüstungsbereich, können die für 
+eine erfolgreiche Projektdurchführung notwendigen Steuerungsimpulse 
+frühzeitig analytisch abgeleitet und initiiert werden. 
+                                            
+34 Finanzen, Material und Personal.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+53 
+ 
+Noch vor Ende der 18. Legislaturperiode wurden zahlreiche Vorhaben 
+parlamentarisch gebilligt und können damit in die Realisierung überführt 
+werden. Beispielhaft sind hier die Beschaffung der  
+Korvette K130 2. Los, die Realisierung umfangreicher Maßnahmen zur 
+Herstellung der vollen Einsatzreife des Schützenpanzers PUMA, die 
+fähigkeitssteigernden Maßnahmen für den Unterstützungshubschrauber TIGER 
+sowie die Beschaffung geschützter Berge- und Kranfahrzeuge zu nennen. 
+Die Fähigkeitsentwicklung in multi- bzw. interationalen Partnerschaften 
+wurde ebenfalls weiter intensiviert. Neben der Kooperation im Rahmen der 
+Bündnisse, beispielsweise zum Fähigkeitserhalt zur strategischen 
+Luftbetankung sowie zum aeromedizinischen Patiententransport35, wurde vor 
+allem die Zusammenarbeit mit Frankreich gestärkt.  
+Hierzu zählen sowohl die kurzfristigen Maßnahmen zum Fähigkeitserhalt im 
+taktischen Lufttransport unter Bedrohung36, als auch die perspektivischen 
+Entwicklungen und der Aufbau eines zukünftigen Verbundes luftgestützter 
+Waffensysteme 37, eines zukünftigen Fähigkeitsträgers zur Wirkung gegen 
+mechanisierte und gepanzerte Kräfte38 sowie der Fähigkeitsträger zur 
+bodengebundenen indirekten Wirkung39. 
+Schließlich werden mit der Fähigkeitsentwicklung im taktischen Lufttransport mit 
+dem Schweren Transporthubschrauber, aber auch mit den Betriebsstofftankern 
+für die Marine diejenigen Fähigkeiten realisiert, welche Voraussetzung für die 
+Wirksamkeit der Bundeswehr im gesamten Aufgabenspektrum sind. 
+Das schrittweise Erreichen des Soll-Fähigkeitsprofils bedarf der substanziellen 
+Verstetigung der mit den Trendwenden eingeleiteten Verbesserung der 
+Ressourcenausstattung der Bundeswehr.  
+Nur durch das gesamtplanerisch abgestimmte Zusammenwirken von Personal, 
+Material, Infrastruktur, Organisation und Betrieb - also aller sogenannter 
+Planungskategorien - sowie unter Beachtung multinationaler Aspekte und 
+notwendiger Interoperabilität werden die Einsatzfähigkeit der Bundeswehr 
+sowie ihre Antwortfähigkeit auf krisenhafte Entwicklungen verbessert und die 
+umfassende Befähigung zur kollektiven Verteidigung zurückerlangt. 
+ 
+                                            
+35 Multirole Tanker Transporter (MRTT). 
+36 Gemeinsamer Betrieb von Herkules C 130 Transportflugzeugen mit Frankreich („Kleine Fläche“). 
+37 Future Combat Air System (FCAS). 
+38 Main Ground Combat System (MGCS). 
+39 Common Indirect Fire System (CIFS).
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+54 
+ 
+ 
+Prognostizierte Entwicklung der Teilaufgabenerfüllung 
+ 
+ 
+Organisationsbereich Ausrüstung, Informationstechnik und Nutzung (AIN) 
+Die organisatorischen Grundlagen wurden weiter darauf ausgerichtet, den 
+Beschaffungsprozess schneller, sicherer und transparenter zu gestalten. 
+Die moderate Nachjustierung des BAAINBw wurde im Sinne einer organisatori-
+schen Weiterentwicklung im geplanten Zeitraum erfolgreich fortgeführt. 
+So konnte die Einrichtung der neuen Abteilungen „Zentrale Angelegenheiten 
+(ZA)“ und „Technische, logistische und wirtschaftliche Querschnittsaufgaben 
+(T)“ mit Wirkung zum 1. Juli 2017 organisatorisch umgesetzt werden. 
+Die Auflösung der bisherigen Abteilungen „Ausrüstungsmanagement und Stra-
+tegie (P)“, „Qualität / Logistik (Q)“ und „Zentrale Aufgaben (Z)“ geht nach Ab-
+schluss aller in diesem Zusammenhang erforderlichen Anpassungen sukzessi-
+ve damit einher. 
+Die organisatorische Nachjustierung der heutigen drei IT-Abteilungen wird als 
+nächster und letzter Schritt den Abschluss bilden.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+55 
+ 
+ 
+Organigramm BAAINBw 
+Durch die Leitungsentscheidungen im Rahmen der Mittelfristigen Personal-
+planung (MPP)40, mit der die bisherige Personalplanung innerhalb starrer 
+Obergrenzen für die Personalumfänge der Bundeswehr erstmals durch eine 
+bedarfsgerechte und flexible Planung abgelöst wird, wurden dem Rüstungs-
+bereich für die kommenden Jahre ab 2017 zusätzliche Dienstposten, die drin-
+gend benötigt werden, zur Verfügung gestellt41. 
+Mit der MPP 2019 wird dieser Prozess fortgesetzt. Auch hier wird der Rüs-
+tungsbereich den für eine aufgabenorientierte Personalausstattung erforderli-
+chen Ressourcenbedarf weiter einbringen.  
+Die wesentliche Herausforderung besteht nunmehr darin, diese auf der Zeit-
+achse mit qualifiziertem Personal zu besetzen. In diesem Zuge sind besondere 
+Anstrengungen zur Bedarfsdeckung sowie die bedarfsträgerseitige Priorisierung 
+im Rahmen der Vakanzensteuerung von zentraler Bedeutung. 
+ 
+ 
+ 
+                                            
+40 Vgl. Bericht des BMVg an den Verteidigungsausschuss – Ausschussdrucksache 18. WP Nr. 18(12)960 vom 23. März 
+2017. 
+41 MPP 2017 und 2018.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+56 
+ 
+Cyber/Informationstechnik (CIT) 
+Aufgrund des rasanten technischen und querschnittlichen Fortschritts 
+spielt die IT im Rüstungsmanagement eine entscheidende Rolle. Dieser 
+Bedeutung wird mit dem organisatorischen Umbau des BMVg und des 
+nachgeordneten Bereichs künftig Rechnung getragen. Die Beschaffungs-
+verfahren für die IT richten sich soweit möglich an deren hoher Innovati-
+onsgeschwindigkeit aus. 
+Dezidiertere Strukturen auf der Ebene BMVg und der neu aufgestellte Organi-
+sationsbereich CIR42 sind eine wesentliche und notwendige Voraussetzung für 
+konkrete Verbesserungen wie die Etablierung schnellerer Beschaffungsprozes-
+se, einheitlicher Strategien und harmonisierter Architekturen, um ein leistungs-
+fähiges IT-System der Bundeswehr (IT-SysBw) zu gewährleisten, in dessen 
+Fokus die Einsatzorientierung als Kernauftrag der Bundeswehr steht.  
+Heutige und zukünftige Einsätze sowie der Grundbetrieb erfordern ein IT-
+SysBw, das  
+•  die Einsatzfähigkeit und Einsatzbereitschaft in stationären, verlegefähigen 
+und mobilen Einheiten gewährleistet,  
+•  durchgängig, belastbar, skalierbar, nutzerorientiert, sicher, zuverlässig und 
+flexibel in nahezu Echtzeit und bei Bedarf in Teilen autark betrieben werden 
+kann und  
+•  spezielle Fähigkeiten verzugslos integrieren kann und dabei Aspekte wie 
+die Übernahme der Verantwortung als Rahmennation und Anpassungsfä-
+higkeit im multinationalen Rahmen sowie mit Blick auf staatliche und nicht 
+staatliche Organisationen sowie weitere Partner unterstützt.  
+Die Digitalisierung im Geschäftsbereich BMVg und der durchgängige und leis-
+tungsfähige Informations- und Kommunikationsverbund werden daher auf 
+drei aufeinander aufbauenden Ebenen aktiv gestaltet:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                            
+42 Siehe hierzu Rüstungsbericht April 2017.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+57 
+ 
+IT-Innovation erschließt Neuerungen und Schlüsseltechnologien, um dem Ge-
+schäftsbereich BMVg mit der zeitnahen Einführung digitaler Technologien zu 
+einem Vorsprung im Einsatz und letztendlich auch im Grundbetrieb zu verhelfen 
+und diesen zu erhalten. Als Beispiel sind hier das ressorteigene Forschungsin-
+stituts CODE (Forschungsinstitut für Cyber Defence und Smart Data der Bun-
+deswehr und des Bundes) als auch der im Rahmen eines Pilotprojektes einge-
+richtete »Cyber Innovation Hub« zu nennen43. 
+IT-Evolution baut die bestehenden IT-Services weiter mit dem Ziel aus, tech-
+nologische Fortschritte zu nutzen, die Interoperabilität zu erhöhen und die IT-
+Steuerung effizient auszugestalten. Maßgeblich sind hierbei die Gewährleistung 
+von Informationssicherheit und die Qualität der genutzten Informationen. Quali-
+tät bedeutet hier die Integrität, Vertraulichkeit und Verfügbarkeit der Informatio-
+nen, auf deren Basis Entscheidungen getroffen werden. Darüber hinaus sind 
+weitere Schutzziele, wie Authentizität und Verbindlichkeit sowie Zurechenbar-
+keit der Informationen zu erreichen. 
+Als strategische Projekte bzw. aufgrund der Tragweite und des Umfangs als 
+sogenannte Programme werden demzufolge HaFIS44/GMN45 für die überwie-
+gend militärischen Anteile und Groupware Bw46 für die administrativen und 
+querschnittlichen Anteile fortgeführt bzw. zukünftig im Hinblick auf Groupware 
+Bw voraussichtlich mit ersten Maßnahmen umgesetzt. Tragweite und Umfang 
+der Programme ermöglichen im Rahmen einer erfolgreichen Digitalisierung 
+auch prozessuale und strukturelle Verbesserungen.  
+Um einen durchgehenden Kommunikationsverbund sicherstellen zu können, 
+ist die Anbindung der mobilen Elemente durch eine einheitliche und gesicherte 
+Sprach- und Datenübertragung auf der taktischen Ebene („Digitalisierung der 
+letzten Meile“) sowie eine Anbindung über verlegefähige Elemente im Einsatz-
+land an die Basis im Inland über weitreichende Kommunikationsmittel an mo-
+derne Führungsmittel erforderlich. Insbesondere für die Führungsfähigkeit der 
+Landstreitkräfte ist die Modernisierung und Evolution der mobilen Führungsmit-
+tel von strategischer und zeitkritischer Relevanz. In 2017 wurde diese Moderni-
+sierung im Projekt SVFuA47 als Teil des Programms MoTaKo48 im Gesamtkon-
+text der Services für Mobile Elemente für die ersten 50 Führungsfahrzeuge SPz 
+PUMA und GTK BOXER initiiert.  
+IT-Standardisierung schafft modular aufgebaute, deterministische, effiziente, 
+agile und skalierbare IT-Strukturen im Geschäftsbereich BMVg, in denen Pro-
+zesse flexibel, umfassend und auch in der Mobilität digital unterstützt werden 
+können. 
+                                            
+43 Siehe hierzu Rüstungsbericht April 2017, S77f. 
+44 Harmonisierung der Führungsinformationssysteme.  
+45 German Mission Network. 
+46 Wesentliches Ziel des Programms Groupware Bw ist die Schaffung einer bundeswehrgemeinsamen IT-Plattform zur 
+Zusammenarbeit (Kollaboration), die die bestehenden Teil- und Insel-Lösungen im IT-System der Bundeswehr (IT-
+SysBw) im Bereich der Kollaborationswerkzeuge harmonisieren, modernisieren und bis 2022 ablösen soll. 
+47 Streitkräftegemeinsame Verbundfähige Funkgeräteausstattung 
+48 Mobile Taktische Kommunikation.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+58 
+ 
+Als IT-Systemhaus ist die BWI GmbH in diesem Kontext wesentlicher IT-
+Dienstleister der Bundeswehr und sorgt weltweit zusammen mit den Streitkräf-
+ten auch in den Einsätzen für eine reibungslose Bereitstellung aller vereinbarten 
+Leistungen. Die gemeinsame Aufgabenwahrnehmung berücksichtigt dabei die 
+unterschiedlichen Rollen und Verantwortlichkeiten für die Planung, die Realisie-
+rung sowie den Einsatz und den Betrieb von IT-Services. Mit der schrittweisen 
+Fortschreibung des Leistungsportfolios stellt die BWI GmbH künftig eine Ba-
+sisarchitektur zur Verfügung, die die Standardisierung und Harmonisierung für 
+eine durchgängige Serviceerbringung gewährleistet.  
+Mit dem Projekt Standard-Anwendungs-Software-Produkt-Familien (SASPF) als 
+Anteil des IT-SysBw wird in Ergänzung zu den o.a. Maßnahmen die betriebs-
+wirtschaftliche Standardsoftware von SAP und komplementäre Software zur 
+Standardisierung, Harmonisierung und Optimierung von Prozessen, Verfahren, 
+Abläufen und der Organisation im gesamten Geschäftsbereich BMVg fortge-
+setzt eingeführt. Mit der Anfang 2017 gebilligten und jährlich fortzuschreibenden 
+SASPF-Programmstrategie sollen mit noch mehr Nachdruck die heute noch 
+zum Teil veralteten, nicht stringent an Prozessen ausgerichteten und in der 
+Nutzung aufwändigen IT-Fachverfahren, sogenannte Systeme in Nutzung 
+(SinN), zur IT-Unterstützung logistischer und administrativer Prozesse in we-
+sentlichen Teilen abgelöst und eine moderne, an den aktuellen Erfordernissen 
+und Prozessen ausgerichtete IT-Unterstützung zur Verfügung gestellt werden. 
+Um im Teilportfolio Cyber- und Informationstechnik die Realisierungsrisiken zu 
+beherrschen und ein ganzheitliches IT-Servicemanagement gewährleisten zu 
+können, soll ein umfängliches Rüstungsprojekt bzw. Planungskategorien über-
+greifendes Portfoliomanagement als integraler Bestandteil des PFM Bw auf Ba-
+sis eines umfassenden Steuerungsmodells etabliert werden. Mit dem Ausbrin-
+gen von eigenen Zentralelementen in den Bereichen Abteilung CIT und im 
+Kommando CIR wird hierzu ein wichtiger Schritt unternommen. 
+Zudem soll beginnend in 2018 ein neues, durchgängiges und auf Architekturen 
+basierendes IT-Management aufgebaut werden, das auf Basis eines neuen 
+Verständnisses von IT-Steuerung eine logische Durchlässigkeit über alle Pro-
+zessebenen hinweg gewährleistet.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+59 
+ 
+Personal 
+Die Aufgaben der Bundeswehr wachsen auf. Nur mit ausreichend qualifi-
+ziertem Personal ist die Bundeswehr in der Lage, alle ihr anvertrauten 
+Aufgaben wahrzunehmen. 
+Für das Personalmanagement liegt nach wie vor der Fokus darauf, dem 
+Dienstpostenaufwuchs im Rahmen der Trendwende Personal gerecht zu wer-
+den und insbesondere die für die Projektarbeit im BAAINBw benötige Fachex-
+pertise durch geeignete Personalmaßnahmen bereit zu stellen.  
+Der Personalbestand des BAAINBw und seines nachgeordneten Bereichs hat 
+mit ca. 9.30049 zivilen und militärischen Mitarbeiterinnen und Mitarbeitern, trotz 
+personeller Abflüsse im Zuge des Aufbaus des neuen Organisationsbereichs 
+CIR50, seit dem fünften Rüstungsbericht aus dem April 2017 nur geringfügige 
+Änderungen in einer Größenordnung von ca. minus 200 erfahren.  
+Im militärischen Bereich gilt es, die durch die Trendwende Personal eröffnete 
+Möglichkeit zu nutzen, über die externe Personalgewinnung hinaus, geeignete 
+Soldatinnen und Soldaten zu motivieren, sich durch Weiterverpflichtungen oder 
+flexible Zurruhesetzungen länger an die Bundeswehr zu binden. Im Zuge dieser 
+Personalbindung werden mittelfristig positive Auswirkungen auf die Besetzung 
+im BAAINBw erwartet. 
+Dem erhöhten Bedarf des BAAINBw an zivilem Personal, vor allem an Techni-
+kerinnen und Technikern sowie an Juristinnen und Juristen, wurde durch eine 
+Erhöhung der Quoten für die Einstellung in die technischen Laufbahnausbil-
+dungen und für Direkteinstellungen verstärkt Rechnung getragen. Als einer 
+der Hauptbedarfsträger wird das BAAINBw in Bezug auf neu gewonnene Per-
+sonalressourcen weiterhin überproportional berücksichtigt, um den personellen 
+Aufwuchs in besonderem Maße zu unterstützen. So wird sich voraussichtlich 
+die Anzahl der Juristinnen und Juristen im BAAINBw durch Neueinstellungen 
+im Laufe des nächsten Jahres, zusätzlich zu den bereits erfolgten Aufwüchsen, 
+deutlich erhöhen. 
+Auch der Personalbestand im höheren technischen Verwaltungsdienst wird 
+aufgrund der nach wie vor guten Bewerberlage für die Laufbahnausbildung und 
+des Zulaufs bereits im Vorbereitungsdienst befindlicher Referendarinnen und 
+Referendare bis Ende 2018 weiter spürbar steigen. 
+Im gehobenen technischen Verwaltungsdienst ist eine signifikante Verbesse-
+rung der Personallage aufgrund des strukturellen Personalfehls und der fehlen-
+den Marktverfügbarkeit technischer Bachelorabsolventen allerdings erst mittel- 
+bis langfristig und bei Fortschreibung des im Jahr 2016 erreichten hohen Ni-
+veaus an Einstellungen in den Vorbereitungsdienst - insbesondere mit inte-
+                                            
+49 Stichtag 1. August 2017. 
+50 Durch Aufgabenverlagerungen in den Organisationsbereich CIR (u.a. das gesamte bisherige IT-Zentrum) hat sich der 
+Dienstpostenumfang um 369 Dienstposten verringert.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+60 
+ 
+griertem Studium - zu erwarten. Neben der personellen Unterstützung der 
+Rüstungsprojekte im BAAINBw ist stets auch die Auftragserfüllung aller übrigen 
+Bedarfsträger im Grundbetrieb und Einsatz zu gewährleisten. Für die Personal-
+führung besteht daher die Herausforderung, die nötige Balance zwischen 
+Dienstpostenbesetzungen in den Streitkräften und im BAAINBw mit seinem 
+nachgeordneten Bereich zu schaffen. Gleichzeitig ist, wo immer möglich, zu 
+gewährleisten, dass auch bei kurzfristigen Dienstpostenaufwüchsen die Pla-
+nungssicherheit für das Personal erhalten bleibt.
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+61 
+ 
+ 
+ 
+ 
+Bundesministerium
+der Verteidigung
+WIR SORGEN FÜR AUFGABENGERECHTE AUSRÜSTUNG UND PROFESSIONELLE 
+DIENSTLEISTUNGEN.
+WIR ARBEITEN LÖSUNGSORIENTIERT, TRANSPARENT UND RISIKOBEWUSST.
+WIR VERSTEHEN UNS ALS DIENSTLEISTER.
+ZIELBILD RÜSTUNGSMANAGEMENT
+FÜR DIE BUNDESWEHR.
+FÜHRUNGSKULTUR
+•
+WIR FÖRDERN 
+EIGENVERANTWORTUNG IN 
+GEGENSEITIGEM VERTRAUEN.
+•
+WIR SCHAFFEN FREIRÄUME UND 
+BEKENNEN UNS ZU UNSERER 
+VERANTWORTUNG.
+TEAMKULTUR
+•
+WIR NUTZEN INDIVIDUELLE 
+FÄHIGKEITEN UND TEILEN 
+ERFAHRUNGEN AKTIV.
+•
+WIR DENKEN UND HANDELN 
+EIGENINITIATIV UND ÜBERGREIFEND.
+TRANSPARENZ-
+KULTUR
+•
+WIR BEGEGNEN RISIKEN 
+VORAUSSCHAUEND UND BENENNEN 
+PROBLEME VORBEHALTLOS.
+•
+WIR KOMMUNIZIEREN UNSER 
+HANDELN.
+DIENSTLEISTUNGSKULTUR
+•
+WIR FOKUSSIEREN BEI JEDER LÖSUNG 
+AUF DEN NUTZEN FÜR DIE 
+BUNDESWEHR.
+•
+WIR FESTIGEN DAS MITEINANDER MIT 
+UNSEREN PARTNERN.
+WAS IST
+UNSER ZIEL?
+WIE WOLLEN
+WIR ES ERREICHEN?
+WORAUF KOMMT ES 
+UNS DABEI AN?
+
+Dezember 2017 
+Bericht des BMVg zu Rüstungsangelegenheiten 
+62 
+ 
+Impressum 
+ 
+Herausgeber 
+Bundesministerium der Verteidigung 
+Stauffenbergstraße 18 
+10785 Berlin 
+ 
+Redaktionsschluss 
+12. Dezember 2017 
+Gestaltung 
+Bundesministerium der Verteidigung 
+ 
+Bildnachweis 
+Titelbild oben: OHB System AG (SAR LUPE), Sonstige: Bundesministerium der 
+Verteidigung/Bundeswehr 
+ 
+Druck 
+Bundesministerium der Verteidigung 
+ 
+Weitere Information im Internet unter 
+www.bmvg.de 
+www.bundeswehr.de 
+www.baainbw.de 
+www.einsatz.bundeswehr.de 
+www.deutschesheer.de 
+www.luftwaffe.de 
+www.marine.de 
+www.sanitaetsdienst-bundeswehr.de 
+www.streitkraeftebasis.de 
+www.terrwv.bundeswehr.de 
+www.militaerseelsorge.bundeswehr.de 
+Diese Publikation ist Teil der Öffentlichkeitsarbeit des Bundesministeriums der 
+Verteidigung. Sie wird kostenlos abgegeben und ist nicht zum Verkauf be-
+stimmt.

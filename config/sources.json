@@ -1,0 +1,128 @@
+{
+  "project": "European Military Procurement Data Extraction Pipeline",
+  "user_agent": "EuropeanMilitaryProcurementTracker/1.0 (+https://github.com/portfolio/european-procurement-pipeline; research-only)",
+  "sources": [
+    {
+      "source_id": "ted_eu_deu",
+      "source_name": "EU TED (Tenders Electronic Daily) - Germany Defence",
+      "country": "Germany",
+      "source_type": "api",
+      "base_url": "https://ted.europa.eu",
+      "endpoint_url": "https://api.ted.europa.eu/v3/notices/search",
+      "enabled": true,
+      "rate_limit_seconds": 1.0,
+      "description": "Official EU Official Journal defence procurement notices for Germany (CPV 353-357, 7522; defence authorities).",
+      "robots_policy": "Public official REST search API (api.ted.europa.eu/v3); HTML/PDF web UI skipped where WAF-protected.",
+      "params": {
+        "buyer_country": "DEU",
+        "limit": 6
+      }
+    },
+    {
+      "source_id": "ted_eu_fra",
+      "source_name": "EU TED (Tenders Electronic Daily) - France Defence",
+      "country": "France",
+      "source_type": "api",
+      "base_url": "https://ted.europa.eu",
+      "endpoint_url": "https://api.ted.europa.eu/v3/notices/search",
+      "enabled": true,
+      "rate_limit_seconds": 1.0,
+      "description": "Official EU Official Journal defence procurement notices for France (CPV 353-357, 7522).",
+      "robots_policy": "Public official REST search API (api.ted.europa.eu/v3).",
+      "params": {
+        "buyer_country": "FRA",
+        "limit": 5
+      }
+    },
+    {
+      "source_id": "ted_eu_pol",
+      "source_name": "EU TED (Tenders Electronic Daily) - Poland Defence",
+      "country": "Poland",
+      "source_type": "api",
+      "base_url": "https://ted.europa.eu",
+      "endpoint_url": "https://api.ted.europa.eu/v3/notices/search",
+      "enabled": true,
+      "rate_limit_seconds": 1.0,
+      "description": "Official EU Official Journal defence procurement notices for Poland (Agencja Uzbrojenia, military units).",
+      "robots_policy": "Public official REST search API (api.ted.europa.eu/v3).",
+      "params": {
+        "buyer_country": "POL",
+        "limit": 6
+      }
+    },
+    {
+      "source_id": "boamp_france",
+      "source_name": "BOAMP France (DILA Open Data) - Ministère des Armées",
+      "country": "France",
+      "source_type": "api",
+      "base_url": "https://www.boamp.fr",
+      "endpoint_url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records",
+      "enabled": true,
+      "rate_limit_seconds": 1.0,
+      "description": "Official French public procurement bulletin open data API filtered for Ministère des Armées / DGA notices.",
+      "robots_policy": "Official French Open Data API (Opendatasoft / DILA).",
+      "params": {
+        "limit": 5
+      }
+    },
+    {
+      "source_id": "bmvg_germany_html",
+      "source_name": "German Federal Ministry of Defence (BMVg) - Armaments Portal",
+      "country": "Germany",
+      "source_type": "html",
+      "base_url": "https://www.bmvg.de",
+      "endpoint_url": "https://www.bmvg.de/de/themen/ruestung",
+      "enabled": true,
+      "rate_limit_seconds": 1.5,
+      "description": "Official German MoD armaments announcements and procurement updates.",
+      "robots_policy": "robots.txt checked (Disallow: empty); polite 1.5s delay applied.",
+      "params": {
+        "max_articles": 3
+      }
+    },
+    {
+      "source_id": "bmvg_ruestungsbericht_pdf",
+      "source_name": "German MoD Armaments Report (Rüstungsbericht) PDF",
+      "country": "Germany",
+      "source_type": "pdf",
+      "base_url": "https://www.bmvg.de",
+      "endpoint_url": "https://www.bmvg.de/de/themen/ruestung/ruestungsbericht",
+      "enabled": true,
+      "rate_limit_seconds": 1.5,
+      "description": "Official German Ministry of Defence Rüstungsbericht PDF report detailing major Bundeswehr procurement programs.",
+      "robots_policy": "Official downloadable PDF from bmvg.de; robots.txt permits access.",
+      "params": {
+        "max_pdfs": 1,
+        "max_records_from_pdf": 3
+      }
+    },
+    {
+      "source_id": "mon_poland_html",
+      "source_name": "Polish Ministry of National Defence (MON)",
+      "country": "Poland",
+      "source_type": "html",
+      "base_url": "https://www.gov.pl",
+      "endpoint_url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci",
+      "enabled": true,
+      "rate_limit_seconds": 1.5,
+      "description": "Official Polish Ministry of National Defence news and procurement announcements.",
+      "robots_policy": "Public government portal; polite 1.5s delay applied.",
+      "params": {
+        "max_articles": 3
+      }
+    },
+    {
+      "source_id": "agencja_uzbrojenia_pl",
+      "source_name": "Poland Armament Agency (Agencja Uzbrojenia)",
+      "country": "Poland",
+      "source_type": "html",
+      "base_url": "https://www.wojsko-polskie.pl",
+      "endpoint_url": "https://www.wojsko-polskie.pl/au/",
+      "enabled": false,
+      "rate_limit_seconds": 2.0,
+      "description": "Polish Armament Agency portal; disabled because site enforces Imperva/Incapsula JS bot challenge.",
+      "robots_policy": "Protected by Incapsula anti-bot gate; NOT bypassed. Poland records collected via EU TED API and gov.pl MON instead.",
+      "params": {}
+    }
+  ]
+}

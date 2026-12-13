@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-13T17:28:37.809030+00:00",
+  "total_records_collected": 29,
+  "valid_records": 29,
+  "records_with_missing_fields": 4,
+  "duplicate_records": 0,
+  "duplicates_removed_during_processing": 0,
+  "duplicates_in_final_dataset": 0,
+  "records_requiring_manual_verification": 10,
+  "issue_breakdown": {
+    "missing_country": 0,
+    "missing_procurement_title": 0,
+    "inconsistent_country_name": 0,
+    "invalid_contract_date": 0,
+    "invalid_announcement_date": 0,
+    "invalid_source_url": 0,
+    "missing_source_reference": 0,
+    "invalid_currency_format": 0,
+    "unverified_contract_value": 3,
+    "duplicate_record": 0
+  },
+  "record_level_issues": [
+    {
+      "record_id": "TED-FRA-372533-2024",
+      "verification_status": "needs_manual_verification",
+      "issues": [
+        "unverified_contract_value"
+      ]
+    },
+    {
+      "record_id": "TED-POL-326472-2024",
+      "verification_status": "needs_manual_verification",
+      "issues": [
+        "unverified_contract_value"
+      ]
+    },
+    {
+      "record_id": "TED-POL-330053-2024",
+      "verification_status": "needs_manual_verification",
+      "issues": [
+        "unverified_contract_value"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "total_count": 282,
+  "results": [
+    {
+      "idweb": "26-105685",
+      "id": "26_105685",
+      "contractfolderid": "d1580f86-1a05-4342-9f22-71c52963c4b2",
+      "objet": "Formation à la licence de pilote d'avion léger LAPL(A) et maintien de compétence au profit du ministère des armées",
+      "filename": "26-105685",
+      "famille": "JOUE",
+      "code_departement": [
+        "52",
+        "64",
+        "40",
+        "33",
+        "47",
+        "32"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-11-01",
+      "datefindiffusion": "2026-11-30",
+      "datelimitereponse": null,
+      "nomacheteur": "Ministère des armées - PFC Ouest",
+      "titulaire": [
+        "Défense Conseil International (DCI)"
+      ],
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "ATTRIBUTION",
+      "sousnature": null,
+      "nature_libelle": "Résultat de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "attribution/standard",
+      "nature_categorise_libelle": "Résultat de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "410",
+        "4"
+      ],
+      "dc": [
+        "410",
+        "4"
+      ],
+      "descripteur_libelle": [
+        "Formation",
+        "Aéronautique"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "10",
+        "6"
+      ],
+      "annonce_lie": [
+        "26-2440",
+        "26-13003"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-105685\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"ATTRIBUTION\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": [{\"IDWEB\": \"26-2440\"}, {\"IDWEB\": \"26-13003\"}]}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des armées - PFC Ouest\", \"TITULAIRES\": {\"DENOMINATION\": \"Défense Conseil International (DCI)\"}, \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-01\", \"DATE_FIN_DIFFUSION\": \"2026-11-30\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"410\", \"LIBELLE\": \"Formation\"}, {\"CODE\": \"4\", \"LIBELLE\": \"Aéronautique\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": [\"52\", \"64\", \"40\", \"33\", \"47\", \"32\"], \"RESUME_OBJET\": \"Formation à la licence de pilote d'avion léger LAPL(A) et maintien de compétence au profit du ministère des armées\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractAwardNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeResult\": {\"cbc:TotalAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"2312383.2\"}, \"efac:LotResult\": [{\"cbc:ID\": \"RES-0001\", \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"clos-nw\"}, \"efac:DecisionReason\": {\"efbc:DecisionReasonCode\": {\"@listName\": \"non-award-justification\", \"#text\": \"chan-need\"}}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"tenders\"}, \"efbc:StatisticsNumeric\": \"2\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}}, {\"cbc:ID\": \"RES-0002\", \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"selec-w\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"tenders\"}, \"efbc:StatisticsNumeric\": \"1\"}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0002\"}}], \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\", \"cbc:RankCode\": \"1\", \"efbc:TenderVariantIndicator\": \"false\", \"cac:LegalMonetaryTotal\": {\"cbc:PayableAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"2312383.2\"}}, \"efac:SubcontractingTerm\": {\"efbc:TermCode\": {\"@listName\": \"applicability\", \"#text\": \"no\"}}, \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0002\"}, \"efac:TenderReference\": {\"cbc:ID\": \"Offre DCI lot 2\"}}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\", \"cbc:AwardDate\": \"2026-09-14+02:00\", \"cbc:IssueDate\": \"2026-10-12+02:00\", \"cac:SignatoryParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"efac:ContractReference\": {\"cbc:ID\": \"2026 006 2026 134\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}}, \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\", \"cbc:Name\": \"Défense Conseil International\", \"efac:Tenderer\": {\"cbc:ID\": \"ORG-0003\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"33\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.marches-publics.gouv.fr\", \"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"PFC Ouest\"}}, \"cac:PostalAddress\": {\"cbc:CityName\": \"Rennes cedex 9\", \"cbc:PostalZone\": \"35998\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH03\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13001540700013\"}, \"cac:Contact\": {\"cbc:Name\": \"Valérie NOUAILHAS\", \"cbc:Telephone\": \"+33 2 23 44 63 26 \", \"cbc:ElectronicMail\": \"valerie.bouvret@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"http://www.ta-rennes.juradm.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Rennes\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"3 contour de la Motte\", \"cbc:CityName\": \"Rennes\", \"cbc:PostalZone\": \"35000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH03\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17350005900014\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 2 23 21 28 28\", \"cbc:Telefax\": \"+33 2 99 63 56 84\", \"cbc:ElectronicMail\": \"greffe.ta-rennes@juradm.fr\"}}}, {\"efac:Company\": {\"efbc:CompanySizeCode\": {\"@listName\": \"economic-operator-size\", \"#text\": \"large\"}, \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0003\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Défense Conseil International (DCI)\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"27-29 rue Leblanc \", \"cbc:CityName\": \"Paris 15\", \"cbc:PostalZone\": \"75015\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"72203117600166\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 1 44 95 27 31\", \"cbc:ElectronicMail\": \"contact@groupedci.com\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"ce064a0a-97c9-4bba-9add-c05edf1df3ab\"}, \"cbc:ContractFolderID\": \"d1580f86-1a05-4342-9f22-71c52963c4b2\", \"cbc:IssueDate\": \"2026-10-30+01:00\", \"cbc:IssueTime\": \"10:32:28.000+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"result\", \"#text\": \"can-social\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}]}, \"cac:TenderingProcess\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"MAPA services spécifiques (formation)\"}, \"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:NoticeDocumentReference\": {\"cbc:ID\": \"90431-2026\"}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"DAF_2025_001049\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"FORMATION ET MAINTIEN EN COMPETENCE PILOTAGE LAPL\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Formation à la licence de pilote d’avion léger LAPL(A) et maintien de compétence au profit du ministère des armées (61ème régiment d'artillerie de Chaumont-Semoutiers)\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"2555298\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80412000\"}}, \"cac:RealizedLocation\": [{\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRF24\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRI15\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRI13\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRI12\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRI14\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRJ24\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}]}, \"cac:ProcurementProjectLot\": [{\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"poi-exa\"}, \"efbc:ParameterNumeric\": \"70\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Critère technique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Se référer au règlement de consultation\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"poi-exa\"}, \"efbc:ParameterNumeric\": \"30\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Critère prix\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Se référer au règlement de consultation\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Articles L.551-1 et suivants du code de justice administrative\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}}, \"cac:TenderingProcess\": {\"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Formation LAPL(A) théorique et pratique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Formation théorique et pratique en vue de la délivrance de la licence de pilote d'avion léger LAPL(A)\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1373018\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80412000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRI15\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}}}, {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0002\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"poi-exa\"}, \"efbc:ParameterNumeric\": \"70\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Critère prix\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Se référer au règlement de la consultation\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"poi-exa\"}, \"efbc:ParameterNumeric\": \"30\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Critère technique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Se référer au réglement de la consultation\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Articles L.551-1 et suivants du code de justice administrative\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}}, \"cac:TenderingProcess\": {\"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Maintien en compétence\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Maintien en compétence des personnels détenteurs de la licence LAPL(A) sur le site du 61ème RA\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1182280\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80412000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRF24\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}}}], \"cac:TenderResult\": {\"cbc:AwardDate\": \"2000-01-01+01:00\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105685"
+    },
+    {
+      "idweb": "26-103549",
+      "id": "26_103549",
+      "contractfolderid": "b694e16a-34e5-4bb7-a83c-3c96f822ad46",
+      "objet": "Acquisition, installation et mise en ordre de marche d'une machine dinspection optique automatique 3D et prestations connexes",
+      "filename": "26-103549",
+      "famille": "JOUE",
+      "code_departement": [
+        "75"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-10-25",
+      "datefindiffusion": "2026-11-26",
+      "datelimitereponse": "2026-11-26T16:00:00+00:00",
+      "nomacheteur": "Ministère des Armées et des Anciens combattants",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "194"
+      ],
+      "dc": [
+        "194"
+      ],
+      "descripteur_libelle": [
+        "Machines-outils"
+      ],
+      "type_marche": [
+        "FOURNITURES"
+      ],
+      "type_marche_facette": [
+        "Fournitures"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-103549\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées et des Anciens combattants \", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-10-25\", \"DATE_LIMITE_REPONSE\": \"2026-11-26T16:00:00.000+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-11-26\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"194\", \"LIBELLE\": \"Machines-outils\"}}, \"NATURE_MARCHE\": {\"FOURNITURES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"75\", \"RESUME_OBJET\": \"Acquisition, installation et mise en ordre de marche d'une machine dinspection optique automatique 3D et prestations connexes\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Ministère des Armées et des Anciens combattants\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"Case n° 51 - AP205\", \"cbc:AdditionalStreetName\": \"1 place Joffre\", \"cbc:CityName\": \"Paris SP 07\", \"cbc:PostalZone\": \"75700\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"15300003900054\"}, \"cac:Contact\": {\"cbc:Name\": \"Laurent Champereux\", \"cbc:Telephone\": \"01-58-39-82-28\", \"cbc:ElectronicMail\": \"secteur.achats39@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Paris\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"7 rue de Jouy\", \"cbc:CityName\": \"Paris Cedex 04\", \"cbc:PostalZone\": \"75181\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17750005500013\"}, \"cac:Contact\": {\"cbc:Telephone\": \"01 44 59 44 00\", \"cbc:ElectronicMail\": \"greffe.ta-paris@justice.gouv.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"a3e94cfe-faa1-4320-9d2c-6a17855136bb\"}, \"cbc:ContractFolderID\": \"b694e16a-34e5-4bb7-a83c-3c96f822ad46\", \"cbc:IssueDate\": \"2026-10-23+02:00\", \"cbc:IssueTime\": \"16:04:48.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0104\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation et mise en ordre de marche d'une machine d'inspection optique automatique 3D et prestations connexes\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation et mise en ordre de marche d'une machine d’inspection optique automatique 3D et prestations connexes\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cac:ProcurementAdditionalType\": {\"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38540000\"}}, \"cac:AdditionalCommodityClassification\": [{\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"34913000\"}}, {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"50530000\"}}], \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"25M0104\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3091837?orgAcronyme=g7h\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"55\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Prix\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix des prestations sur la base d'un détail quantitatif estimatif\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"35\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valorisation des spécifications techniques souhaitées\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"10\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur environnementale\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur environnementale sur la base du mémoire technique\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"1. Référé précontractuel, pouvant être introduit à partir du début de la procédure de passation jusquà la signature du contrat (art. L. 551-1 à L. 551-12 et R. 551-1 à R. 551-6 du Code de justice administrative) ; 2. Référé contractuel, pouvant être introduit après la signature du contrat : o soit au plus tard le trente et unième jour suivant la publication au Journal officiel de lUnion européenne dun avis dattribution du contrat ou suivant la notification de la signature du contrat pour les marchés fondés sur un accord-cadre ou un système dacquisition dynamique ; o soit jusquà lexpiration dun délai de six mois à compter du lendemain du jour de la signature du contrat en labsence de publication de lavis ou de la notification susmentionnés (art. L. 551-13 à L. 551-23 et R. 551-7 et R. 551-10 du Code de justice administrative) ; 3. Recours de pleine juridiction en contestation de la validité du contrat, pouvant être introduit dans un délai de deux mois à compter de laccomplissement des mesures de publicité appropriées (Conseil dÉtat, 4 avril 2014, Département de Tarn-et-Garonne, n° 358994) ; 4. Référé-suspension, afin de demander la suspension dune décision administrative détachable de lexécution ou de la passation du contrat selon les conditions des articles L. 521-1 et R. 522-1 du Code de justice administrative ; 5. Recours pour excès de pouvoir formé contre une décision, dans le délai de deux mois à partir de la notification ou de la publication de la décision attaquée (art. R. 421-1 et suivants du Code de justice administrative).\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-11-26+01:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"0\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0104\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation et mise en ordre de marche d'une machine d’inspection optique automatique 3D et prestations connexes\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation et mise en ordre de marche d'une machine d’inspection optique automatique 3D et prestations connexes\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:ProcurementAdditionalType\": {\"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1000000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38540000\"}}, \"cac:AdditionalCommodityClassification\": [{\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"34913000\"}}, {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"50530000\"}}], \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"48\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-103549"
+    },
+    {
+      "idweb": "26-80179",
+      "id": "26_80179",
+      "contractfolderid": "2f9ba602-d367-4012-8d62-f4a7ddbfbf9f",
+      "objet": "AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination",
+      "filename": "26-80179",
+      "famille": "JOUE",
+      "code_departement": [
+        "21",
+        "25",
+        "90",
+        "39",
+        "39"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-08-14",
+      "datefindiffusion": "2026-09-12",
+      "datelimitereponse": null,
+      "nomacheteur": "Ministère des Armées et des anciens combattants",
+      "titulaire": [
+        "SID NE"
+      ],
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "ATTRIBUTION",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Résultat de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "attribution/standard",
+      "nature_categorise_libelle": "Résultat de marché/",
+      "criteres": [
+        "sociaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "455"
+      ],
+      "dc": [
+        "455"
+      ],
+      "descripteur_libelle": [
+        "Ingénierie"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "10",
+        "6"
+      ],
+      "annonce_lie": [
+        "26-29168"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-80179\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"ATTRIBUTION\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-29168\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées et des anciens combattants\", \"TITULAIRES\": {\"DENOMINATION\": \"SID NE\"}, \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-08-14\", \"DATE_FIN_DIFFUSION\": \"2026-09-12\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"455\", \"LIBELLE\": \"Ingénierie\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\"}, \"DEP_PUBLICATION\": [\"21\", \"25\", \"90\", \"39\", \"39\"], \"RESUME_OBJET\": \"AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractAwardNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeResult\": {\"cbc:TotalAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"75390\"}, \"efac:LotResult\": {\"cbc:ID\": \"RES-0001\", \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"selec-w\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"tenders\"}, \"efbc:StatisticsNumeric\": \"7\"}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\", \"cbc:RankCode\": \"1\", \"efbc:TenderRankedIndicator\": \"false\", \"efbc:TenderVariantIndicator\": \"false\", \"cac:LegalMonetaryTotal\": {\"cbc:PayableAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"75392\"}}, \"efac:SubcontractingTerm\": {\"efbc:TermCode\": {\"@listName\": \"applicability\", \"#text\": \"no\"}}, \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}, \"efac:TenderReference\": {\"cbc:ID\": \"DAF_2025_001712\"}}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\", \"cbc:AwardDate\": \"2026-06-11+02:00\", \"cbc:IssueDate\": \"2026-08-12+02:00\", \"efac:ContractReference\": {\"cbc:ID\": \"DAF_2025_001712\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}}, \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\", \"efac:Tenderer\": {\"cbc:ID\": \"ORG-0001\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"29\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"efbc:CompanySizeCode\": {\"@listName\": \"economic-operator-size\", \"#text\": \"medium\"}, \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SID NE\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"1 rue du Maréchal Lyautey\", \"cbc:Department\": \"MOSELLE\", \"cbc:CityName\": \"METZ\", \"cbc:PostalZone\": \"57000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRF33\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200373\"}, \"cac:Contact\": {\"cbc:Name\": \"Mélanie NICOD\", \"cbc:Telephone\": \"0381872304\", \"cbc:ElectronicMail\": \"melanie.tisserand@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SID NE\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"MOSELLE\", \"cbc:CityName\": \"METZ\", \"cbc:PostalZone\": \"57000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRF33\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200373\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 3 81 87 20 82\", \"cbc:ElectronicMail\": \"jose.paes@intradef.gouv.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"be676c7e-8691-4b58-9ef0-6b7f0a869ff4\"}, \"cbc:ContractFolderID\": \"2f9ba602-d367-4012-8d62-f4a7ddbfbf9f\", \"cbc:IssueDate\": \"2026-08-12+02:00\", \"cbc:IssueTime\": \"17:58:45.000+02:00\", \"cbc:VersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"01\"}, \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"result\", \"#text\": \"can-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"ra\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}]}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:NoticeDocumentReference\": {\"cbc:ID\": \"196899-2026\"}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"DAF_2025_001712\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"DAF_2025_001712-AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"DAF_2025_001712-AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"71300000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRC11\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"Prix et valeur technique par moyenne de temps consacrées sur les phases réalisation\"}, \"cac:SubordinateAwardingCriterion\": {\"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SETEC OPENCY - 97-101Bd Vivier Merles 69329 LYON CEDEX 03\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix : 70 points - valeur technique : 30 points\"}}}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de DIJON - 22 rue d'Assas - BP61616 - 21016 DIJON\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}}, \"cac:TenderingProcess\": {\"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"DAF_2025_001712-AUXONNE (21) – Quartier BONAPARTE – 511RT – Réhabilitation du Bâtiment 016 – Mission d’Ordonnancement Pilotage et Coordination\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"71300000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:StreetName\": \"AUXONNE (21) – Quartier BONAPARTE – 511RT\", \"cbc:CityName\": \"AUXONNE\", \"cbc:PostalZone\": \"21130\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRC11\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"23\"}}}}, \"cac:TenderResult\": {\"cbc:AwardDate\": \"2000-01-01+01:00\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-80179"
+    },
+    {
+      "idweb": "26-77739",
+      "id": "26_77739",
+      "contractfolderid": "e9bf3c99-35c9-4c89-bc46-13f557bc043d",
+      "objet": "Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique",
+      "filename": "26-77739",
+      "famille": "JOUE",
+      "code_departement": [
+        "75",
+        "93",
+        "92",
+        "91",
+        "78",
+        "95",
+        "94"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-08-05",
+      "datefindiffusion": "2026-09-21",
+      "datelimitereponse": "2026-09-21T16:30:00+00:00",
+      "nomacheteur": "MINISTERE DES ARMEES ET DES ANCIENS COMBATTANTS",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "188"
+      ],
+      "dc": [
+        "188"
+      ],
+      "descripteur_libelle": [
+        "Laboratoire (matériel)"
+      ],
+      "type_marche": [
+        "FOURNITURES"
+      ],
+      "type_marche_facette": [
+        "Fournitures"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": [
+        "26-68294"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-77739\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-68294\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"MINISTERE DES ARMEES ET DES ANCIENS COMBATTANTS\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-08-05\", \"DATE_LIMITE_REPONSE\": \"2026-09-21T16:30:00.000+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-09-21\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"188\", \"LIBELLE\": \"Laboratoire (matériel)\"}}, \"NATURE_MARCHE\": {\"FOURNITURES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\"}, \"DEP_PUBLICATION\": [\"75\", \"93\", \"92\", \"91\", \"78\", \"95\", \"94\"], \"RESUME_OBJET\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:Changes\": {\"efbc:ChangedNoticeIdentifier\": \"eff53755-5cc2-47da-bd4f-95712799952c-01\", \"efac:ChangeReason\": {\"cbc:ReasonCode\": {\"@listName\": \"change-corrig-justification\", \"#text\": \"update-add\"}, \"efbc:ReasonDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Report de la date limite de remise des offres au 21/09/2026 au lieu du 20/08/2026\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Ministère des Armées et des Anciens Combattants\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"Case n° 51 - AP205\", \"cbc:AdditionalStreetName\": \"1, place Joffre\", \"cbc:CityName\": \"PARIS SP07\", \"cbc:PostalZone\": \"75700\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"15300003900054\"}, \"cac:Contact\": {\"cbc:Name\": \"Laurent Champereux\", \"cbc:Telephone\": \"0187029390\", \"cbc:ElectronicMail\": \"secteur.achats26@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Paris\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"7, rue de Jouy\", \"cbc:CityName\": \"PARIS Cedex 04\", \"cbc:PostalZone\": \"75181\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17750005500013\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0144594400\", \"cbc:ElectronicMail\": \"greffe.ta-paris@justice.gouv.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eac112fc-f143-4658-86e0-5282694788a1\"}, \"cbc:ContractFolderID\": \"e9bf3c99-35c9-4c89-bc46-13f557bc043d\", \"cbc:IssueDate\": \"2026-08-04+02:00\", \"cbc:IssueTime\": \"11:22:59.000+02:00\", \"cbc:VersionID\": \"02\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0018\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38510000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"France\"}, \"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"25M0018\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"false\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"70\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"30\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Prix\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les précisions concernant les voies et les délais de recours sont indiquées à l'article 11.1 du règlement de la consultation\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-09-21+02:00\", \"cbc:EndTime\": \"16:30:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0018\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"La durée du marché est égale au délai global d'exécution du marché, hors opérations de vérification.\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38510000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"93\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DescriptionCode\": {\"@listName\": \"timeperiod\", \"#text\": \"UNKNOWN\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-77739"
+    },
+    {
+      "idweb": "26-68294",
+      "id": "26_68294",
+      "contractfolderid": "e9bf3c99-35c9-4c89-bc46-13f557bc043d",
+      "objet": "Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique",
+      "filename": "26-68294",
+      "famille": "JOUE",
+      "code_departement": [
+        "75",
+        "93",
+        "92",
+        "91",
+        "78",
+        "95",
+        "94"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-07-10",
+      "datefindiffusion": "2026-08-20",
+      "datelimitereponse": "2026-08-20T16:30:00+00:00",
+      "nomacheteur": "MINISTERE DES ARMEES ET DES ANCIENS COMBATTANTS",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "188"
+      ],
+      "dc": [
+        "188"
+      ],
+      "descripteur_libelle": [
+        "Laboratoire (matériel)"
+      ],
+      "type_marche": [
+        "FOURNITURES"
+      ],
+      "type_marche_facette": [
+        "Fournitures"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-68294\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"MINISTERE DES ARMEES ET DES ANCIENS COMBATTANTS\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-07-10\", \"DATE_LIMITE_REPONSE\": \"2026-08-20T16:30:00.000+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-08-20\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"188\", \"LIBELLE\": \"Laboratoire (matériel)\"}}, \"NATURE_MARCHE\": {\"FOURNITURES\": \"\"}, \"DEP_PUBLICATION\": [\"75\", \"93\", \"92\", \"91\", \"78\", \"95\", \"94\"], \"RESUME_OBJET\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Ministère des Armées et des Anciens Combattants\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"Case n° 51 - AP205\", \"cbc:AdditionalStreetName\": \"1, place Joffre\", \"cbc:CityName\": \"PARIS SP07\", \"cbc:PostalZone\": \"75700\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"15300003900054\"}, \"cac:Contact\": {\"cbc:Name\": \"Laurent Champereux\", \"cbc:Telephone\": \"0187029390\", \"cbc:ElectronicMail\": \"secteur.achats26@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Paris\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"7, rue de Jouy\", \"cbc:CityName\": \"PARIS Cedex 04\", \"cbc:PostalZone\": \"75181\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17750005500013\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0144594400\", \"cbc:ElectronicMail\": \"greffe.ta-paris@justice.gouv.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eff53755-5cc2-47da-bd4f-95712799952c\"}, \"cbc:ContractFolderID\": \"e9bf3c99-35c9-4c89-bc46-13f557bc043d\", \"cbc:IssueDate\": \"2026-07-08+02:00\", \"cbc:IssueTime\": \"17:08:30.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0018\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38510000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"93\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"25M0018\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"false\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"70\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"30\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Prix\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les précisions concernant les voies et les délais de recours sont indiquées à l'article 11.1 du règlement de la consultation\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-20+02:00\", \"cbc:EndTime\": \"16:30:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"25M0018\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition, installation, paramétrage, prise en main et mise en ordre de marche d'un microscope optique\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"La durée du marché est égale au délai global d'exécution du marché, hors opérations de vérification.\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"38510000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"93\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR106\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DescriptionCode\": {\"@listName\": \"timeperiod\", \"#text\": \"UNKNOWN\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-68294"
+    },
+    {
+      "idweb": "26-67975",
+      "id": "26_67975",
+      "contractfolderid": "a9e98bc8-99ab-42bb-80f0-5ca69748ff9f",
+      "objet": "ISTRES (13) - BA 125 - Construction d'un stand de tir fermé de 50 mètres",
+      "filename": "26-67975",
+      "famille": "JOUE",
+      "code_departement": [
+        "13"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-07-09",
+      "datefindiffusion": "2026-08-27",
+      "datelimitereponse": "2026-08-12T16:00:00+00:00",
+      "nomacheteur": "Ministère des Armées et des Anciens Combattants",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "33"
+      ],
+      "dc": [
+        "33"
+      ],
+      "descripteur_libelle": [
+        "Bâtiment"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-67975\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées et des Anciens Combattants\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-07-09\", \"DATE_LIMITE_REPONSE\": \"2026-08-12T16:00:00.000+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-08-27\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"33\", \"LIBELLE\": \"Bâtiment\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"13\", \"RESUME_OBJET\": \"ISTRES (13) - BA 125 - Construction d'un stand de tir fermé de 50 mètres\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AcquiringCPBIndicator\": \"false\", \"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SID Sud-Est\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"Rhône\", \"cbc:CityName\": \"Lyon\", \"cbc:PostalZone\": \"69347\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRK26\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200274\"}, \"cac:Contact\": {\"cbc:Name\": \"Roselyne DE CROZALS\", \"cbc:Telephone\": \"(+33)437273135\", \"cbc:ElectronicMail\": \"roselyne.de-crozals@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.tribunal.com\", \"cbc:EndpointID\": \"https://www.tribunal.com\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal de Marseille\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"13000\", \"cbc:CityName\": \"marseille\", \"cbc:PostalZone\": \"13000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRL04\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200274\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"9a1e846a-e630-47bc-bd83-191ee1806bae\"}, \"cbc:ContractFolderID\": \"a9e98bc8-99ab-42bb-80f0-5ca69748ff9f\", \"cbc:IssueDate\": \"2026-07-08+02:00\", \"cbc:IssueTime\": \"11:01:00.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}, \"cac:LotDistribution\": {\"cbc:MaximumLotsAwardedNumeric\": \"3\", \"cbc:MaximumLotsSubmittedNumeric\": \"3\"}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"DAF_2025_001269\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Istres (13) - BASE AERIENNE 125 Construction d'un stand de tir fermé 50m. Type B6\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Istres (13) - BASE AERIENNE 125 Construction d'un stand de tir fermé 50m. Type B6\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"5500000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45216200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:StreetName\": \"EPMU PROVENCE\", \"cbc:CityName\": \"ISTRES\", \"cbc:PostalZone\": \"13140\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRL04\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": [{\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"DAF_2025_0001269\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": [{\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}, {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}]}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://marches-publics.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"allowed\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-12+02:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"Lot n°1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"VRD - Génie civil - Second oeuvre\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Dépollution - Démolition - Gros oeuvre - VRD - Couverture - Etanchéité - Végétalisation - Métallerie - Menuiseries extérieures - Isolation - Bardage - Second oeuvre\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"4000000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45222000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"ISTRES\", \"cbc:PostalZone\": \"13800\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRL04\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"18\"}}}}, {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0002\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"DAF_2025_0001269\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://marches-publics.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"allowed\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-12+02:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"Lot n°2\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Electricité\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Electricité CFO/CFA - Incendie\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"740000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45311200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"ISTRES\", \"cbc:PostalZone\": \"13800\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRL04\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"18\"}}}}, {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0003\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"https://www.marches-publics.com\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.com\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": [{\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}, {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}]}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://marches-publics.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"ORG-0001\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"true\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-12+02:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"Lot n°3\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"CVC - PLOMBERIE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Climatisation - Traitement de l'air - Ventilation - Chauffage - Plomberie sanitaire\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"660000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45330000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"ISTRES\", \"cbc:PostalZone\": \"13800\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRL04\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"18\"}}}}]}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-67975"
+    },
+    {
+      "idweb": "26-64993",
+      "id": "26_64993",
+      "contractfolderid": "a39accce-7d7b-4dfd-b327-586b9059ea55",
+      "objet": "Acquisition de prestations de formation de conduite spécialisée automobile et moto",
+      "filename": "26-64993",
+      "famille": "JOUE",
+      "code_departement": [
+        "75",
+        "93",
+        "78",
+        "92",
+        "94",
+        "95",
+        "77",
+        "91"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-07-02",
+      "datefindiffusion": "2026-08-05",
+      "datelimitereponse": "2026-08-04T16:30:00+00:00",
+      "nomacheteur": "Ministère des Armées et des Anciens combattants Case n° 51",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "410"
+      ],
+      "dc": [
+        "410"
+      ],
+      "descripteur_libelle": [
+        "Formation"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-64993\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées et des Anciens combattants Case n° 51\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-07-02\", \"DATE_LIMITE_REPONSE\": \"2026-08-04T16:30:00.000+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-08-05\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"410\", \"LIBELLE\": \"Formation\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": [\"75\", \"93\", \"78\", \"92\", \"94\", \"95\", \"77\", \"91\"], \"RESUME_OBJET\": \"Acquisition de prestations de formation de conduite spécialisée automobile et moto\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Ministère des Armées et des Anciens combattants Case n° 51\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"Case n° 51 - AP205\", \"cbc:AdditionalStreetName\": \"1, place Joffre\", \"cbc:Department\": \"AP 205\", \"cbc:CityName\": \"Paris SP07\", \"cbc:PostalZone\": \"75700\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"15300003900054\"}, \"cac:Contact\": {\"cbc:Name\": \"Laurent Champereux\", \"cbc:Telephone\": \"01-58-39-82-67\", \"cbc:ElectronicMail\": \"secteur.achats21@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Paris\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"7, rue de Jouy\", \"cbc:CityName\": \"Paris Cedex 04\", \"cbc:PostalZone\": \"75181\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17750005500013\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0144594400\", \"cbc:Telefax\": \"0144594646\", \"cbc:ElectronicMail\": \"greffe.ta-paris@justice.gouv.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"d8a6b50d-ee4d-453b-9786-d608a2297e1c\"}, \"cbc:ContractFolderID\": \"a39accce-7d7b-4dfd-b327-586b9059ea55\", \"cbc:IssueDate\": \"2026-07-01+02:00\", \"cbc:IssueTime\": \"10:09:27.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:ServiceProviderParty\": {\"cbc:ServiceTypeCode\": {\"@listName\": \"organisation-role\", \"#text\": \"serv-prov\"}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}, \"cac:LotDistribution\": {\"cbc:MaximumLotsAwardedNumeric\": \"2\", \"cbc:MaximumLotsSubmittedNumeric\": \"2\"}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"24M0058\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition de prestations de formation de conduite spécialisée automobile et moto\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition de prestations de formation de conduite spécialisée automobile et moto\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80530000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": [{\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"24M0058\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": [{\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}, {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}]}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"false\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"60\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix remisé TTC de la formation automobile (coef. 70) / Prix remisé TTC de la formation moto (coef. 30)\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"40\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique (sur la base du mémoire technique)\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"120\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les précisions concernant les voies et les délais de recours sont indiquées à l'article 4.5.1 du règlement de la consultation.\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-04+02:00\", \"cbc:EndTime\": \"16:30:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"0\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Formations de perfectionnement à la conduite professionnelle automobile et moto à Paris ou en région parisienne\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Formations de perfectionnement à la conduite professionnelle automobile et moto à Paris ou en région parisienne\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Les montants minimum et maximum du lot n° 1 sur la durée totale du marché sont les suivants : montant minimum sur 48 mois : 54 000 € TTC / montant maximum sur 48 mois : 300 000 € TTC.\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80530000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Paris ou en région parisienne\"}, \"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"48\"}}}}, {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0002\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"24M0058\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"false\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"60\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Prix remisé TTC des formations automobiles\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"40\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Valeur technique (sur la base du mémoire technique)\"}}]}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"120\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les précisions concernant les voies et les délais de recours sont indiquées à l'article 4.5.1 du règlement de la consultation.\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-08-04+02:00\", \"cbc:EndTime\": \"16:30:00.000+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"0\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Formations de perfectionnement à la conduite professionnelle automobile défensive/évasive en France métropolitaine\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Formations de perfectionnement à la conduite professionnelle automobile défensive/évasive en France métropolitaine\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Les montants minimum et maximum du lot n° 2 sur la durée totale du marché sont les suivants : montant minimum sur 48 mois : 54 000 € TTC / montant maximum sur 48 mois : 432 000 € TTC.\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80530000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"France métropolitaine\"}, \"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"48\"}}}}]}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-64993"
+    },
+    {
+      "idweb": "26-65265",
+      "id": "26_65265",
+      "contractfolderid": null,
+      "objet": "Mise à niveau du poste Haute tension",
+      "filename": "26-65265",
+      "famille": "FNS",
+      "code_departement": [
+        "33"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-07-01",
+      "datefindiffusion": "2026-09-15",
+      "datelimitereponse": "2026-09-15T16:00:00+00:00",
+      "nomacheteur": "Ministère des armées et des anciens combattants",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "253"
+      ],
+      "dc": [
+        "253"
+      ],
+      "descripteur_libelle": [
+        "Ouvrage d'infrastructure"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-65265\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des armées et des anciens combattants\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-07-01\", \"DATE_LIMITE_REPONSE\": \"2026-09-15T16:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-09-15\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"253\", \"LIBELLE\": \"Ouvrage d'infrastructure\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"33\", \"RESUME_OBJET\": \"Mise à niveau du poste Haute tension\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SID Sud-Ouest\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13000190200027\", \"ville\": \"BORDEAUX\", \"cp\": \"33068\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3020989?orgAcronyme=g7h\", \"identifiantInterne\": \"DAF2026_000696\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"LORENZO-MAYSONNAVE\", \"adresseMailContact\": \"anastasia1.lorenzo-maysonnave@intradef.gouv.fr\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Se référer au règlement de consultation \", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-09-15T16:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"natureMarche\": {\"intitule\": \"Mise à niveau du poste haute tension \", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45315400\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"lieuExecution\": \"33127\", \"dureeMois\": \"13\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurBasse\": \"1\", \"valeurHaute\": \"100000000000000000000\"}}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"oui\": {\"visiteDetail\": \"Se référer au règlement de consultation \"}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-65265"
+    },
+    {
+      "idweb": "26-56418",
+      "id": "26_56418",
+      "contractfolderid": null,
+      "objet": "BALMA (31) - DGA-TA - Bât 3 - Réhabilitation de la zone canon à impacts",
+      "filename": "26-56418",
+      "famille": "FNS",
+      "code_departement": [
+        "31"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-06-08",
+      "datefindiffusion": "2026-11-02",
+      "datelimitereponse": "2026-07-21T12:00:00+00:00",
+      "nomacheteur": "Ministère des Armées - SID-SE",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "87",
+        "33"
+      ],
+      "dc": [
+        "87",
+        "33"
+      ],
+      "descripteur_libelle": [
+        "Démolition",
+        "Bâtiment"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-56418\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées - SID-SE\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-08\", \"DATE_LIMITE_REPONSE\": \"2026-07-21T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-11-02\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"87\", \"LIBELLE\": \"Démolition\"}, {\"CODE\": \"33\", \"LIBELLE\": \"Bâtiment\"}]}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"31\", \"RESUME_OBJET\": \"BALMA (31) - DGA-TA - Bât 3 - Réhabilitation de la zone canon à impacts\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SID Sud-Est\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13000190200274\", \"ville\": \"Lyon\", \"cp\": \"69007\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3010234?orgAcronyme=g7h\", \"identifiantInterne\": \"DAF_2026_000867\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Manon DE ALMEIDA\", \"adresseMailContact\": \"manon.vivier@intradef.gouv.fr\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Les candidatures seront analysées et sélectionnées en fonction des garanties et capacités techniques, professionnelles et financières conformément aux indications figurant dans le Règlement de Consultation (RC).\", \"capaciteEcoFin\": \"Les candidatures seront analysées et sélectionnées en fonction des garanties et capacités techniques, professionnelles et financières conformément aux indications figurant dans le Règlement de Consultation (RC).\", \"capaciteTech\": \"Les candidatures seront analysées et sélectionnées en fonction des garanties et capacités techniques, professionnelles et financières conformément aux indications figurant dans le Règlement de Consultation (RC).\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-07-21T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"criteresAttrib\": \"Offre économiquement la plus avantageuse appréciée en fonction : Des critères énoncés dans le cahier des charges (règlement de la consultation, lettre d'invitation ou document descriptif)\"}, \"natureMarche\": {\"intitule\": \"BALMA (31) - DGA-TA - Bât 3 - Réhabilitation de la zone canon à impacts (SID-SE 26 052 et 053 - COSI 453899)\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"description\": \"Les travaux à réaliser concernent la démolition des deux bâtiments existants et du mur d’impact en béton. La construction d’un bâtiment technique incluant les locaux annexes, pour abriter l’essai « canon à impacts ».\", \"lieuExecution\": \"BALMA (31) - DGA-TA\", \"dureeMois\": \"14\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"valeur\": \"1510000\"}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"lots\": {\"lot\": [{\"description\": \"SID-SE 26 052 - LOT 1 - Gros œuvre étendu\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"estimationValeur\": {\"@devise\": \"EUR\", \"valeur\": \"975000\"}, \"lieuExecutionLivraison\": \"BALMA (31) - DGA-TA\"}, {\"description\": \"SID-SE 26 053 - LOT 2 - Second œuvre étendu\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"estimationValeur\": {\"@devise\": \"EUR\", \"valeur\": \"301667\"}, \"lieuExecutionLivraison\": \"BALMA (31) - DGA-TA\"}]}, \"informComplementaire\": {\"oui\": {\"visiteDetail\": \"Les modalités relatives à la visite sont détaillées dans le Règlement de la Consultation.\"}, \"autresInformComplementaire\": \"L’acheteur se réserve la possibilité de conclure des marchés de prestations similaires sans publicité ni mise en concurrence dans les conditions prévues à l’article R.2122-7 du code de la commande publique.   Les opérateurs économiques peuvent se présenter sous forme d’entreprise individuelle ou de groupement conjoint ou solidaire. En application de l’article R.2142-22 du Code de la commande publique, l’acheteur impose que le mandataire du groupement conjoint soit solidaire, pour l’exécution du présent marché, de chacun des membres du groupement pour ses obligations contractuelles.  Le règlement des dépenses se fait par mandat administratif suivi d'un virement. Le délai global de paiement ne peut excéder trente jours conformément aux dispositions des articles L.2191-10 et R.2192-10 du Code de la commande publique.  Financement du marché par les ressources propres du pouvoir adjudicateur.   Le marché s’exécute dans des lieux où des mesures de sécurité s’appliquent au sens de l’article 5.3 du CCAG/Travaux.   La visite du site sera obligatoire sous peine de rejet de l’offre.  Les candidatures seront analysées et sélectionnées en fonction des garanties et capacités techniques, professionnelles et financières. Le marché comprend un engagement d'insertion dans les conditions fixées par le règlement de la consultation.   Sauf renoncement du titulaire, le versement de l’avance prévue dans les cas et selon les modalités fixées au dossier de consultation.   Chaque paiement fait l'objet d'une retenue de garantie dans les conditions prévues au dossier de consultation. La retenue de garantie peut être remplacée, au gré du titulaire, par une garantie à première demande. La caution personnelle et solidaire est refusée. L’acheteur se réserve la possibilité de négocier avec les candidats, dans les conditions prévues par le règlement de la consultation. \"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-56418"
+    },
+    {
+      "idweb": "26-55675",
+      "id": "26_55675",
+      "contractfolderid": "c3a4f36b-35a5-490f-91c2-8088a48fd8f1",
+      "objet": "Organisation et Animation des prestations collectives et individuelles d’accompagnement des ayants-droit de la Mission de Reconversion des Officiers de DM ayant un projet de transition professionnelle",
+      "filename": "26-55675",
+      "famille": "JOUE",
+      "code_departement": [
+        "94"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-06-07",
+      "datefindiffusion": "2026-07-10",
+      "datelimitereponse": null,
+      "nomacheteur": "Ministère des Armées et des anciens combattants/SGA/DRH-MD/Défense mobilité",
+      "titulaire": [
+        "ASSOCIATION DES PROFESSIONNELS NAVIGANTS DE L’AVIATION (APNA)"
+      ],
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "ATTRIBUTION",
+      "sousnature": null,
+      "nature_libelle": "Résultat de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "attribution/standard",
+      "nature_categorise_libelle": "Résultat de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "410"
+      ],
+      "dc": [
+        "410"
+      ],
+      "descripteur_libelle": [
+        "Formation"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "10",
+        "6"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-55675\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"ATTRIBUTION\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des Armées et des anciens combattants/SGA/DRH-MD/Défense mobilité\", \"TITULAIRES\": {\"DENOMINATION\": \"ASSOCIATION DES PROFESSIONNELS NAVIGANTS DE L’AVIATION (APNA)\"}, \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-07\", \"DATE_FIN_DIFFUSION\": \"2026-07-10\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"410\", \"LIBELLE\": \"Formation\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"94\", \"RESUME_OBJET\": \"Organisation et Animation des prestations collectives et individuelles d’accompagnement des ayants-droit de la Mission de Reconversion des Officiers de DM ayant un projet de transition professionnelle\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractAwardNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeResult\": {\"efbc:OverallMaximumFrameworkContractsAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"446166.67\"}, \"efac:LotResult\": [{\"cbc:ID\": \"RES-0001\", \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"selec-w\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}, \"efac:FrameworkAgreementValues\": {\"cbc:MaximumValueAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"312000\"}}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"t-esubm\"}, \"efbc:StatisticsNumeric\": \"6\"}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}}, {\"cbc:ID\": \"RES-0002\", \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"selec-w\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0002\"}, \"efac:FrameworkAgreementValues\": {\"cbc:MaximumValueAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"134166\"}}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"t-esubm\"}, \"efbc:StatisticsNumeric\": \"6\"}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0002\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0002\"}}], \"efac:LotTender\": [{\"cbc:ID\": \"TEN-0001\", \"cbc:RankCode\": \"1\", \"efbc:TenderRankedIndicator\": \"true\", \"efbc:TenderVariantIndicator\": \"false\", \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}, \"efac:TenderReference\": {\"cbc:ID\": \"LOT-0001\"}}, {\"cbc:ID\": \"TEN-0002\", \"cbc:RankCode\": \"1\", \"efbc:TenderRankedIndicator\": \"true\", \"efbc:TenderVariantIndicator\": \"false\", \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0002\"}, \"efac:TenderReference\": {\"cbc:ID\": \"CON-0002\"}}], \"efac:SettledContract\": [{\"cbc:ID\": \"CON-0001\", \"cbc:AwardDate\": \"2026-03-30+02:00\", \"cbc:IssueDate\": \"2026-05-19+02:00\", \"cbc:Title\": {\"@languageID\": \"FRA\", \"#text\": \"Lot n° 1 Objectif pilote\"}, \"efbc:ContractFrameworkIndicator\": \"false\", \"cac:SignatoryParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"efac:ContractReference\": {\"cbc:ID\": \"CON-0001\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}}, {\"cbc:ID\": \"CON-0002\", \"cbc:AwardDate\": \"2026-03-30+02:00\", \"cbc:IssueDate\": \"2026-05-19+02:00\", \"cbc:Title\": {\"@languageID\": \"FRA\", \"#text\": \"Lot n° 2 Coaching pilote\"}, \"efbc:ContractFrameworkIndicator\": \"false\", \"cac:SignatoryParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"efac:ContractReference\": {\"cbc:ID\": \"CON-0002\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0002\"}}], \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\", \"cbc:Name\": \"ASSOCIATION DES PROFESSIONNELS NAVIGANTS DE L’AVIATION (APNA)\", \"efac:Tenderer\": {\"cbc:ID\": \"ORG-0003\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"33\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AcquiringCPBIndicator\": \"false\", \"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.defense.gouv.fr/defense-mobilite\", \"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SGA / DRH-MD / DM\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"Fort de Montrouge\", \"cbc:AdditionalStreetName\": \"16 bis, avenue Prieur de la Côte d'Or CS40300\", \"cbc:CityName\": \"Arcueil\", \"cbc:PostalZone\": \"94114\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR107\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"11000201100044\"}, \"cac:Contact\": {\"cbc:Name\": \"Monsieur le Directeur de Défense mobilité\", \"cbc:Telephone\": \"0179863822\", \"cbc:ElectronicMail\": \"defense-mobilite-ressourcesmarches.ach.fct@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://melun.tribunal-administratif.fr/\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Melun\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"43 rue du Général de Gaulle\", \"cbc:Department\": \"MELUN\", \"cbc:CityName\": \"Melun\", \"cbc:PostalZone\": \"77008\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR102\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17770704900017\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0160566630\", \"cbc:ElectronicMail\": \"greffe.ta-melun@juradm.fr\"}}}, {\"efac:Company\": {\"efbc:CompanySizeCode\": {\"@listName\": \"economic-operator-size\", \"#text\": \"small\"}, \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0003\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"ASSOCIATION DES PROFESSIONNELS NAVIGANTS DE L’AVIATION (APNA)\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"6 rue Galilée\", \"cbc:Department\": \"75116\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75116\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"78467290900040\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"c232a1dd-574f-4e2e-abfe-718f7b10a6fb\"}, \"cbc:ContractFolderID\": \"c3a4f36b-35a5-490f-91c2-8088a48fd8f1\", \"cbc:IssueDate\": \"2026-06-05+02:00\", \"cbc:IssueTime\": \"14:54:43.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"result\", \"#text\": \"can-social\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}]}, \"cac:TenderingProcess\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Procédure adaptée ouverte services sociaux\"}, \"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:NoticeDocumentReference\": {\"cbc:ID\": \"503805-2025\"}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"DEFMOB01-2025\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Organisation et Animation des prestations collectives et individuelles d’accompagnement des ayants-droit de la Mission de Reconversion des Officiers (MRO) de Défense mobilité (DM) ayant un projet de transition professionnelle dans le secteur aéronautique civile, sur des postes de pilotes.\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Organisation et Animation des prestations collectives et individuelles d’accompagnement des ayants-droit de la Mission de Reconversion des Officiers (MRO) de Défense mobilité (DM) ayant un projet de transition professionnelle dans le secteur aéronautique civile, sur des postes de pilotes.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché est conclu pour une durée d'un an à compter de sa date de notification. Le marché pourra être reconduit par tacite reconduction, trois (3) fois un an, sans que sa durée d'exécution totale ne puisse excéder quatre (4) ans.\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80510000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les prestations ont lieu dans les locaux de l'Administration (École Militaire) et dans les locaux du titulaire. Les prestations peuvent être en présentiel, distanciel ou hybride (présentiel & distanciel) selon le lot.\"}, \"cac:Address\": {\"cbc:StreetName\": \"Ministère des armées - Défense mobilité - École Militaire - Mission de Reconversion des Officiers (MRO) \", \"cbc:AdditionalStreetName\": \"1 Place Joffre\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75007\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": [{\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"CRITERE PRIX : 40 % + CRITERE TECHNIQUE : 60 %\"}, \"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"CRITERE PRIX : 40 % + CRITERE TECHNIQUE : 60 %\"}}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"— Référé contractuel prévu aux articles L. 551-13 à L. 551-23 du Code de justice administrative (CJA), pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA, — Recours de pleine juridiction contestant la validité du marché dans un délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées au sens de la décision Département de Tarn-et-Garonne (CE, Ass., 4 avril 2014, n°358994). Ce recours en contestation de validité peut être assorti d'une demande tendant, sur le fondement de l'article L. 521-1 du code de justice administrative, à la suspension de l'exécution du contrat.\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}}, \"cac:TenderingProcess\": {\"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"true\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Objectif pilote\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Vision  du marché de l’emploi dans le secteur aéronautique.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:ProcurementAdditionalType\": [{\"cbc:ProcurementTypeCode\": {\"@listName\": \"strategic-procurement\", \"#text\": \"soc-obj\"}, \"cbc:ProcurementType\": {\"@languageID\": \"FRA\", \"#text\": \"Clause relative au dispositif du militaire blessé (cf. CCAP).\"}}, {\"cbc:ProcurementTypeCode\": {\"@listName\": \"environmental-impact\", \"#text\": \"other\"}}, {\"cbc:ProcurementTypeCode\": {\"@listName\": \"social-objective\", \"#text\": \"other\"}}], \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"312000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80510000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les prestations ont lieu dans les locaux de l'Administration (École Militaire) et dans les locaux du titulaire. Les prestations peuvent être en présentiel ou en mode hybride (présentiel & distanciel).\"}, \"cac:Address\": {\"cbc:StreetName\": \"Ministère des armées - Défense mobilité - École Militaire - Mission de Reconversion des Officiers (MRO)\", \"cbc:AdditionalStreetName\": \"1 Place Joffre\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75007\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"1\"}}, \"cac:ContractExtension\": {\"cbc:MaximumNumberNumeric\": \"3\", \"cac:Renewal\": {\"cac:Period\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché est conclu pour une durée d'un an à compter de sa date de notification. Le marché pourra être reconduit par tacite reconduction, trois (3) fois un an, sans que sa durée d'exécution totale ne puisse excéder quatre (4) ans.\"}}}}}}, {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0002\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"CRITERE PRIX : 40 % + CRITERE TECHNIQUE : 60 %\"}, \"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"CRITERE PRIX : 40 % + CRITERE TECHNIQUE : 60 %\"}}}, \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"— Référé contractuel prévu aux articles L. 551-13 à L. 551-23 du Code de justice administrative (CJA), pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA, — Recours de pleine juridiction contestant la validité du marché dans un délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées au sens de la décision Département de Tarn-et-Garonne (CE, Ass., 4 avril 2014, n°358994). Ce recours en contestation de validité peut être assorti d'une demande tendant, sur le fondement de l'article L. 521-1 du code de justice administrative, à la suspension de l'exécution du contrat.\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}}, \"cac:TenderingProcess\": {\"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Coaching pilote\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Entretien individuel sur les volets RH et métier.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:ProcurementAdditionalType\": [{\"cbc:ProcurementTypeCode\": {\"@listName\": \"strategic-procurement\", \"#text\": \"soc-obj\"}, \"cbc:ProcurementType\": {\"@languageID\": \"FRA\", \"#text\": \"Clause relative au dispositif du militaire blessé (cf. CCAP).\"}}, {\"cbc:ProcurementTypeCode\": {\"@listName\": \"environmental-impact\", \"#text\": \"other\"}}, {\"cbc:ProcurementTypeCode\": {\"@listName\": \"social-objective\", \"#text\": \"other\"}}], \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"134166.67\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"80510000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Les prestations ont lieu dans les locaux de l'Administration (École Militaire) et dans les locaux du titulaire. Les prestations peuvent être en présentiel ou en mode hybride (présentiel & distanciel).\"}, \"cac:Address\": {\"cbc:StreetName\": \"Ministère des armées - Défense mobilité - École Militaire - Mission de Reconversion des Officiers (MRO)\", \"cbc:AdditionalStreetName\": \"1 Place Joffre\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75007\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"1\"}}, \"cac:ContractExtension\": {\"cbc:MaximumNumberNumeric\": \"3\", \"cac:Renewal\": {\"cac:Period\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché est conclu pour une durée d'un an à compter de sa date de notification. Le marché pourra être reconduit par tacite reconduction, trois (3) fois un an, sans que sa durée d'exécution totale ne puisse excéder quatre (4) ans.\"}}}}}}], \"cac:TenderResult\": {\"cbc:AwardDate\": \"2000-01-01+01:00\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-55675"
+    },
+    {
+      "idweb": "26-54414",
+      "id": "26_54414",
+      "contractfolderid": "03fd73e3-98b9-4ced-a444-eb2fb7c654d6",
+      "objet": "9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD",
+      "filename": "26-54414",
+      "famille": "JOUE",
+      "code_departement": [
+        "29"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-06-04",
+      "datefindiffusion": "2026-11-08",
+      "datelimitereponse": null,
+      "nomacheteur": "MINARM/SGA/DCSID/SIDATL (Ministère des Armées/Secrétariat Général pour l'Administration/Direction Centrale du Service d'Infrastructure de la Défense/Service d'Infrastructure de la Défense Atlantique)",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "NEGOCIE",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Négociée",
+      "procedure_categorise": "NEGOCIE/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "66"
+      ],
+      "dc": [
+        "66"
+      ],
+      "descripteur_libelle": [
+        "Restauration collective"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": [
+        "26-47886"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-54414\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-47886\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"MINARM/SGA/DCSID/SIDATL (Ministère des Armées/Secrétariat Général pour l'Administration/Direction Centrale du Service d'Infrastructure de la Défense/Service d'Infrastructure de la Défense Atlantique)\", \"TYPE_PROCEDURE\": {\"NEGOCIE\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-04\", \"DATE_FIN_DIFFUSION\": \"2026-11-08\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"66\", \"LIBELLE\": \"Restauration collective\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"29\", \"RESUME_OBJET\": \"9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:Changes\": {\"efbc:ChangedNoticeIdentifier\": \"faa665ec-7ef4-479c-9b2c-fce51f798e54-01\", \"efac:ChangeReason\": {\"cbc:ReasonCode\": {\"@listName\": \"change-corrig-justification\", \"#text\": \"cor-buy\"}, \"efbc:ReasonDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Less certificats de qualifications professionnelles de type QUALIBAT 2114 ont été modifié en 2112. Les PJ ont été modifiées dans ce sens.\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:EndpointID\": \"https://www.marchespublics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SID Atlantique\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"29\", \"cbc:CityName\": \"Brest cedex 9\", \"cbc:PostalZone\": \"29200\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200308\"}, \"cac:Contact\": {\"cbc:Name\": \"Responsable BAM\", \"cbc:Telephone\": \"0298140420\", \"cbc:ElectronicMail\": \"sid-atlantique-sd-ac-bam-section-inv.contact.fct@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"http://www.tarennes.juradm.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Rennes\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"Ille-et-Vilaine\", \"cbc:CityName\": \"Rennes\", \"cbc:PostalZone\": \"35044\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17350005900014\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0299635684\", \"cbc:ElectronicMail\": \"Greffe.tarennes@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"d0cfc880-6a38-4208-a28c-734151754a4c\"}, \"cbc:ContractFolderID\": \"03fd73e3-98b9-4ced-a444-eb2fb7c654d6\", \"cbc:IssueDate\": \"2026-06-03+02:00\", \"cbc:IssueTime\": \"11:09:52.000+02:00\", \"cbc:VersionID\": \"02\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"neg-w-call\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"BSTSAI9022\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"La consultation se déroulera en 2 phases. La présente phase est la phase CANDIDATURE. Les candidats doivent se conformer aux exigences de AAPC pour la phase CANDIDATURE  et remplir l'annexe Z. Les candidats doivent prendre en compte les éléments transmis  pour établir leur candidature. Une seconde phase se déroulera ensuite avec les candidats retenus: phase OFFRE. Des précisions, informations complémentaires ainsi que les éventuelles réponses aux questions posées pendant cette phase de publicité sont téléchargeables sur PLACE dans la rubrique \\\"Avis de Publicité : fichier joint avis complémentaire en ligne\\\".\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45000000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"voir PJ\"}, \"cac:Address\": {\"cbc:CityName\": \"Brest\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cbc:RecurringProcurementIndicator\": \"false\", \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"Cf. : Document \\\"Informations complémentaires\\\" téléchargeable sur PLACE dans la rubrique \\\"Avis de Publicité: fichier joint avis complémentaire en ligne\\\".\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marchespublic.gouv.fr\"}}}, \"cac:PaymentTerms\": {\"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Cf. : Document \\\"Informations complémentaires\\\" téléchargeable sur PLACE dans la rubrique\"}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cbc:NoFurtherNegotiationIndicator\": \"false\"}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marchespublic.gouv.fr\"}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:CandidateReductionConstraintIndicator\": \"true\", \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:ParticipationRequestReceptionPeriod\": {\"cbc:EndDate\": \"2026-06-25+02:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:EconomicOperatorShortList\": {\"cbc:LimitationDescription\": \"true\", \"cbc:MaximumQuantity\": \"5\", \"cbc:MinimumQuantity\": \"3\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"BSTSAI9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"La consultation se déroulera en 2 phases. La présente phase est la phase CANDIDATURE. Les candidats doivent se conformer aux exigences de AAPC pour la phase CANDIDATURE  et remplir l'annexe Z. Les candidats doivent prendre en compte les éléments transmis  pour établir leur candidature. Une seconde phase se déroulera ensuite avec les candidats retenus: phase OFFRE.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"72\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-54414"
+    },
+    {
+      "idweb": "26-54688",
+      "id": "26_54688",
+      "contractfolderid": null,
+      "objet": "Maintenance des installations de sûreté des casernes Kléber et Corne de Gand à Lille (59)",
+      "filename": "26-54688",
+      "famille": "MAPA",
+      "code_departement": [
+        "57",
+        "59",
+        "62",
+        "80",
+        "2"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés <90 k€ (MAPA)",
+      "dateparution": "2026-06-03",
+      "datefindiffusion": "2026-06-30",
+      "datelimitereponse": null,
+      "nomacheteur": "Ministère des armées",
+      "titulaire": [
+        "SANTERNE NORD-TERTIAIRE"
+      ],
+      "perimetre": "MAPA",
+      "type_procedure": "PROCEDURE_ADAPTE",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Adaptée",
+      "procedure_categorise": "PROCEDURE_ADAPTE/",
+      "nature": "ATTRIBUTION",
+      "sousnature": null,
+      "nature_libelle": "Résultat de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "attribution/standard",
+      "nature_categorise_libelle": "Résultat de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "196"
+      ],
+      "dc": [
+        "196"
+      ],
+      "descripteur_libelle": [
+        "Maintenance"
+      ],
+      "type_marche": null,
+      "type_marche_facette": null,
+      "type_avis": [
+        "10",
+        "6"
+      ],
+      "annonce_lie": [
+        "25-80827"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-54688\", \"TYPE_AVIS\": {\"FAMILLE\": {\"MAPA\": \"\"}, \"PERIMETRE\": {\"MAPA\": \"\"}, \"NATURE\": {\"ATTRIBUTION\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"25-80827\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des armées\", \"TITULAIRES\": {\"DENOMINATION\": \"SANTERNE NORD-TERTIAIRE\"}, \"TYPE_PROCEDURE\": {\"PROCEDURE_ADAPTE\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-03\", \"DATE_FIN_DIFFUSION\": \"2026-06-30\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}}, \"NATURE_MARCHE\": \"\", \"DEP_PUBLICATION\": [\"57\", \"59\", \"62\", \"80\", \"02\"], \"RESUME_OBJET\": \"Maintenance des installations de sûreté des casernes Kléber et Corne de Gand à Lille (59)\"}}",
+      "donnees": "{\"MAPA\": {\"organisme\": {\"correspondantPRM\": {\"civilite\": \"M\", \"nom\": \"BOUBAY\", \"pren\": \"Pascal\", \"fonc\": \"Acheteur\"}, \"acheteurPublic\": \"SID NE\", \"adr\": {\"voie\": {\"num\": \"Caserne\", \"typevoie\": \"NEY\", \"nomvoie\": \"NEY - 1, rue du Maréchal LYAUTEY\"}, \"cp\": \"57000\", \"ville\": \"METZ\"}, \"coord\": {\"tel\": \"0355748088\", \"mel\": \"sid-nord-est.ach.fct@def.gouv.fr\"}, \"urlProfilAcheteur\": \"https://www.marches-publics.gouv.fr/entreprise\", \"classificationOrganisme\": \"1\"}, \"attribution\": {\"avisInitial\": {\"idWeb\": \"25-80827\", \"datePublication\": \"2025-07-16\"}, \"descriptionReduite\": {\"objet\": \"Maintenance des installations de sûreté de la caserne KLEBER et Corne de GAND - LILLE (59)\"}, \"criteresAttribution\": {\"critereCDC\": \"\"}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"attribution\": {\"resultat\": {\"attribue\": {\"titulaire\": {\"PersonnePhysique\": {\"civilite\": \"M\", \"nom\": \"GOTH.\", \"pren\": \"David\", \"fonc\": \"Chef d'entreprise\"}, \"PersonneMorale\": \"SANTERNE NORD-TERTIAIRE\", \"adr\": {\"voie\": {\"num\": \"7\", \"typevoie\": \"rue\", \"nomvoie\": \"Angèl Richard\"}, \"cp\": \"62217\", \"ville\": \"Beaurains\"}, \"coord\": {\"tel\": \"0321609480\", \"fax\": \"0321609480\", \"poste\": \"0321609480\", \"mel\": \"contactaero@santerne.fr\", \"url\": \"https://www.marchespublics.gouv.fr\"}}, \"montant\": {\"@devise\": \"EUR\", \"valeur\": \"179311.71\"}}}}, \"autresInformations\": {\"dateAttribution\": \"2026-05-21\", \"nbOffresRecues\": \"1\", \"valeurTotaleEstimee\": {\"@devise\": \"EUR\", \"valeur\": \"179311.71\"}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-54688"
+    },
+    {
+      "idweb": "26-54375",
+      "id": "26_54375",
+      "contractfolderid": null,
+      "objet": "(64) SEDZERE - Construction de courettes 17 chiens",
+      "filename": "26-54375",
+      "famille": "FNS",
+      "code_departement": [
+        "64"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-06-03",
+      "datefindiffusion": "2026-07-16",
+      "datelimitereponse": "2026-07-07T16:00:00+00:00",
+      "nomacheteur": "Ministère des armées et des anciens combattants",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "253"
+      ],
+      "dc": [
+        "253"
+      ],
+      "descripteur_libelle": [
+        "Ouvrage d'infrastructure"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-54375\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des armées et des anciens combattants\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-03\", \"DATE_LIMITE_REPONSE\": \"2026-07-07T16:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-07-16\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"253\", \"LIBELLE\": \"Ouvrage d'infrastructure\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"64\", \"RESUME_OBJET\": \"(64) SEDZERE - Construction de courettes 17 chiens \"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SID Sud-Ouest\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13000190200027\", \"ville\": \"BORDEAUX\", \"cp\": \"33068\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3002014?orgAcronyme=g7h\", \"identifiantInterne\": \"DAF2026_000601\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"LORENZO-MAYSONNAVE\", \"adresseMailContact\": \"anastasia1.lorenzo-maysonnave@intradef.gouv.fr\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Se référer au RC\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-07-07T16:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"natureMarche\": {\"intitule\": \"Construction de courettes 17 chiens\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"lieuExecution\": \"Sedzere\", \"dureeMois\": \"6\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurBasse\": \"1\", \"valeurHaute\": \"100000000000000000000\"}}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-54375"
+    },
+    {
+      "idweb": "26-54374",
+      "id": "26_54374",
+      "contractfolderid": null,
+      "objet": "(64) SEDZERE - Construction d'un chenil 17 chiens",
+      "filename": "26-54374",
+      "famille": "FNS",
+      "code_departement": [
+        "64"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-06-03",
+      "datefindiffusion": "2026-07-16",
+      "datelimitereponse": "2026-07-07T16:00:00+00:00",
+      "nomacheteur": "Ministère des armées et des anciens combattants",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "253"
+      ],
+      "dc": [
+        "253"
+      ],
+      "descripteur_libelle": [
+        "Ouvrage d'infrastructure"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-54374\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ministère des armées et des anciens combattants \", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-06-03\", \"DATE_LIMITE_REPONSE\": \"2026-07-07T16:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-07-16\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"253\", \"LIBELLE\": \"Ouvrage d'infrastructure\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"64\", \"RESUME_OBJET\": \"(64) SEDZERE - Construction d'un chenil 17 chiens\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SID Sud-Ouest\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13000190200027\", \"ville\": \"BORDEAUX\", \"cp\": \"33068\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3001789?orgAcronyme=g7h\", \"identifiantInterne\": \"DAF2026_597\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"LORENZO-MAYSONNAVE\", \"adresseMailContact\": \"anastasia1.lorenzo-maysonnave@intradef.gouv.fr\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Se référer au RC\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-07-07T16:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"natureMarche\": {\"intitule\": \"Construction d'un chenil 17 chiens \", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"lieuExecution\": \"SEDZERE\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurBasse\": \"1\", \"valeurHaute\": \"10000000000000000000\"}}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"lots\": {\"lot\": [{\"description\": \"Construction TCE\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"lieuExecutionLivraison\": \"SEDZERE\"}, {\"description\": \"Electrcité \", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"lieuExecutionLivraison\": \"SEDZERE\"}, {\"description\": \"CVC..\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"lieuExecutionLivraison\": \"SEDZERE\"}, {\"description\": \"VRD..\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"lieuExecutionLivraison\": \"SEDZERE\"}, {\"description\": \"Menuiserie\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45000000\"}}, \"lieuExecutionLivraison\": \"SEDZERE\"}]}, \"informComplementaire\": {\"oui\": {\"visiteDetail\": \"Se référer art 8 RC\"}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-54374"
+    },
+    {
+      "idweb": "26-47886",
+      "id": "26_47886",
+      "contractfolderid": "03fd73e3-98b9-4ced-a444-eb2fb7c654d6",
+      "objet": "9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD",
+      "filename": "26-47886",
+      "famille": "JOUE",
+      "code_departement": [
+        "29"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-05-15",
+      "datefindiffusion": "2026-11-08",
+      "datelimitereponse": null,
+      "nomacheteur": "MINARM/SGA/DCSID/SIDATL (Ministère des Armées/Secrétariat Général pour l'Administration/Direction Centrale du Service d'Infrastructure de la Défense/Service d'Infrastructure de la Défense Atlantique)",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "NEGOCIE",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Négociée",
+      "procedure_categorise": "NEGOCIE/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "66"
+      ],
+      "dc": [
+        "66"
+      ],
+      "descripteur_libelle": [
+        "Restauration collective"
+      ],
+      "type_marche": [
+        "TRAVAUX"
+      ],
+      "type_marche_facette": [
+        "Travaux"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-47886\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"MINARM/SGA/DCSID/SIDATL (Ministère des Armées/Secrétariat Général pour l'Administration/Direction Centrale du Service d'Infrastructure de la Défense/Service d'Infrastructure de la Défense Atlantique)\", \"TYPE_PROCEDURE\": {\"NEGOCIE\": \"\"}, \"DATE_PUBLICATION\": \"2026-05-15\", \"DATE_FIN_DIFFUSION\": \"2026-11-08\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"66\", \"LIBELLE\": \"Restauration collective\"}}, \"NATURE_MARCHE\": {\"TRAVAUX\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"29\", \"RESUME_OBJET\": \"9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:EndpointID\": \"https://www.marchespublics.gouv.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"SID Atlantique\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"29\", \"cbc:CityName\": \"Brest cedex 9\", \"cbc:PostalZone\": \"29200\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"13000190200308\"}, \"cac:Contact\": {\"cbc:Name\": \"Responsable BAM\", \"cbc:Telephone\": \"0298140420\", \"cbc:ElectronicMail\": \"sid-atlantique-sd-ac-bam-section-inv.contact.fct@intradef.gouv.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"http://www.tarennes.juradm.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Rennes\"}}, \"cac:PostalAddress\": {\"cbc:Department\": \"Ille-et-Vilaine\", \"cbc:CityName\": \"Rennes\", \"cbc:PostalZone\": \"35044\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17350005900014\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0299635684\", \"cbc:ElectronicMail\": \"Greffe.tarennes@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"faa665ec-7ef4-479c-9b2c-fce51f798e54\"}, \"cbc:ContractFolderID\": \"03fd73e3-98b9-4ced-a444-eb2fb7c654d6\", \"cbc:IssueDate\": \"2026-05-13+02:00\", \"cbc:IssueTime\": \"09:43:49.000+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"defence\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"neg-w-call\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"BSTSAI9022\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL) - PENFELD\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"La consultation se déroulera en 2 phases. La présente phase est la phase CANDIDATURE. Les candidats doivent se conformer aux exigences de AAPC pour la phase CANDIDATURE  et remplir l'annexe Z. Les candidats doivent prendre en compte les éléments transmis  pour établir leur candidature. Une seconde phase se déroulera ensuite avec les candidats retenus: phase OFFRE. Des précisions, informations complémentaires ainsi que les éventuelles réponses aux questions posées pendant cette phase de publicité sont téléchargeables sur PLACE dans la rubrique \\\"Avis de Publicité : fichier joint avis complémentaire en ligne\\\".\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45000000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"voir PJ\"}, \"cac:Address\": {\"cbc:CityName\": \"Brest\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cbc:RecurringProcurementIndicator\": \"false\", \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"Cf. : Document \\\"Informations complémentaires\\\" téléchargeable sur PLACE dans la rubrique \\\"Avis de Publicité: fichier joint avis complémentaire en ligne\\\".\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marchespublic.gouv.fr\"}}}, \"cac:PaymentTerms\": {\"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Cf. : Document \\\"Informations complémentaires\\\" téléchargeable sur PLACE dans la rubrique\"}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": [{\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}, {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}]}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cbc:NoFurtherNegotiationIndicator\": \"false\"}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marchespublic.gouv.fr\"}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:CandidateReductionConstraintIndicator\": \"true\", \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:ParticipationRequestReceptionPeriod\": {\"cbc:EndDate\": \"2026-06-25+02:00\", \"cbc:EndTime\": \"16:00:00.000+02:00\"}, \"cac:EconomicOperatorShortList\": {\"cbc:LimitationDescription\": \"true\", \"cbc:MaximumQuantity\": \"5\", \"cbc:MinimumQuantity\": \"3\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"BSTSAI9022 - BASE NAVALE DE BREST- CCAEM - NOUVEL ETABLISSEMENT ALIMENTAIRE ET DE LOISIRS (EAL)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"La consultation se déroulera en 2 phases. La présente phase est la phase CANDIDATURE. Les candidats doivent se conformer aux exigences de AAPC pour la phase CANDIDATURE  et remplir l'annexe Z. Les candidats doivent prendre en compte les éléments transmis  pour établir leur candidature. Une seconde phase se déroulera ensuite avec les candidats retenus: phase OFFRE.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"works\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"45000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRH02\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"72\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-47886"
+    }
+  ]
+}

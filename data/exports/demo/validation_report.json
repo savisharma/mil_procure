@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-11T14:35:57.484280+00:00",
+  "total_records_collected": 4,
+  "valid_records": 4,
+  "records_with_missing_fields": 0,
+  "duplicate_records": 0,
+  "duplicates_removed_during_processing": 0,
+  "duplicates_in_final_dataset": 0,
+  "records_requiring_manual_verification": 4,
+  "issue_breakdown": {
+    "missing_country": 0,
+    "missing_procurement_title": 0,
+    "inconsistent_country_name": 0,
+    "invalid_contract_date": 0,
+    "invalid_announcement_date": 0,
+    "invalid_source_url": 0,
+    "missing_source_reference": 0,
+    "invalid_currency_format": 0,
+    "unverified_contract_value": 2,
+    "duplicate_record": 0
+  },
+  "record_level_issues": [
+    {
+      "record_id": "DEMO-FR-002",
+      "verification_status": "sample_illustrative",
+      "issues": [
+        "unverified_contract_value"
+      ]
+    },
+    {
+      "record_id": "DEMO-PL-003",
+      "verification_status": "sample_illustrative",
+      "issues": [
+        "unverified_contract_value"
+      ]
+    }
+  ]
+}
